@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:21+09:00",
+ "updated": "2026-11-30T19:32+09:00",
  "deals": [
   {
    "id": "c7c6831b7b",
@@ -115,13 +115,13 @@
    "id": "ce20f48ced",
    "genre": "食品",
    "store": "yahoo",
-   "name": "ブラックフライデー お歳暮 クリスマス 2026 スイーツ  ギフト チーズケーキ ケーキ ルタオ 選べるドゥーブル2点 セット お菓子",
+   "name": "お歳暮 クリスマス 2026 スイーツ  ギフト チーズケーキ ケーキ ルタオ 選べるドゥーブル2点 セット お菓子",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fletao%2Ff808.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/letao_f808",
    "now": 5580,
    "points": 51,
    "premium_points": 51,
-   "real": 5529,
+   "real": 5430,
    "pt_rate": 0.9,
    "end": null,
    "shop": "LeTAO ルタオ Yahoo!ショッピング店",
@@ -134,6 +134,9 @@
    "jan": null,
    "badge": "爆買いタコの注目",
    "note": "お店のLINEを友だち追加すると100円OFFクーポン（11/23に商品ページで確認）",
+   "coupon": "ストア内全品100円OFFクーポン（要獲得・4,000円以上・12/16 0:00まで）",
+   "coupon_url": "https://store.shopping.yahoo.co.jp/letao/f808.html",
+   "coupon_price": 5480,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -160,10 +163,10 @@
      "c": true
     }
    ],
-   "pt_max": 310,
+   "pt_max": 304,
    "pt_max_rate": 6.0,
-   "max_real": 5270,
-   "free_real": 5373,
+   "max_real": 5176,
+   "free_real": 5277,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -181,8 +184,8 @@
    "end": null,
    "shop": "アンドウスポーツ",
    "maker": "New Balance",
-   "rating": 4.71,
-   "reviews": 100,
+   "rating": 4.72,
+   "reviews": 102,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/as-y/nbj-lam35689-gr.html",
@@ -428,16 +431,76 @@
    "since": "2026-11-27T07:37+09:00"
   },
   {
+   "id": "8a5fe77e91",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "SOUNDPEATS Air6HS ワイヤレスイヤホン 2026VGP金賞 AI通話ノイズリダクション LDAC 空間オーディオ BlueTooth6.0 イヤホン探し 高音質 最大45時間再生",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgintoshop%2Fair3deluxehs.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261130132220",
+   "now": 6580,
+   "points": 59,
+   "premium_points": 59,
+   "real": 4891,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "Ginto Shop",
+   "maker": "SOUNDPEATS",
+   "rating": 4.65,
+   "reviews": 715,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
+   "jan": "4582660316203",
+   "coupon": "25%OFFクーポン（11/30 23:00まで）",
+   "coupon_url": null,
+   "coupon_price": 4935,
+   "free_real": 4755,
+   "other": 5980,
+   "save": 1225,
+   "save_pct": 20,
+   "badge": "クーポンで安い",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 32,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 59,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 149,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 119,
+     "c": true
+    }
+   ],
+   "pt_max": 269,
+   "pt_max_rate": 6.0,
+   "max_real": 4666,
+   "since": "2026-11-30T19:32+09:00"
+  },
+  {
    "id": "5c5f1dcc80",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771",
-   "now": 4021,
-   "points": 36,
-   "premium_points": 36,
-   "real": 3985,
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771_i_20251127175024",
+   "now": 4089,
+   "points": 37,
+   "premium_points": 37,
+   "real": 4052,
    "pt_rate": 0.9,
    "end": null,
    "shop": "ECJOY!",
@@ -451,10 +514,10 @@
    "pick": true,
    "postage": 539,
    "postage_pref": "東京都",
-   "free_real": 3874,
+   "free_real": 3942,
    "other": 5480,
-   "save": 1067,
-   "save_pct": 19,
+   "save": 999,
+   "save_pct": 18,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -483,7 +546,7 @@
    ],
    "pt_max": 220,
    "pt_max_rate": 6.0,
-   "max_real": 3801,
+   "max_real": 3869,
    "since": "2026-11-30T13:21+09:00"
   },
   {
@@ -612,7 +675,7 @@
    "store": "yahoo",
    "name": "ダイニチ HD-RXT725T ショコラブラウン 加湿器 プレハブ洋室19畳/木造和室 12畳 加湿量 700mL/h",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4951272036050.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/tokka_4951272036050",
+   "image": "https://item-shopping.c.yimg.jp/i/j/tokka_4951272036050_i_20251106044548",
    "now": 22760,
    "points": 206,
    "premium_points": 206,
@@ -628,39 +691,39 @@
    "page": "https://store.shopping.yahoo.co.jp/tokka/4951272036050.html",
    "jan": "4951272036050",
    "rank": true,
-   "free_real": 21924,
+   "free_real": 21921,
    "other": 24799,
-   "save": 2875,
+   "save": 2878,
    "save_pct": 12,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 113,
+     "p": 114,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 206,
+     "p": 207,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 517,
+     "p": 518,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 413,
+     "p": 414,
      "c": true
     }
    ],
-   "pt_max": 1249,
+   "pt_max": 1253,
    "pt_max_rate": 6.0,
-   "max_real": 21511,
+   "max_real": 21507,
    "since": "2026-11-30T13:21+09:00"
   },
   {
@@ -784,36 +847,36 @@
    "since": "2026-11-23T03:01+09:00"
   },
   {
-   "id": "00bd6d390f",
+   "id": "2308e9de17",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "CPU AMD Ryzen 7 9700X BOX",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311795.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/archholesale_1311795",
-   "now": 41023,
+   "name": "Ryzen 7 9700X BOX",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F730143315593.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/light-hikari_730143315593",
+   "now": 40994,
    "points": 372,
    "premium_points": 372,
-   "real": 40651,
+   "real": 40622,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "ア-チホ-ルセ-ル",
+   "shop": "らいぶshop",
    "maker": "AMD",
    "rating": 0,
    "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/archholesale/1311795.html",
+   "page": "https://store.shopping.yahoo.co.jp/light-hikari/730143315593.html",
    "jan": "0730143315593",
    "rank": true,
-   "free_real": 39514,
+   "free_real": 39487,
    "other": 41315,
-   "save": 1801,
+   "save": 1828,
    "save_pct": 4,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 205,
+     "p": 204,
      "c": false
     },
     {
@@ -825,7 +888,7 @@
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 932,
+     "p": 931,
      "c": false
     },
     {
@@ -835,67 +898,10 @@
      "c": true
     }
    ],
-   "pt_max": 2254,
+   "pt_max": 2252,
    "pt_max_rate": 6.0,
-   "max_real": 38769,
-   "since": "2026-11-30T13:21+09:00"
-  },
-  {
-   "id": "f8f5db487d",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "Intel Core Ultra 7 プロセッサー  270K Plus BOX[ラッピング可]",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F735858553308.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_735858553308_i_20260929164619",
-   "now": 53332,
-   "points": 484,
-   "premium_points": 484,
-   "real": 52848,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "測定の森Yahoo!ショッピング店",
-   "maker": "インテル",
-   "rating": 0,
-   "reviews": 0,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/735858553308.html",
-   "jan": "0735858553308",
-   "rank": true,
-   "free_real": 51370,
-   "other": 53430,
-   "save": 2060,
-   "save_pct": 4,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 266,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 484,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 1212,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 969,
-     "c": true
-    }
-   ],
-   "pt_max": 2931,
-   "pt_max_rate": 6.0,
-   "max_real": 50401,
-   "since": "2026-11-28T23:13+09:00"
+   "max_real": 38742,
+   "since": "2026-11-30T19:32+09:00"
   },
   {
    "id": "6e7a258545",
@@ -1131,7 +1137,7 @@
    "store": "yahoo",
    "name": "CORSAIR コルセア 電源ユニット RM850e 2025 Cybenetics Gold ATX3.1 850W/PCIe5.1/フルモジュラー CP-9020296-JP(2644147)",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-zoa%2Fitm0015890259.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/e-zoa_itm0015890259_i_20261127194043",
+   "image": "https://item-shopping.c.yimg.jp/i/j/e-zoa_itm0015890259_i_20261130170219",
    "now": 14980,
    "points": 680,
    "premium_points": 680,
