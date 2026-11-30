@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:56+09:00",
+ "updated": "2026-11-30T13:21+09:00",
  "deals": [
   {
    "id": "c7c6831b7b",
@@ -112,61 +112,6 @@
    "since": "2026-11-23T06:34+09:00"
   },
   {
-   "id": "43b0a0c256",
-   "genre": "家電",
-   "store": "yahoo",
-   "name": "象印マホービン　ZOJIRUSHI　炊飯器 5.5合 豪熱大火力 圧力IHジャー 鉄 -くろがね仕込み- 豪炎かまど釜 ホワイト　NW-YD10-WA",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4974305232328.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4974305232328_i_20260619191122",
-   "now": 41580,
-   "points": 378,
-   "premium_points": 756,
-   "real": 41202,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "コジマYahoo!店",
-   "maker": "象印",
-   "rating": 0,
-   "reviews": 0,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/y-kojima/4974305232328.html",
-   "jan": "4974305232328",
-   "badge": "爆買いタコの注目",
-   "note": "対象者限定の4,300円OFFクーポンあり（もらえる人だけ・11/28 0:00まで）。値段には入れていません",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 207,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 378,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 945,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 756,
-     "c": true
-    }
-   ],
-   "pt_max": 2286,
-   "pt_max_rate": 6.0,
-   "max_real": 39294,
-   "free_real": 40050,
-   "since": "2026-11-28T19:01+09:00"
-  },
-  {
    "id": "ce20f48ced",
    "genre": "食品",
    "store": "yahoo",
@@ -182,7 +127,7 @@
    "shop": "LeTAO ルタオ Yahoo!ショッピング店",
    "maker": "ルタオ",
    "rating": 4.82,
-   "reviews": 4961,
+   "reviews": 4962,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/letao/f808.html",
@@ -483,25 +428,25 @@
    "since": "2026-11-27T07:37+09:00"
   },
   {
-   "id": "f26bd61cb9",
+   "id": "5c5f1dcc80",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771",
    "now": 4021,
    "points": 36,
    "premium_points": 36,
    "real": 3985,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "HJN ヤフー店",
+   "shop": "ECJOY!",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392771.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecj/21392771.html",
    "jan": "4550668292010",
    "pick": true,
    "postage": 539,
@@ -539,7 +484,7 @@
    "pt_max": 220,
    "pt_max_rate": 6.0,
    "max_real": 3801,
-   "since": "2026-11-30T07:56+09:00"
+   "since": "2026-11-30T13:21+09:00"
   },
   {
    "id": "47da7e196b",
@@ -610,7 +555,7 @@
    "store": "yahoo",
    "name": "ゴリラのひとふき ドライヤー 大風量 速乾 爆風 軽量540g 時短 静音 マイナスイオン ホワイト GRD-2501 WH ドウシシャ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-3shop%2F3612-007756.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/y-3shop_3612-007756",
+   "image": "https://item-shopping.c.yimg.jp/i/j/y-3shop_3612-007756_i_20261126231522",
    "now": 13430,
    "points": 122,
    "premium_points": 122,
@@ -662,67 +607,61 @@
    "since": "2026-11-30T07:56+09:00"
   },
   {
-   "id": "b2499a2002",
+   "id": "693a61b736",
    "genre": "家電",
    "store": "yahoo",
-   "name": "ダイニチ工業 HD-RXT725(W) ハイブリッド式加湿器　RXT TYPE サンドホワイト",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fksdenki%2F4951272036043.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ksdenki_4951272036043_i_20261022174851",
-   "now": 24204,
-   "points": 220,
-   "premium_points": 220,
-   "real": 23984,
+   "name": "ダイニチ HD-RXT725T ショコラブラウン 加湿器 プレハブ洋室19畳/木造和室 12畳 加湿量 700mL/h",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4951272036050.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/tokka_4951272036050",
+   "now": 22760,
+   "points": 206,
+   "premium_points": 206,
+   "real": 22554,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "ケーズデンキ Yahoo!ショップ",
+   "shop": "特価COM",
    "maker": "ダイニチ",
    "rating": 0,
    "reviews": 1,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ksdenki/4951272036043.html",
-   "jan": "4951272036043",
+   "page": "https://store.shopping.yahoo.co.jp/tokka/4951272036050.html",
+   "jan": "4951272036050",
    "rank": true,
-   "free_real": 22433,
+   "free_real": 21924,
    "other": 24799,
-   "save": 2366,
-   "save_pct": 10,
+   "save": 2875,
+   "save_pct": 12,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 121,
+     "p": 113,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 220,
+     "p": 206,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 550,
+     "p": 517,
      "c": false
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 880,
-     "c": true
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 440,
+     "p": 413,
      "c": true
     }
    ],
-   "pt_max": 2211,
-   "pt_max_rate": 10.0,
-   "max_real": 21993,
-   "since": "2026-11-29T23:14+09:00"
+   "pt_max": 1249,
+   "pt_max_rate": 6.0,
+   "max_real": 21511,
+   "since": "2026-11-30T13:21+09:00"
   },
   {
    "id": "4b1f315650",
@@ -750,6 +689,8 @@
    "other": 20970,
    "save": 645,
    "save_pct": 3,
+   "note": "お店のLINEを友だち追加するとストア内全品100円OFFクーポン（5,000円以上・値段には入れていません） ／ 最大で「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使えると実質19,842円（使える人だけ）",
+   "max_coupon": "ストア内全品100円OFFクーポン（LINE友だち追加で）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -778,7 +719,8 @@
    ],
    "pt_max": 1158,
    "pt_max_rate": 6.0,
-   "max_real": 19942,
+   "max_real": 19842,
+   "max_note": "最大の実質は「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
    "since": "2026-11-23T23:38+09:00"
   },
   {
@@ -807,6 +749,8 @@
    "other": 19402,
    "save": 762,
    "save_pct": 4,
+   "note": "お店のLINEを友だち追加するとストア内全品100円OFFクーポン（5,000円以上・値段には入れていません） ／ 最大で「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使えると実質18,189円（使える人だけ）",
+   "max_coupon": "ストア内全品100円OFFクーポン（LINE友だち追加で）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -835,34 +779,35 @@
    ],
    "pt_max": 1061,
    "pt_max_rate": 6.0,
-   "max_real": 18289,
+   "max_real": 18189,
+   "max_note": "最大の実質は「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
    "since": "2026-11-23T03:01+09:00"
   },
   {
-   "id": "87d77ed187",
+   "id": "00bd6d390f",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "AMD エーエムディー Ryzen 7 9700X BOX 100-100001404WOF [CPU][ラッピング可] R-LOGI",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F730143315593.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_730143315593",
-   "now": 41071,
-   "points": 373,
-   "premium_points": 373,
-   "real": 40698,
+   "name": "CPU AMD Ryzen 7 9700X BOX",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311795.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/archholesale_1311795",
+   "now": 41023,
+   "points": 372,
+   "premium_points": 372,
+   "real": 40651,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "測定の森Yahoo!ショッピング店",
+   "shop": "ア-チホ-ルセ-ル",
    "maker": "AMD",
    "rating": 0,
    "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/730143315593.html",
-   "jan": "0730143000000",
+   "page": "https://store.shopping.yahoo.co.jp/archholesale/1311795.html",
+   "jan": "0730143315593",
    "rank": true,
-   "free_real": 39560,
+   "free_real": 39514,
    "other": 41315,
-   "save": 1755,
+   "save": 1801,
    "save_pct": 4,
    "pt_parts": [
     {
@@ -874,26 +819,26 @@
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 373,
+     "p": 372,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 933,
+     "p": 932,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 746,
+     "p": 745,
      "c": true
     }
    ],
-   "pt_max": 2257,
+   "pt_max": 2254,
    "pt_max_rate": 6.0,
-   "max_real": 38814,
-   "since": "2026-11-30T07:56+09:00"
+   "max_real": 38769,
+   "since": "2026-11-30T13:21+09:00"
   },
   {
    "id": "f8f5db487d",
@@ -1129,7 +1074,7 @@
    "store": "yahoo",
    "name": "GIGABYTE｜ギガバイト GIGABYTE B850 AORUS ELITE-P ICE マザーボード 『神鷹凛モデル』 B850AORUSELITE-P-ICE 返品種別B",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4719331882488-44-72878.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4719331882488-44-72878",
+   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4719331882488-44-72878_i_20261125105708",
    "now": 40800,
    "points": 370,
    "premium_points": 370,
@@ -1186,11 +1131,11 @@
    "store": "yahoo",
    "name": "CORSAIR コルセア 電源ユニット RM850e 2025 Cybenetics Gold ATX3.1 850W/PCIe5.1/フルモジュラー CP-9020296-JP(2644147)",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-zoa%2Fitm0015890259.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/e-zoa_itm0015890259",
+   "image": "https://item-shopping.c.yimg.jp/i/j/e-zoa_itm0015890259_i_20261127194043",
    "now": 14980,
    "points": 680,
    "premium_points": 680,
-   "real": 14300,
+   "real": 14062,
    "pt_rate": 4.5,
    "end": null,
    "shop": "e-zoa",
@@ -1202,10 +1147,14 @@
    "page": "https://store.shopping.yahoo.co.jp/e-zoa/itm0015890259.html",
    "jan": "4537694358347",
    "rank": true,
-   "free_real": 14430,
+   "free_real": 14190,
    "other": 16500,
    "save": 2070,
    "save_pct": 13,
+   "note": "お店のLINEを友だち追加するとストア内全品100円OFFクーポン（値段には入れていません）",
+   "coupon": "ストア内全品250円OFFクーポン（要獲得・10,000円以上・12/7 0:00まで）",
+   "coupon_url": "https://store.shopping.yahoo.co.jp/e-zoa/itm0015890259.html",
+   "coupon_price": 14730,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1232,9 +1181,9 @@
      "c": true
     }
    ],
-   "pt_max": 822,
+   "pt_max": 808,
    "pt_max_rate": 6.0,
-   "max_real": 14158,
+   "max_real": 13922,
    "since": "2026-11-30T07:56+09:00"
   }
  ]
