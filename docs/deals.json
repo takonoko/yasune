@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:32+09:00",
+ "updated": "2026-11-30T23:41+09:00",
  "deals": [
   {
    "id": "c7c6831b7b",
@@ -17,7 +17,7 @@
    "shop": "SharkNinja公式ヤフーショッピング店",
    "maker": "Ninja",
    "rating": 4.76,
-   "reviews": 49,
+   "reviews": 50,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/shark/fn100j.html",
@@ -431,92 +431,32 @@
    "since": "2026-11-27T07:37+09:00"
   },
   {
-   "id": "8a5fe77e91",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "SOUNDPEATS Air6HS ワイヤレスイヤホン 2026VGP金賞 AI通話ノイズリダクション LDAC 空間オーディオ BlueTooth6.0 イヤホン探し 高音質 最大45時間再生",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgintoshop%2Fair3deluxehs.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261130132220",
-   "now": 6580,
-   "points": 59,
-   "premium_points": 59,
-   "real": 4891,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "Ginto Shop",
-   "maker": "SOUNDPEATS",
-   "rating": 4.65,
-   "reviews": 715,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
-   "jan": "4582660316203",
-   "coupon": "25%OFFクーポン（11/30 23:00まで）",
-   "coupon_url": null,
-   "coupon_price": 4935,
-   "free_real": 4755,
-   "other": 5980,
-   "save": 1225,
-   "save_pct": 20,
-   "badge": "クーポンで安い",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 32,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 59,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 149,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 119,
-     "c": true
-    }
-   ],
-   "pt_max": 269,
-   "pt_max_rate": 6.0,
-   "max_real": 4666,
-   "since": "2026-11-30T19:32+09:00"
-  },
-  {
-   "id": "5c5f1dcc80",
+   "id": "f26bd61cb9",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771_i_20251127175024",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771",
    "now": 4089,
    "points": 37,
    "premium_points": 37,
    "real": 4052,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "ECJOY!",
+   "shop": "HJN ヤフー店",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecj/21392771.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392771.html",
    "jan": "4550668292010",
    "pick": true,
    "postage": 539,
    "postage_pref": "東京都",
-   "free_real": 3942,
+   "free_real": 3940,
    "other": 5480,
-   "save": 999,
+   "save": 1001,
    "save_pct": 18,
    "pt_parts": [
     {
@@ -528,26 +468,26 @@
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 36,
+     "p": 37,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 91,
+     "p": 92,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 73,
+     "p": 74,
      "c": true
     }
    ],
-   "pt_max": 220,
+   "pt_max": 223,
    "pt_max_rate": 6.0,
-   "max_real": 3869,
-   "since": "2026-11-30T13:21+09:00"
+   "max_real": 3866,
+   "since": "2026-11-30T23:41+09:00"
   },
   {
    "id": "47da7e196b",
@@ -565,7 +505,7 @@
    "shop": "インテリアショップe-goods",
    "maker": "ドウシシャ",
    "rating": 0,
-   "reviews": 1,
+   "reviews": 2,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/e-goods/ry1105917.html",
@@ -691,39 +631,39 @@
    "page": "https://store.shopping.yahoo.co.jp/tokka/4951272036050.html",
    "jan": "4951272036050",
    "rank": true,
-   "free_real": 21921,
+   "free_real": 21924,
    "other": 24799,
-   "save": 2878,
+   "save": 2875,
    "save_pct": 12,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 114,
+     "p": 113,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 207,
+     "p": 206,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 518,
+     "p": 517,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 414,
+     "p": 413,
      "c": true
     }
    ],
-   "pt_max": 1253,
+   "pt_max": 1249,
    "pt_max_rate": 6.0,
-   "max_real": 21507,
+   "max_real": 21511,
    "since": "2026-11-30T13:21+09:00"
   },
   {
@@ -732,7 +672,7 @@
    "store": "yahoo",
    "name": "加湿空気清浄機 シャープ KC-T50-W プラズマクラスター7000 ホワイト系 SHARP (空清23畳/加湿14畳まで) 加湿器 花粉対策 除菌 脱臭 集じん リビング 新生活",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000205811.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_2980000205811_i_20260402111217",
+   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_2980000205811",
    "now": 21100,
    "points": 191,
    "premium_points": 191,
@@ -847,30 +787,30 @@
    "since": "2026-11-23T03:01+09:00"
   },
   {
-   "id": "2308e9de17",
+   "id": "00bd6d390f",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "Ryzen 7 9700X BOX",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F730143315593.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/light-hikari_730143315593",
-   "now": 40994,
+   "name": "CPU AMD Ryzen 7 9700X BOX",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311795.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/archholesale_1311795",
+   "now": 40984,
    "points": 372,
    "premium_points": 372,
-   "real": 40622,
+   "real": 40612,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "らいぶshop",
+   "shop": "ア-チホ-ルセ-ル",
    "maker": "AMD",
    "rating": 0,
    "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/light-hikari/730143315593.html",
+   "page": "https://store.shopping.yahoo.co.jp/archholesale/1311795.html",
    "jan": "0730143315593",
    "rank": true,
-   "free_real": 39487,
+   "free_real": 39477,
    "other": 41315,
-   "save": 1828,
+   "save": 1838,
    "save_pct": 4,
    "pt_parts": [
     {
@@ -900,8 +840,8 @@
    ],
    "pt_max": 2252,
    "pt_max_rate": 6.0,
-   "max_real": 38742,
-   "since": "2026-11-30T19:32+09:00"
+   "max_real": 38732,
+   "since": "2026-11-30T23:41+09:00"
   },
   {
    "id": "6e7a258545",
