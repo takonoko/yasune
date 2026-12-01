@@ -1,77 +1,6 @@
 {
- "updated": "2026-12-02T00:20+09:00",
+ "updated": "2026-12-02T08:54+09:00",
  "deals": [
-  {
-   "id": "6ea71d486c",
-   "genre": "日用品",
-   "store": "yahoo",
-   "name": "【ポイント15倍！12/1 3:00-31迄】スコッティ フラワーパック 3倍長持ち トイレット ダブル 12ロール×4個 | トイレットペーパー 3倍巻き まとめ買い 備蓄用 長",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4901750227401-4.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/beisia_4901750227401-4_i_20250421175204",
-   "now": 6480,
-   "points": 883,
-   "premium_points": 883,
-   "real": 5597,
-   "pt_rate": 13.6,
-   "end": null,
-   "shop": "ベイシア ヤフーショップ",
-   "maker": "クリネックス",
-   "rating": 4.9,
-   "reviews": 21,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/beisia/4901750227401-4.html",
-   "jan": "4901750227401",
-   "free_real": 5832,
-   "other": 6218,
-   "save": 386,
-   "save_pct": 6,
-   "badge": "爆買いタコおすすめ",
-   "pick": true,
-   "comment": "48ロールで量はすごいけど、置き場所さえあれば家まで運んでくれるから楽。3倍長持ちで交換の手間が少なく、やわらかくて香り付き。",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 32,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 58,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 147,
-     "c": false
-    },
-    {
-     "t": "1日開催 ファーストデイ +3％",
-     "r": 3,
-     "p": 176,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 235,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 117,
-     "c": true
-    }
-   ],
-   "pt_max": 765,
-   "pt_max_rate": 13.0,
-   "max_real": 5715,
-   "since": "2026-12-01T09:23+09:00"
-  },
   {
    "id": "c7c6831b7b",
    "genre": "家電",
@@ -115,28 +44,16 @@
      "c": false
     },
     {
-     "t": "1日開催 ファーストデイ +3％",
-     "r": 3,
-     "p": 540,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 720,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 360,
      "c": true
     }
    ],
-   "pt_max": 2349,
-   "pt_max_rate": 13.0,
-   "max_real": 17451,
-   "free_real": 17811,
+   "pt_max": 1089,
+   "pt_max_rate": 6.0,
+   "max_real": 18711,
+   "free_real": 19071,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -182,22 +99,16 @@
      "c": false
     },
     {
-     "t": "1日開催 ファーストデイ +3％",
-     "r": 3,
-     "p": 150,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 100,
      "c": true
     }
    ],
-   "pt_max": 452,
-   "pt_max_rate": 9.0,
-   "max_real": 5048,
-   "free_real": 5148,
+   "pt_max": 302,
+   "pt_max_rate": 6.0,
+   "max_real": 5198,
+   "free_real": 5298,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -246,28 +157,16 @@
      "c": false
     },
     {
-     "t": "1日開催 ファーストデイ +3％",
-     "r": 3,
-     "p": 155,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 206,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 103,
      "c": true
     }
    ],
-   "pt_max": 658,
-   "pt_max_rate": 13.0,
-   "max_real": 4822,
-   "free_real": 4923,
+   "pt_max": 304,
+   "pt_max_rate": 6.0,
+   "max_real": 5176,
+   "free_real": 5277,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -313,28 +212,16 @@
      "c": false
     },
     {
-     "t": "1日開催 ファーストデイ +3％",
-     "r": 3,
-     "p": 59,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 79,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 39,
      "c": true
     }
    ],
-   "pt_max": 255,
-   "pt_max_rate": 13.0,
-   "max_real": 1935,
-   "free_real": 1974,
+   "pt_max": 117,
+   "pt_max_rate": 6.0,
+   "max_real": 2073,
+   "free_real": 2112,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -359,8 +246,7 @@
    "page": "https://store.shopping.yahoo.co.jp/best-denki/1393148010.html",
    "jan": "4974305221896",
    "badge": "爆買いタコの注目",
-   "note": "対象者限定の500円OFFクーポンあり（もらえる人だけ・11/24 23:00まで）。値段には入れていません ／ 最大で「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使えると実質14,216円（使える人だけ）",
-   "max_coupon": "ストア内全品100円OFFクーポン（LINE友だち追加で）",
+   "note": "対象者限定の500円OFFクーポンあり（もらえる人だけ・11/24 23:00まで）。値段には入れていません",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -381,29 +267,16 @@
      "c": false
     },
     {
-     "t": "1日開催 ファーストデイ +3％",
-     "r": 3,
-     "p": 442,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 590,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 295,
      "c": true
     }
    ],
-   "pt_max": 1924,
-   "pt_max_rate": 13.0,
-   "max_real": 14216,
-   "free_real": 14611,
-   "max_note": "最大の実質は「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
+   "pt_max": 892,
+   "pt_max_rate": 6.0,
+   "max_real": 15348,
+   "free_real": 15643,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -452,22 +325,16 @@
      "c": false
     },
     {
-     "t": "1日開催 ファーストデイ +3％",
-     "r": 3,
-     "p": 35,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 23,
      "c": true
     }
    ],
-   "pt_max": 104,
-   "pt_max_rate": 9.0,
-   "max_real": 1214,
-   "free_real": 1237,
+   "pt_max": 69,
+   "pt_max_rate": 6.0,
+   "max_real": 1249,
+   "free_real": 1272,
    "since": "2026-11-29T07:53+09:00"
   },
   {
@@ -508,28 +375,16 @@
      "c": false
     },
     {
-     "t": "1日開催 ファーストデイ +3％",
-     "r": 3,
-     "p": 62,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 187,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 41,
      "c": true
     }
    ],
-   "pt_max": 373,
-   "pt_max_rate": 18.0,
-   "max_real": 1917,
-   "free_real": 1958,
+   "pt_max": 124,
+   "pt_max_rate": 6.0,
+   "max_real": 2166,
+   "free_real": 2207,
    "since": "2026-11-23T09:24+09:00"
   },
   {
@@ -620,28 +475,16 @@
      "c": false
     },
     {
-     "t": "1日開催 ファーストデイ +3％",
-     "r": 3,
-     "p": 73,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 97,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 48,
      "c": true
     }
    ],
-   "pt_max": 315,
-   "pt_max_rate": 13.0,
-   "max_real": 2365,
-   "free_real": 2413,
+   "pt_max": 145,
+   "pt_max_rate": 6.0,
+   "max_real": 2535,
+   "free_real": 2583,
    "since": "2026-12-01T14:11+09:00"
   },
   {
@@ -650,7 +493,7 @@
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771_i_20251127175024",
    "now": 4279,
    "points": 38,
    "premium_points": 38,
@@ -709,7 +552,7 @@
    "store": "yahoo",
    "name": "ドウシシャ ゴリラのゴリ霧中 GRK-2601 スチーム式加湿器 2.8L 熱帯雨林モード ハイパワー加湿 上部給水",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-goods%2Fry1105917.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/e-goods_ry1105917",
+   "image": "https://item-shopping.c.yimg.jp/i/j/e-goods_ry1105917_i_20261029100842",
    "now": 13200,
    "points": 720,
    "premium_points": 720,
@@ -772,7 +615,7 @@
    "store": "yahoo",
    "name": "ゴリラのひとふき ドライヤー 大風量 速乾 爆風 軽量540g 時短 静音 マイナスイオン ホワイト GRD-2501 WH ドウシシャ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-3shop%2F3612-007756.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/y-3shop_3612-007756",
+   "image": "https://item-shopping.c.yimg.jp/i/j/y-3shop_3612-007756_i_20261126231522",
    "now": 13390,
    "points": 121,
    "premium_points": 121,
@@ -829,7 +672,7 @@
    "store": "yahoo",
    "name": "ダイニチ HD-RXT725T ショコラブラウン 加湿器 プレハブ洋室19畳/木造和室 12畳 加湿量 700mL/h",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftokka%2F4951272036050.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/tokka_4951272036050",
+   "image": "https://item-shopping.c.yimg.jp/i/j/tokka_4951272036050_i_20251106044548",
    "now": 22760,
    "points": 206,
    "premium_points": 206,
@@ -886,7 +729,7 @@
    "store": "yahoo",
    "name": "加湿空気清浄機 シャープ KC-T50-W プラズマクラスター7000 ホワイト系 SHARP (空清23畳/加湿14畳まで) 加湿器 花粉対策 除菌 脱臭 集じん リビング 新生活",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000205811.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_2980000205811",
+   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_2980000205811_i_20260402111217",
    "now": 20980,
    "points": 190,
    "premium_points": 190,
@@ -943,7 +786,7 @@
    "store": "yahoo",
    "name": "空気清浄機 シャープ FU-S50-W プラズマクラスター7000 SHARP 〜23畳まで ホワイト系 脱臭 集じん PM2.5対応 花粉 リビング 寝室 新生活 薄型 fus50 FUS50",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000205750.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_2980000205750",
+   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_2980000205750_i_20250306094428",
    "now": 19350,
    "points": 175,
    "premium_points": 175,
@@ -995,30 +838,30 @@
    "since": "2026-12-02T00:20+09:00"
   },
   {
-   "id": "067890778f",
+   "id": "00bd6d390f",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "【新品】AMDエーエムディー Ryzen 7 9700X BOX without cooler 0730143315593",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fki-zu-na%2F0730143315593.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ki-zu-na_0730143315593",
-   "now": 40925,
-   "points": 372,
-   "premium_points": 372,
-   "real": 40553,
+   "name": "CPU AMD Ryzen 7 9700X BOX",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311795.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/archholesale_1311795",
+   "now": 40905,
+   "points": 371,
+   "premium_points": 371,
+   "real": 40534,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "KizunaStore",
+   "shop": "ア-チホ-ルセ-ル",
    "maker": "AMD",
    "rating": 0,
    "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ki-zu-na/0730143315593.html",
+   "page": "https://store.shopping.yahoo.co.jp/archholesale/1311795.html",
    "jan": "0730143315593",
    "rank": true,
-   "free_real": 39419,
+   "free_real": 39401,
    "other": 41315,
-   "save": 1896,
+   "save": 1914,
    "save_pct": 5,
    "pt_parts": [
     {
@@ -1030,26 +873,26 @@
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 372,
+     "p": 371,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 930,
+     "p": 929,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 744,
+     "p": 743,
      "c": true
     }
    ],
-   "pt_max": 2250,
+   "pt_max": 2247,
    "pt_max_rate": 6.0,
-   "max_real": 38675,
-   "since": "2026-12-02T00:20+09:00"
+   "max_real": 38658,
+   "since": "2026-12-02T08:54+09:00"
   },
   {
    "id": "6e7a258545",
@@ -1057,7 +900,7 @@
    "store": "yahoo",
    "name": "AMD エーエムディー Ryzen 7 5700X BOX 【国内正規品】",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdospara-y%2Fic479652.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/dospara-y_ic479652",
+   "image": "https://item-shopping.c.yimg.jp/i/j/dospara-y_ic479652_i_20221107190445",
    "now": 29800,
    "points": 270,
    "premium_points": 270,
@@ -1114,7 +957,7 @@
    "store": "yahoo",
    "name": "MSI SPATIUM M450 PCIe 4.0 NVMe M.2 1TB V1 容量1TB M.2(2280) 3D NAND｜SPATIUM M450 PCIe 4.0 NVMe M.2 1TB V1",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitempost%2F1-pc4u-95973.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/itempost_1-pc4u-95973",
+   "image": "https://item-shopping.c.yimg.jp/i/j/itempost_1-pc4u-95973_i_20261007153625",
    "now": 25479,
    "points": 231,
    "premium_points": 231,
@@ -1171,7 +1014,7 @@
    "store": "yahoo",
    "name": "ASUS (国内正規品)ASUS PRIME B550M-A マイクロATXマザーボード AM4 デュアルM.2  PRIME B550M-A 返品種別B",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F0192876755525-44-55929.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_0192876755525-44-55929",
+   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_0192876755525-44-55929_i_20261126103417",
    "now": 6870,
    "points": 62,
    "premium_points": 62,
@@ -1228,7 +1071,7 @@
    "store": "yahoo",
    "name": "GIGABYTE B850 AORUS ELITE-P ICE ATXマザーボード メーカー直送",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4719331882488.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_4719331882488",
+   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_4719331882488_i_20261119152519",
    "now": 40800,
    "points": 1112,
    "premium_points": 1112,
@@ -1285,11 +1128,11 @@
    "store": "yahoo",
    "name": "CORSAIR コルセア 電源ユニット RM850e 2025 Cybenetics Gold ATX3.1 850W/PCIe5.1/フルモジュラー CP-9020296-JP(2644147)",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-zoa%2Fitm0015890259.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/e-zoa_itm0015890259",
+   "image": "https://item-shopping.c.yimg.jp/i/j/e-zoa_itm0015890259_i_20261201190959",
    "now": 14980,
    "points": 680,
    "premium_points": 680,
-   "real": 14300,
+   "real": 14062,
    "pt_rate": 4.5,
    "end": null,
    "shop": "e-zoa",
@@ -1301,10 +1144,14 @@
    "page": "https://store.shopping.yahoo.co.jp/e-zoa/itm0015890259.html",
    "jan": "4537694358347",
    "rank": true,
-   "free_real": 14430,
+   "free_real": 14190,
    "other": 16500,
    "save": 2070,
    "save_pct": 13,
+   "note": "お店のLINEを友だち追加するとストア内全品100円OFFクーポン（値段には入れていません）",
+   "coupon": "ストア内全品250円OFFクーポン（要獲得・10,000円以上・12/7 0:00まで）",
+   "coupon_url": "https://store.shopping.yahoo.co.jp/e-zoa/itm0015890259.html",
+   "coupon_price": 14730,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1331,9 +1178,9 @@
      "c": true
     }
    ],
-   "pt_max": 822,
+   "pt_max": 808,
    "pt_max_rate": 6.0,
-   "max_real": 14158,
+   "max_real": 13922,
    "since": "2026-12-02T00:20+09:00"
   }
  ]
