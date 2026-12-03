@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:34+09:00",
+ "updated": "2026-12-04T00:39+09:00",
  "deals": [
   {
    "id": "6ea71d486c",
@@ -29,8 +29,8 @@
    "badge": "爆買いタコおすすめ",
    "pick": true,
    "comment": "48ロールで量はすごいけど、置き場所さえあれば家まで運んでくれるから楽。3倍長持ちで交換の手間が少なく、やわらかくて香り付き。",
-   "note": "お店のLINEを友だち追加するとストア内全品300円OFFクーポン（3,000円以上・値段には入れていません） ／ 最大で「ストア内全品5％OFFクーポン（対象者限定）」も使えると実質5,450円（使える人だけ）",
-   "max_coupon": "ストア内全品5％OFFクーポン（対象者限定）",
+   "note": "お店のLINEを友だち追加するとストア内全品300円OFFクーポン（3,000円以上・値段には入れていません） ／ 最大で「ストア内全品300円OFFクーポン（LINE友だち追加で）」も使えると実質5,474円（使える人だけ）",
+   "max_coupon": "ストア内全品300円OFFクーポン（LINE友だち追加で）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -71,8 +71,8 @@
    ],
    "pt_max": 706,
    "pt_max_rate": 12.0,
-   "max_real": 5450,
-   "max_note": "最大の実質は「ストア内全品5％OFFクーポン（対象者限定）」も使ったときの目安です（使える人だけ）",
+   "max_real": 5474,
+   "max_note": "最大の実質は「ストア内全品300円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
    "since": "2026-12-03T09:06+09:00"
   },
   {
@@ -230,8 +230,8 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/best-denki_1393148010_i_20220812125827",
    "now": 16240,
    "points": 147,
-   "premium_points": 1328,
-   "real": 15598,
+   "premium_points": 147,
+   "real": 16093,
    "pt_rate": 0.9,
    "end": null,
    "shop": "ベスト電器Yahoo!店",
@@ -244,9 +244,6 @@
    "jan": "4974305221896",
    "badge": "爆買いタコの注目",
    "note": "対象者限定の500円OFFクーポンあり（もらえる人だけ・11/24 23:00まで）。値段には入れていません",
-   "coupon": "対象商品500円OFFクーポン（要獲得・12/4 0:00まで）",
-   "coupon_url": "https://store.shopping.yahoo.co.jp/best-denki/1393148010.html",
-   "coupon_price": 15740,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -285,10 +282,10 @@
      "c": true
     }
    ],
-   "pt_max": 1722,
+   "pt_max": 1777,
    "pt_max_rate": 12.0,
-   "max_real": 14018,
-   "free_real": 14304,
+   "max_real": 14463,
+   "free_real": 14758,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -432,8 +429,8 @@
    "end": null,
    "shop": "Google Play ギフトコード認定店",
    "maker": "Google",
-   "rating": 4.64,
-   "reviews": 835,
+   "rating": 4.63,
+   "reviews": 836,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/googleplay/10000.html",
@@ -470,7 +467,7 @@
    "now": 6580,
    "points": 59,
    "premium_points": 59,
-   "real": 5543,
+   "real": 5217,
    "pt_rate": 0.9,
    "end": null,
    "shop": "Ginto Shop",
@@ -481,13 +478,13 @@
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
    "jan": "4582660316203",
-   "coupon": "15%OFFクーポン（対象商品1,000円以上・12/3 23:00まで・時間限定）",
+   "coupon": "対象商品20%OFFクーポン（1,000円以上・12/4 23:00まで）",
    "coupon_url": null,
-   "coupon_price": 5593,
-   "free_real": 4933,
+   "coupon_price": 5264,
+   "free_real": 4643,
    "other": 5980,
-   "save": 1047,
-   "save_pct": 18,
+   "save": 1337,
+   "save_pct": 22,
    "badge": "クーポンで安い",
    "pt_parts": [
     {
@@ -533,9 +530,9 @@
      "c": true
     }
    ],
-   "pt_max": 761,
+   "pt_max": 716,
    "pt_max_rate": 15.0,
-   "max_real": 4832,
+   "max_real": 4548,
    "since": "2026-12-03T09:06+09:00"
   },
   {
@@ -691,7 +688,7 @@
    "store": "yahoo",
    "name": "Ryzen 7 9800X3D　100-100001084WOF　【国内正規品】",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y%2F0730143315289.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/tsukumo-y_0730143315289",
+   "image": "https://item-shopping.c.yimg.jp/i/j/tsukumo-y_0730143315289_i_20241118113803",
    "was": null,
    "now": 75579,
    "off": null,
@@ -897,25 +894,25 @@
    "since": "2026-12-03T14:20+09:00"
   },
   {
-   "id": "f26bd61cb9",
+   "id": "5c5f1dcc80",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771",
    "now": 4420,
    "points": 40,
    "premium_points": 40,
    "real": 4380,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "HJN ヤフー店",
+   "shop": "ECJOY!",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392771.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecj/21392771.html",
    "jan": "4550668292010",
    "pick": true,
    "postage": 539,
@@ -953,7 +950,7 @@
    "pt_max": 242,
    "pt_max_rate": 6.0,
    "max_real": 4178,
-   "since": "2026-12-03T20:34+09:00"
+   "since": "2026-12-04T00:39+09:00"
   },
   {
    "id": "47da7e196b",
@@ -1208,10 +1205,10 @@
    "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
-   "now": 23128,
-   "points": 210,
-   "premium_points": 210,
-   "real": 22918,
+   "now": 23069,
+   "points": 209,
+   "premium_points": 209,
+   "real": 22860,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -1223,9 +1220,9 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 22278,
+   "free_real": 22219,
    "other": 24178,
-   "save": 1900,
+   "save": 1959,
    "save_pct": 8,
    "pt_parts": [
     {
@@ -1255,65 +1252,8 @@
    ],
    "pt_max": 1270,
    "pt_max_rate": 6.0,
-   "max_real": 21858,
+   "max_real": 21799,
    "since": "2026-12-03T09:06+09:00"
-  },
-  {
-   "id": "6312c70461",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "AMD Ryzen 7 9800X3D BOX[ラッピング可]",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F730143315289.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_730143315289_i_20250514130002",
-   "now": 58778,
-   "points": 534,
-   "premium_points": 534,
-   "real": 58244,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "測定の森Yahoo!ショッピング店",
-   "maker": "AMD",
-   "rating": 0,
-   "reviews": 0,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/730143315289.html",
-   "jan": "0730143000000",
-   "rank": true,
-   "free_real": 56616,
-   "other": 60260,
-   "save": 3644,
-   "save_pct": 6,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 293,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 534,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 1335,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 1068,
-     "c": true
-    }
-   ],
-   "pt_max": 3230,
-   "pt_max_rate": 6.0,
-   "max_real": 55548,
-   "since": "2026-12-03T14:20+09:00"
   },
   {
    "id": "00bd6d390f",
@@ -1321,11 +1261,11 @@
    "store": "yahoo",
    "name": "CPU AMD Ryzen 7 9700X BOX",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311795.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/archholesale_1311795",
-   "now": 40168,
+   "image": "https://item-shopping.c.yimg.jp/i/j/archholesale_1311795_i_20251222152730",
+   "now": 40158,
    "points": 365,
    "premium_points": 365,
-   "real": 39803,
+   "real": 39793,
    "pt_rate": 0.9,
    "end": null,
    "shop": "ア-チホ-ルセ-ル",
@@ -1337,9 +1277,9 @@
    "page": "https://store.shopping.yahoo.co.jp/archholesale/1311795.html",
    "jan": "0730143315593",
    "rank": true,
-   "free_real": 38691,
+   "free_real": 38681,
    "other": 41315,
-   "save": 2624,
+   "save": 2634,
    "save_pct": 6,
    "pt_parts": [
     {
@@ -1369,7 +1309,7 @@
    ],
    "pt_max": 2207,
    "pt_max_rate": 6.0,
-   "max_real": 37961,
+   "max_real": 37951,
    "since": "2026-12-03T20:34+09:00"
   },
   {
@@ -1378,7 +1318,7 @@
    "store": "yahoo",
    "name": "Core Ultra 7 270K Plus　BX80768270K",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y%2F0735858553308.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/tsukumo-y_0735858553308",
+   "image": "https://item-shopping.c.yimg.jp/i/j/tsukumo-y_0735858553308_i_20260409112609",
    "now": 56631,
    "points": 5148,
    "premium_points": 4942,
