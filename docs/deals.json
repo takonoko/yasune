@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:20+09:00",
+ "updated": "2026-12-03T20:34+09:00",
  "deals": [
   {
    "id": "6ea71d486c",
@@ -91,7 +91,7 @@
    "shop": "LeTAO ルタオ Yahoo!ショッピング店",
    "maker": "ルタオ",
    "rating": 4.82,
-   "reviews": 4965,
+   "reviews": 4967,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/letao/f808.html",
@@ -164,7 +164,7 @@
    "shop": "アンドウスポーツ",
    "maker": "New Balance",
    "rating": 4.72,
-   "reviews": 102,
+   "reviews": 103,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/as-y/nbj-lam35689-gr.html",
@@ -230,7 +230,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/best-denki_1393148010_i_20220812125827",
    "now": 16240,
    "points": 147,
-   "premium_points": 1181,
+   "premium_points": 1328,
    "real": 15598,
    "pt_rate": 0.9,
    "end": null,
@@ -461,6 +461,84 @@
    "since": "2026-12-01T14:11+09:00"
   },
   {
+   "id": "8a5fe77e91",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "SOUNDPEATS Air6HS ワイヤレスイヤホン 2026VGP金賞 AI通話ノイズリダクション LDAC 空間オーディオ BlueTooth6.0 イヤホン探し 高音質 最大45時間再生",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgintoshop%2Fair3deluxehs.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261130132220",
+   "now": 6580,
+   "points": 59,
+   "premium_points": 59,
+   "real": 5543,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "Ginto Shop",
+   "maker": "SOUNDPEATS",
+   "rating": 4.65,
+   "reviews": 715,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
+   "jan": "4582660316203",
+   "coupon": "15%OFFクーポン（対象商品1,000円以上・12/3 23:00まで・時間限定）",
+   "coupon_url": null,
+   "coupon_price": 5593,
+   "free_real": 4933,
+   "other": 5980,
+   "save": 1047,
+   "save_pct": 18,
+   "badge": "クーポンで安い",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 32,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 59,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 149,
+     "c": false
+    },
+    {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 239,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 179,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 119,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 119,
+     "c": true
+    }
+   ],
+   "pt_max": 761,
+   "pt_max_rate": 15.0,
+   "max_real": 4832,
+   "since": "2026-12-03T09:06+09:00"
+  },
+  {
    "id": "6c43f6310b",
    "genre": "食品",
    "store": "yahoo",
@@ -539,84 +617,6 @@
    "since": "2026-12-03T00:28+09:00"
   },
   {
-   "id": "8a5fe77e91",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "SOUNDPEATS Air6HS ワイヤレスイヤホン 2026VGP金賞 AI通話ノイズリダクション LDAC 空間オーディオ BlueTooth6.0 イヤホン探し 高音質 最大45時間再生",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgintoshop%2Fair3deluxehs.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261130132220",
-   "now": 6580,
-   "points": 59,
-   "premium_points": 59,
-   "real": 5543,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "Ginto Shop",
-   "maker": "SOUNDPEATS",
-   "rating": 4.65,
-   "reviews": 715,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
-   "jan": "4582660316203",
-   "coupon": "15%OFFクーポン（1,000円以上・12/3 23:00まで・時間限定）",
-   "coupon_url": null,
-   "coupon_price": 5593,
-   "free_real": 4933,
-   "other": 5980,
-   "save": 1047,
-   "save_pct": 18,
-   "badge": "クーポンで安い",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 32,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 59,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 149,
-     "c": false
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 239,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
-     "r": 3,
-     "p": 179,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
-     "r": 2,
-     "p": 119,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 119,
-     "c": true
-    }
-   ],
-   "pt_max": 761,
-   "pt_max_rate": 15.0,
-   "max_real": 4832,
-   "since": "2026-12-03T09:06+09:00"
-  },
-  {
    "unit_price": 27.7,
    "unit": "個",
    "count": 96,
@@ -686,12 +686,166 @@
    "since": "2026-12-01T14:11+09:00"
   },
   {
+   "id": "640953d2e2",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "Ryzen 7 9800X3D　100-100001084WOF　【国内正規品】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y%2F0730143315289.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/tsukumo-y_0730143315289",
+   "was": null,
+   "now": 75579,
+   "off": null,
+   "points": 10306,
+   "premium_points": 10306,
+   "real": 65273,
+   "real_off": 14,
+   "pt_rate": 13.6,
+   "end": null,
+   "shop": "ツクモ パソコン Yahoo!店",
+   "maker": "AMD",
+   "rating": 4.81,
+   "reviews": 31,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/tsukumo-y/0730143315289.html",
+   "jan": "0730143315289",
+   "usual": 74892,
+   "usual_save": 9619,
+   "badge": "いつもより安い",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 377,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 687,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 1717,
+     "c": false
+    },
+    {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 2748,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 2061,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 1374,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 1374,
+     "c": true
+    }
+   ],
+   "pt_max": 10338,
+   "pt_max_rate": 15.0,
+   "max_real": 65241,
+   "free_real": 66615,
+   "since": "2026-12-03T20:34+09:00"
+  },
+  {
+   "id": "560060ca43",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "Ryzen 7 5700X W/O Cooler　100-100000926WOF【国内正規品】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y%2F0730143314275.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/tsukumo-y_0730143314275",
+   "was": null,
+   "now": 36632,
+   "off": null,
+   "points": 4995,
+   "premium_points": 4995,
+   "real": 31637,
+   "real_off": 14,
+   "pt_rate": 13.6,
+   "end": null,
+   "shop": "ツクモ パソコン Yahoo!店",
+   "maker": "AMD",
+   "rating": 5,
+   "reviews": 15,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/tsukumo-y/0730143314275.html",
+   "jan": "0730143314275",
+   "usual": 36299,
+   "usual_save": 4662,
+   "badge": "いつもより安い",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 183,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 333,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 832,
+     "c": false
+    },
+    {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 1332,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 999,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 666,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 666,
+     "c": true
+    }
+   ],
+   "pt_max": 5011,
+   "pt_max_rate": 15.0,
+   "max_real": 31621,
+   "free_real": 32287,
+   "since": "2026-12-03T20:34+09:00"
+  },
+  {
    "id": "1ac3fdc31d",
    "genre": "日用品",
    "store": "yahoo",
    "name": "☆ Gillette ジレット フュージョン マニュアル 替刃 12個入 カミソリ 髭剃り 男性用 メンズ 極薄５枚刃 深剃り 長持ち 大容量パック 送料無料",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvaluemarket2%2Frt1-4987176032638.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/valuemarket2_rt1-4987176032638",
+   "image": "https://item-shopping.c.yimg.jp/i/j/valuemarket2_rt1-4987176032638_i_20250526201709",
    "now": 4176,
    "points": 37,
    "premium_points": 37,
@@ -743,25 +897,25 @@
    "since": "2026-12-03T14:20+09:00"
   },
   {
-   "id": "5c5f1dcc80",
+   "id": "f26bd61cb9",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771",
    "now": 4420,
    "points": 40,
    "premium_points": 40,
    "real": 4380,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "ECJOY!",
+   "shop": "HJN ヤフー店",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecj/21392771.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392771.html",
    "jan": "4550668292010",
    "pick": true,
    "postage": 539,
@@ -799,7 +953,7 @@
    "pt_max": 242,
    "pt_max_rate": 6.0,
    "max_real": 4178,
-   "since": "2026-12-03T14:20+09:00"
+   "since": "2026-12-03T20:34+09:00"
   },
   {
    "id": "47da7e196b",
@@ -1054,10 +1208,10 @@
    "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
-   "now": 23197,
+   "now": 23128,
    "points": 210,
    "premium_points": 210,
-   "real": 22987,
+   "real": 22918,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -1069,39 +1223,39 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 22343,
+   "free_real": 22278,
    "other": 24178,
-   "save": 1835,
+   "save": 1900,
    "save_pct": 8,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 116,
+     "p": 115,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 211,
+     "p": 210,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 527,
+     "p": 525,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 422,
+     "p": 420,
      "c": true
     }
    ],
-   "pt_max": 1276,
+   "pt_max": 1270,
    "pt_max_rate": 6.0,
-   "max_real": 21921,
+   "max_real": 21858,
    "since": "2026-12-03T09:06+09:00"
   },
   {
@@ -1110,11 +1264,11 @@
    "store": "yahoo",
    "name": "AMD Ryzen 7 9800X3D BOX[ラッピング可]",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F730143315289.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_730143315289",
-   "now": 58782,
+   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_730143315289_i_20250514130002",
+   "now": 58778,
    "points": 534,
    "premium_points": 534,
-   "real": 58248,
+   "real": 58244,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -1126,9 +1280,9 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/730143315289.html",
    "jan": "0730143000000",
    "rank": true,
-   "free_real": 56620,
+   "free_real": 56616,
    "other": 60260,
-   "save": 3640,
+   "save": 3644,
    "save_pct": 6,
    "pt_parts": [
     {
@@ -1158,65 +1312,140 @@
    ],
    "pt_max": 3230,
    "pt_max_rate": 6.0,
-   "max_real": 55552,
+   "max_real": 55548,
    "since": "2026-12-03T14:20+09:00"
   },
   {
-   "id": "cad1adfb6a",
+   "id": "00bd6d390f",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "★AMD Ryzen 7 9700X BOX【CPU】【送料無料】",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000884076.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/d-rise2_p000000884076_i_20250930092530",
-   "now": 40210,
+   "name": "CPU AMD Ryzen 7 9700X BOX",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Farchholesale%2F1311795.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/archholesale_1311795",
+   "now": 40168,
    "points": 365,
    "premium_points": 365,
-   "real": 39845,
+   "real": 39803,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "ディーライズ2号",
+   "shop": "ア-チホ-ルセ-ル",
    "maker": "AMD",
    "rating": 0,
-   "reviews": 1,
+   "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/d-rise2/p000000884076.html",
+   "page": "https://store.shopping.yahoo.co.jp/archholesale/1311795.html",
    "jan": "0730143315593",
    "rank": true,
-   "free_real": 38728,
+   "free_real": 38691,
    "other": 41315,
-   "save": 2587,
+   "save": 2624,
    "save_pct": 6,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 201,
+     "p": 200,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 366,
+     "p": 365,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 915,
+     "p": 912,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 732,
+     "p": 730,
      "c": true
     }
    ],
-   "pt_max": 2214,
+   "pt_max": 2207,
    "pt_max_rate": 6.0,
-   "max_real": 37996,
-   "since": "2026-12-02T20:26+09:00"
+   "max_real": 37961,
+   "since": "2026-12-03T20:34+09:00"
+  },
+  {
+   "id": "c5a3910cde",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "Core Ultra 7 270K Plus　BX80768270K",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y%2F0735858553308.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/tsukumo-y_0735858553308",
+   "now": 56631,
+   "points": 5148,
+   "premium_points": 4942,
+   "real": 51483,
+   "pt_rate": 9.1,
+   "end": 1796335200,
+   "shop": "ツクモ パソコン Yahoo!店",
+   "maker": "インテル",
+   "rating": 4.75,
+   "reviews": 4,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/tsukumo-y/0735858553308.html",
+   "jan": "0735858553308",
+   "rank": true,
+   "free_real": 49915,
+   "other": 53430,
+   "save": 3515,
+   "save_pct": 7,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 283,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 514,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 1287,
+     "c": false
+    },
+    {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 2059,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 1544,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 1029,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 1029,
+     "c": true
+    }
+   ],
+   "pt_max": 7745,
+   "pt_max_rate": 15.0,
+   "max_real": 48886,
+   "since": "2026-12-03T20:34+09:00"
   },
   {
    "id": "6e7a258545",
@@ -1330,63 +1559,6 @@
    "pt_max": 1400,
    "pt_max_rate": 6.0,
    "max_real": 24079,
-   "since": "2026-12-02T00:20+09:00"
-  },
-  {
-   "id": "c7f5367d97",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "ASUS (国内正規品)ASUS PRIME B550M-A マイクロATXマザーボード AM4 デュアルM.2  PRIME B550M-A 返品種別B",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F0192876755525-44-55929.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_0192876755525-44-55929_i_20261126103417",
-   "now": 6870,
-   "points": 62,
-   "premium_points": 62,
-   "real": 6808,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "Joshin web",
-   "maker": "ASUS",
-   "rating": 4.64,
-   "reviews": 14,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/joshin/0192876755525-44-55929.html",
-   "jan": "0192876755525",
-   "rank": true,
-   "free_real": 6618,
-   "other": 7250,
-   "save": 632,
-   "save_pct": 9,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 34,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 62,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 156,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 124,
-     "c": true
-    }
-   ],
-   "pt_max": 376,
-   "pt_max_rate": 6.0,
-   "max_real": 6494,
    "since": "2026-12-02T00:20+09:00"
   },
   {
