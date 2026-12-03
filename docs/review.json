@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T16:16:21+09:00",
+ "checked": "2026-12-04T00:12:21+09:00",
  "items": [
   {
    "id": "8a5fe77e91",
@@ -10,13 +10,13 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261130132220",
    "now": 6580,
    "target": 5980,
-   "coupon_yen": 987,
+   "coupon_yen": 1316,
    "coupon_min": 1000,
-   "coupon_end": "2026-12-03T23:00:00+09:00",
-   "coupon_text": "15%OFFクーポン（対象商品1,000円以上・12/3 23:00まで・時間限定）",
-   "total": 5534,
-   "save": 446,
-   "checked": "2026-12-03"
+   "coupon_end": "2026-12-04T23:00:00+09:00",
+   "coupon_text": "対象商品20%OFFクーポン（1,000円以上・12/4 23:00まで）",
+   "total": 5205,
+   "save": 775,
+   "checked": "2026-12-04"
   },
   {
    "id": "b0518ec5c4",
