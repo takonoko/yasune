@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T00:12:21+09:00",
+ "checked": "2026-12-04T16:14:50+09:00",
  "items": [
   {
    "id": "8a5fe77e91",
@@ -13,7 +13,7 @@
    "coupon_yen": 1316,
    "coupon_min": 1000,
    "coupon_end": "2026-12-04T23:00:00+09:00",
-   "coupon_text": "対象商品20%OFFクーポン（1,000円以上・12/4 23:00まで）",
+   "coupon_text": "20%OFFクーポン（対象商品1,000円以上・12/4 23:00まで）",
    "total": 5205,
    "save": 775,
    "checked": "2026-12-04"
@@ -51,23 +51,6 @@
    "total": 27000,
    "save": 3000,
    "checked": "2026-11-27"
-  },
-  {
-   "id": "6c43f6310b",
-   "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshizennoyakata%2Fca-mixnuts.html",
-   "name": "ミックスナッツ クランベリーとりんご入りミックスナッツ 600g ナッツ くるみ カシューナッツ アーモンド クランベリー  爆買",
-   "genre": "食品",
-   "image": "https://item-shopping.c.yimg.jp/i/j/shizennoyakata_ca-mixnuts",
-   "now": 3598,
-   "target": 3700,
-   "coupon_yen": 1799,
-   "coupon_min": 0,
-   "coupon_end": "2026-12-04T10:00:00+09:00",
-   "coupon_text": "50%OFFクーポン（12/4 10:00まで）",
-   "total": 1666,
-   "save": 2034,
-   "checked": "2026-12-03"
   },
   {
    "id": "6c2ba0d50f",
