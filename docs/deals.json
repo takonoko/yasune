@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:22+09:00",
+ "updated": "2026-12-04T23:29+09:00",
  "deals": [
   {
    "id": "ce20f48ced",
@@ -342,72 +342,6 @@
    "since": "2026-12-01T14:11+09:00"
   },
   {
-   "id": "8a5fe77e91",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "SOUNDPEATS Air6HS ワイヤレスイヤホン 2026VGP金賞 AI通話ノイズリダクション LDAC 空間オーディオ BlueTooth6.0 イヤホン探し 高音質 最大45時間再生",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgintoshop%2Fair3deluxehs.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261130132220",
-   "now": 6580,
-   "points": 59,
-   "premium_points": 59,
-   "real": 5217,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "Ginto Shop",
-   "maker": "SOUNDPEATS",
-   "rating": 4.65,
-   "reviews": 715,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
-   "jan": "4582660316203",
-   "coupon": "20%OFFクーポン（対象商品1,000円以上・12/4 23:00まで）",
-   "coupon_url": null,
-   "coupon_price": 5264,
-   "free_real": 4881,
-   "other": 5980,
-   "save": 1099,
-   "save_pct": 18,
-   "badge": "クーポンで安い",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 32,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 59,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 149,
-     "c": false
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 239,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 119,
-     "c": true
-    }
-   ],
-   "pt_max": 478,
-   "pt_max_rate": 10.0,
-   "max_real": 4786,
-   "since": "2026-12-03T09:06+09:00"
-  },
-  {
    "unit_price": 27.7,
    "unit": "個",
    "count": 96,
@@ -607,10 +541,10 @@
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771_i_20260928100603",
-   "now": 4420,
-   "points": 40,
-   "premium_points": 40,
-   "real": 4380,
+   "now": 4138,
+   "points": 37,
+   "premium_points": 37,
+   "real": 4101,
    "pt_rate": 0.9,
    "end": null,
    "shop": "HJN ヤフー店",
@@ -624,39 +558,39 @@
    "pick": true,
    "postage": 539,
    "postage_pref": "東京都",
-   "free_real": 4258,
+   "free_real": 3987,
    "other": 5480,
-   "save": 683,
-   "save_pct": 12,
+   "save": 954,
+   "save_pct": 17,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 22,
+     "p": 20,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 40,
+     "p": 37,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 100,
+     "p": 94,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 80,
+     "p": 75,
      "c": true
     }
    ],
-   "pt_max": 242,
+   "pt_max": 226,
    "pt_max_rate": 6.0,
-   "max_real": 4178,
+   "max_real": 3912,
    "since": "2026-12-04T13:28+09:00"
   },
   {
@@ -723,12 +657,12 @@
    "since": "2026-12-04T13:28+09:00"
   },
   {
-   "id": "73be75b324",
+   "id": "04d464b251",
    "genre": "家電",
    "store": "yahoo",
-   "name": "ゴリラのひとふき ドライヤー 大風量 速乾 爆風 軽量540g 時短 静音 マイナスイオン ホワイト GRD-2501 WH ドウシシャ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-3shop%2F3612-007756.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/y-3shop_3612-007756",
+   "name": "ゴリラのひとふき ドライヤー 大風量 速乾 爆風 軽量540g 時短 静音 マイナスイオン グレー GRD-2501 GY ドウシシャ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-3shop%2F3612-007754.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/y-3shop_3612-007754",
    "now": 13600,
    "points": 123,
    "premium_points": 123,
@@ -741,8 +675,8 @@
    "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/y-3shop/3612-007756.html",
-   "jan": "4550668656409",
+   "page": "https://store.shopping.yahoo.co.jp/y-3shop/3612-007754.html",
+   "jan": "4550668656416",
    "pick": true,
    "free_real": 13100,
    "other": 13780,
@@ -777,7 +711,7 @@
    "pt_max": 747,
    "pt_max_rate": 6.0,
    "max_real": 12853,
-   "since": "2026-12-04T19:22+09:00"
+   "since": "2026-12-04T23:29+09:00"
   },
   {
    "id": "693a61b736",
@@ -1065,61 +999,61 @@
    "since": "2026-12-04T13:28+09:00"
   },
   {
-   "id": "2308e9de17",
+   "id": "cad1adfb6a",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "Ryzen 7 9700X BOX",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F730143315593.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/light-hikari_730143315593",
-   "now": 41226,
-   "points": 374,
-   "premium_points": 374,
-   "real": 40852,
+   "name": "★AMD Ryzen 7 9700X BOX【CPU】【送料無料】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000884076.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/d-rise2_p000000884076",
+   "now": 39670,
+   "points": 360,
+   "premium_points": 360,
+   "real": 39310,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "らいぶshop",
+   "shop": "ディーライズ2号",
    "maker": "AMD",
    "rating": 0,
-   "reviews": 0,
+   "reviews": 1,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/light-hikari/730143315593.html",
+   "page": "https://store.shopping.yahoo.co.jp/d-rise2/p000000884076.html",
    "jan": "0730143315593",
    "rank": true,
-   "free_real": 39710,
+   "free_real": 38211,
    "other": 41315,
-   "save": 1605,
-   "save_pct": 4,
+   "save": 3104,
+   "save_pct": 8,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 206,
+     "p": 198,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 374,
+     "p": 360,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 936,
+     "p": 901,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 749,
+     "p": 721,
      "c": true
     }
    ],
-   "pt_max": 2265,
+   "pt_max": 2180,
    "pt_max_rate": 6.0,
-   "max_real": 38961,
-   "since": "2026-12-04T19:22+09:00"
+   "max_real": 37490,
+   "since": "2026-12-04T23:29+09:00"
   },
   {
    "id": "9a000dce23",
@@ -1127,7 +1061,7 @@
    "store": "yahoo",
    "name": "Intel Core Ultra 7 270K Plus BOX",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdospara-y%2Fic615465.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/dospara-y_ic615465",
+   "image": "https://item-shopping.c.yimg.jp/i/j/dospara-y_ic615465_i_20260605161807",
    "now": 49800,
    "points": 452,
    "premium_points": 452,
@@ -1479,7 +1413,7 @@
    "shop": "美味しさは元気の源 自然の館",
    "maker": "美味しさは元気の源 自然の館",
    "rating": 4.6,
-   "reviews": 1589,
+   "reviews": 1590,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
