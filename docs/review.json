@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T16:14:50+09:00",
+ "checked": "2026-12-05T00:17:05+09:00",
  "items": [
   {
    "id": "8a5fe77e91",
@@ -10,13 +10,30 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261130132220",
    "now": 6580,
    "target": 5980,
-   "coupon_yen": 1316,
+   "coupon_yen": 937,
    "coupon_min": 1000,
-   "coupon_end": "2026-12-04T23:00:00+09:00",
-   "coupon_text": "20%OFFクーポン（対象商品1,000円以上・12/4 23:00まで）",
-   "total": 5205,
-   "save": 775,
-   "checked": "2026-12-04"
+   "coupon_end": "2026-12-06T23:00:00+09:00",
+   "coupon_text": "15%OFFクーポン（1,000円以上・12/6 23:00まで）",
+   "total": 5584,
+   "save": 396,
+   "checked": "2026-12-05"
+  },
+  {
+   "id": "9200b35683",
+   "page": "https://store.shopping.yahoo.co.jp/zakkayacom/pv-bl1c4.html",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzakkayacom%2Fpv-bl1c4.html",
+   "name": "掃除機  PV-BL1C4-W ホワイト  サイクロン式 コードレススティッククリーナー ラクかるスティック    日立",
+   "genre": "家電",
+   "image": "https://item-shopping.c.yimg.jp/i/j/zakkayacom_pv-bl1c4_i_20251128124703",
+   "now": 25750,
+   "target": 25000,
+   "coupon_yen": 1000,
+   "coupon_min": 25000,
+   "coupon_end": "2026-12-06T00:00:00+09:00",
+   "coupon_text": "1,000円OFFクーポン（25,000円以上・12/6 0:00まで・5のつく日）",
+   "total": 24048,
+   "save": 952,
+   "checked": "2026-12-05"
   },
   {
    "id": "b0518ec5c4",
