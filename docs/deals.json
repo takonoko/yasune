@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:05+09:00",
+ "updated": "2026-12-05T13:09+09:00",
  "deals": [
   {
    "id": "6ea71d486c",
@@ -486,6 +486,7 @@
    "save": 952,
    "save_pct": 16,
    "badge": "クーポンで安い",
+   "max_coupon": "対象商品15％OFFクーポン（要獲得）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -526,7 +527,9 @@
    ],
    "pt_max": 717,
    "pt_max_rate": 14.0,
-   "max_real": 4926,
+   "max_real": 4876,
+   "max_note": "最大の実質は「対象商品15％OFFクーポン（要獲得）」も使ったときの目安です（使える人だけ）",
+   "note": "最大で「対象商品15％OFFクーポン（要獲得）」も使えると実質4,876円（使える人だけ）",
    "since": "2026-12-05T08:05+09:00"
   },
   {
@@ -538,7 +541,7 @@
    "store": "yahoo",
    "name": "ミナミまぐろ100% ねぎとろ 100g×2 複数購入で最大おまけ7パック!![南まぐろ 200g 100g×2パック] 天然まぐろ冷凍 インドマグロ  個包装",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaguronoyamashita%2F10000009.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/maguronoyamashita_10000009",
+   "image": "https://item-shopping.c.yimg.jp/i/j/maguronoyamashita_10000009_i_20260820103949",
    "now": 1990,
    "points": 18,
    "premium_points": 18,
@@ -607,7 +610,7 @@
    "store": "yahoo",
    "name": "ねぎとろ100g×2 複数購入で最大700gおまけ 5セット購入で100g×17Pの総量1.7kgが6,200円 ネギトロ [ねぎとろ 200g 100g×2パック] ふるさと納税でも人気 小分け",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaguronoyamashita%2F10000001.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/maguronoyamashita_10000001",
+   "image": "https://item-shopping.c.yimg.jp/i/j/maguronoyamashita_10000001_i_20260621000215",
    "now": 1240,
    "points": 11,
    "premium_points": 11,
@@ -617,7 +620,7 @@
    "shop": "まぐろのヤマシタYahoo! JAPAN店",
    "maker": "ブランド登録なし",
    "rating": 4.62,
-   "reviews": 2046,
+   "reviews": 2048,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000001.html",
@@ -742,7 +745,7 @@
    "store": "yahoo",
    "name": "ノンフライヤーシート エアフライヤー シート エアフライヤー用紙 ノンフライヤー用紙 四角型 蒸し紙 16cm 200枚 超PayPay祭",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F2ndhand%2Fpapertray02.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/2ndhand_papertray02",
+   "image": "https://item-shopping.c.yimg.jp/i/j/2ndhand_papertray02_i_20260630173455",
    "was": 2480,
    "now": 1364,
    "off": 45,
@@ -955,7 +958,7 @@
    "store": "yahoo",
    "name": "◇ニュートロ　ワイルドレシピ　超小型犬〜小型犬用　成犬用　サーモン　4kg",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetforestvalor%2Fpf-4562358788574.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/petforestvalor_pf-4562358788574",
+   "image": "https://item-shopping.c.yimg.jp/i/j/petforestvalor_pf-4562358788574_i_20240627121750",
    "now": 6979,
    "points": 63,
    "premium_points": 63,
@@ -1013,69 +1016,69 @@
    "since": "2026-12-05T08:05+09:00"
   },
   {
-   "id": "f26bd61cb9",
+   "id": "cf5a87b588",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771_i_20260928100603",
-   "now": 4138,
-   "points": 37,
-   "premium_points": 37,
-   "real": 4101,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj30%2F21392771.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj30_21392771",
+   "now": 3962,
+   "points": 36,
+   "premium_points": 36,
+   "real": 3926,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "HJN ヤフー店",
+   "shop": "エクセレントショップ",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392771.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj30/21392771.html",
    "jan": "4550668292010",
    "pick": true,
    "postage": 539,
    "postage_pref": "東京都",
-   "free_real": 3837,
+   "free_real": 3673,
    "other": 5480,
-   "save": 1104,
-   "save_pct": 20,
+   "save": 1268,
+   "save_pct": 23,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 20,
+     "p": 19,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 37,
+     "p": 36,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 94,
+     "p": 90,
      "c": false
     },
     {
      "t": "5のつく日　+4％【支払方法指定あり】",
      "r": 4,
-     "p": 150,
+     "p": 144,
      "c": true
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 75,
+     "p": 72,
      "c": true
     }
    ],
-   "pt_max": 376,
+   "pt_max": 361,
    "pt_max_rate": 10.0,
-   "max_real": 3762,
-   "since": "2026-12-04T13:28+09:00"
+   "max_real": 3601,
+   "since": "2026-12-05T13:09+09:00"
   },
   {
    "id": "47da7e196b",
@@ -1155,11 +1158,11 @@
    "store": "yahoo",
    "name": "【在庫有・即納】ドウシシャ ゴリラのひとふき グレー GRD-2501GY ドライヤー ゴリラ ハイパワー 速乾 時短 大風量",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8%2F4550668656416.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/daiyu8_4550668656416",
+   "image": "https://item-shopping.c.yimg.jp/i/j/daiyu8_4550668656416_i_20261001031423",
    "now": 13798,
    "points": 752,
    "premium_points": 752,
-   "real": 13046,
+   "real": 12999,
    "pt_rate": 5.5,
    "end": null,
    "shop": "ダイユーエイト.com",
@@ -1171,10 +1174,15 @@
    "page": "https://store.shopping.yahoo.co.jp/daiyu8/4550668656416.html",
    "jan": "4550668656416",
    "pick": true,
-   "free_real": 12791,
+   "free_real": 12745,
    "other": 13780,
    "save": 989,
    "save_pct": 7,
+   "note": "お店のLINEを友だち追加するとストア内全品200円OFFクーポン（10,000円以上・値段には入れていません） ／ 最大で「ストア内全品200円OFFクーポン（LINE友だち追加で）」も使えると実質12,346円（使える人だけ）",
+   "max_coupon": "ストア内全品200円OFFクーポン（LINE友だち追加で）",
+   "coupon": "ストア内全品50円OFFクーポン（要獲得・10,000円以上・2/28 23:00まで）",
+   "coupon_url": "https://store.shopping.yahoo.co.jp/daiyu8/4550668656416.html",
+   "coupon_price": 13748,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1207,9 +1215,10 @@
      "c": true
     }
    ],
-   "pt_max": 1257,
+   "pt_max": 1252,
    "pt_max_rate": 10.0,
-   "max_real": 12541,
+   "max_real": 12346,
+   "max_note": "最大の実質は「ストア内全品200円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
    "since": "2026-12-05T08:05+09:00"
   },
   {
@@ -1218,7 +1227,7 @@
    "store": "yahoo",
    "name": "パナソニック ヘアードライヤー イオニティ ミネラルケア＆低温大風量 EH-NE7N-A アイスブルー",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Feh-ne7n-a.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/pc-akindo_eh-ne7n-a",
+   "image": "https://item-shopping.c.yimg.jp/i/j/pc-akindo_eh-ne7n-a_i_20251024152333",
    "now": 6742,
    "points": 122,
    "premium_points": 122,
@@ -1344,7 +1353,7 @@
    "store": "yahoo",
    "name": "炊飯器 3合炊き 一人暮らし用 象印 極め炊き 圧力IH NP-RU05-BZ スレートブラック 圧力IH炊飯ジャー ZOJIRUSHI 新生活",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4974305227980.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_4974305227980",
+   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_4974305227980_i_20250129182852",
    "now": 23290,
    "points": 1058,
    "premium_points": 1058,
@@ -1407,11 +1416,11 @@
    "store": "yahoo",
    "name": "【在庫有・即納】象印 IH炊飯ジャー 極め炊き 5.5合 ブラック NV-KA10-BA　炊飯器 シンプル スタンダードモデル 高火力",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8%2F4974305232366.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/daiyu8_4974305232366",
+   "image": "https://item-shopping.c.yimg.jp/i/j/daiyu8_4974305232366_i_20261105142605",
    "now": 20975,
    "points": 1144,
    "premium_points": 1140,
-   "real": 19831,
+   "real": 19784,
    "pt_rate": 5.5,
    "end": null,
    "shop": "ダイユーエイト.com",
@@ -1423,10 +1432,15 @@
    "page": "https://store.shopping.yahoo.co.jp/daiyu8/4974305232366.html",
    "jan": "4974305232366",
    "rank": true,
-   "free_real": 19443,
+   "free_real": 19397,
    "other": 20300,
    "save": 857,
    "save_pct": 4,
+   "note": "お店のLINEを友だち追加するとストア内全品200円OFFクーポン（10,000円以上・値段には入れていません） ／ 最大で「ストア内全品200円OFFクーポン（LINE友だち追加で）」も使えると実質18,867円（使える人だけ）",
+   "max_coupon": "ストア内全品200円OFFクーポン（LINE友だち追加で）",
+   "coupon": "ストア内全品50円OFFクーポン（要獲得・10,000円以上・2/28 23:00まで）",
+   "coupon_url": "https://store.shopping.yahoo.co.jp/daiyu8/4974305232366.html",
+   "coupon_price": 20925,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1459,9 +1473,10 @@
      "c": true
     }
    ],
-   "pt_max": 1913,
+   "pt_max": 1908,
    "pt_max_rate": 10.0,
-   "max_real": 19062,
+   "max_real": 18867,
+   "max_note": "最大の実質は「ストア内全品200円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
    "since": "2026-12-05T08:05+09:00"
   },
   {
@@ -1722,7 +1737,7 @@
    "store": "yahoo",
    "name": "AMD エーエムディー Ryzen 7 9700X BOX 100-100001404WOF [CPU][ラッピング可] R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F730143315593.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_730143315593",
+   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_730143315593_i_20241217175559",
    "now": 39998,
    "points": 363,
    "premium_points": 363,
@@ -1904,6 +1919,69 @@
    "pt_max_rate": 10.0,
    "max_real": 27080,
    "since": "2026-12-04T13:28+09:00"
+  },
+  {
+   "id": "e9a8cc547f",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "【国内正規品】INTEL インテル / Core i5 14400F BOX  / 動作クロック周波数:2.5GHz / ソケット形状:LGA1700 / [Corei514400FBOX] / 735858547581",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdospara-y%2Fic497968.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/dospara-y_ic497968_i_20240107153200",
+   "now": 24800,
+   "points": 225,
+   "premium_points": 225,
+   "real": 24575,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "ドスパラYahoo!店",
+   "maker": "インテル",
+   "rating": 4.83,
+   "reviews": 12,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/dospara-y/ic497968.html",
+   "jan": null,
+   "rank": true,
+   "free_real": 22987,
+   "other": 24980,
+   "save": 1993,
+   "save_pct": 8,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 124,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 225,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 563,
+     "c": false
+    },
+    {
+     "t": "5のつく日　+4％【支払方法指定あり】",
+     "r": 4,
+     "p": 901,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 450,
+     "c": true
+    }
+   ],
+   "pt_max": 2263,
+   "pt_max_rate": 10.0,
+   "max_real": 22537,
+   "since": "2026-12-05T13:09+09:00"
   },
   {
    "id": "95f30e31e9",
