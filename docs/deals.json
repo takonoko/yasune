@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:08+09:00",
+ "updated": "2026-12-06T19:03+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -87,7 +87,7 @@
    "shop": "LeTAO ルタオ Yahoo!ショッピング店",
    "maker": "ルタオ",
    "rating": 4.82,
-   "reviews": 4968,
+   "reviews": 4969,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/letao/f808.html",
@@ -416,7 +416,7 @@
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
    "jan": "4582660316203",
-   "coupon": "15%OFFクーポン（1,000円以上・12/6 23:00まで）",
+   "coupon": "15%OFFクーポン（対象商品1,000円以上・12/6 23:00まで）",
    "coupon_url": null,
    "coupon_price": 5643,
    "free_real": 4976,
@@ -558,7 +558,7 @@
    "shop": "まぐろのヤマシタYahoo! JAPAN店",
    "maker": "ブランド登録なし",
    "rating": 4.62,
-   "reviews": 2060,
+   "reviews": 2065,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000001.html",
@@ -959,7 +959,7 @@
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21390385.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21390385",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21390385_i_20251127154935",
    "now": 4436,
    "points": 40,
    "premium_points": 40,
@@ -1444,30 +1444,30 @@
    "since": "2026-12-04T13:28+09:00"
   },
   {
-   "id": "281ccf59ed",
+   "id": "5e71ac6295",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "【新品】AMDエーエムディー Ryzen 7 9700X BOX without cooler 0730143315593",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdigitalisland%2F0730143315593.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/digitalisland_0730143315593",
-   "now": 41231,
+   "name": "【新品】AMD CPU Ryzen 7 9700X BOX",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F0730143315593.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/densidonya_0730143315593",
+   "now": 41220,
    "points": 374,
    "premium_points": 374,
-   "real": 40857,
+   "real": 40846,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "digitalisland",
+   "shop": "電子問屋",
    "maker": "AMD",
    "rating": 0,
    "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/digitalisland/0730143315593.html",
+   "page": "https://store.shopping.yahoo.co.jp/densidonya/0730143315593.html",
    "jan": "0730143315593",
    "rank": true,
-   "free_real": 37840,
+   "free_real": 37831,
    "other": 41315,
-   "save": 3475,
+   "save": 3484,
    "save_pct": 8,
    "pt_parts": [
     {
@@ -1485,13 +1485,13 @@
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 937,
+     "p": 936,
      "c": false
     },
     {
      "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
      "r": 5,
-     "p": 1874,
+     "p": 1873,
      "c": true
     },
     {
@@ -1501,10 +1501,10 @@
      "c": true
     }
    ],
-   "pt_max": 4140,
+   "pt_max": 4138,
    "pt_max_rate": 11.0,
-   "max_real": 37091,
-   "since": "2026-12-06T13:08+09:00"
+   "max_real": 37082,
+   "since": "2026-12-06T19:03+09:00"
   },
   {
    "id": "9a000dce23",
@@ -1696,67 +1696,67 @@
    "since": "2026-12-04T13:28+09:00"
   },
   {
-   "id": "db6815f3cd",
+   "id": "3cec5655e0",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "GIGABYTE｜ギガバイト GIGABYTE B850 AORUS ELITE-P ICE マザーボード 『神鷹凛モデル』 B850AORUSELITE-P-ICE 返品種別B",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4719331882488-44-72878.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4719331882488-44-72878",
-   "now": 40800,
-   "points": 370,
-   "premium_points": 4821,
-   "real": 40430,
-   "pt_rate": 0.9,
+   "name": "GIGABYTE B850 AORUS ELITE-P ICE ATXマザーボード メーカー直送",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4719331882488.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/sake-premoa_4719331882488",
+   "now": 41440,
+   "points": 1883,
+   "premium_points": 1883,
+   "real": 39557,
+   "pt_rate": 4.5,
    "end": null,
-   "shop": "Joshin web",
+   "shop": "総合通販PREMOA Yahoo!店",
    "maker": "GIGA-BYTE",
    "rating": 0,
-   "reviews": 1,
+   "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/joshin/4719331882488-44-72878.html",
+   "page": "https://store.shopping.yahoo.co.jp/sake-premoa/4719331882488.html",
    "jan": "4719331882488",
    "rank": true,
-   "free_real": 37445,
+   "free_real": 38033,
    "other": 40800,
-   "save": 3355,
-   "save_pct": 8,
+   "save": 2767,
+   "save_pct": 7,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 204,
+     "p": 207,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 370,
+     "p": 376,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 927,
+     "p": 941,
      "c": false
     },
     {
      "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
      "r": 5,
-     "p": 1854,
+     "p": 1883,
      "c": true
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 741,
+     "p": 753,
      "c": true
     }
    ],
-   "pt_max": 4096,
+   "pt_max": 4160,
    "pt_max_rate": 11.0,
-   "max_real": 36704,
-   "since": "2026-12-06T07:56+09:00"
+   "max_real": 37280,
+   "since": "2026-12-06T19:03+09:00"
   },
   {
    "id": "736e9f1d64",
