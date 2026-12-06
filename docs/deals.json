@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:03+09:00",
+ "updated": "2026-12-06T23:11+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -87,7 +87,7 @@
    "shop": "LeTAO ルタオ Yahoo!ショッピング店",
    "maker": "ルタオ",
    "rating": 4.82,
-   "reviews": 4969,
+   "reviews": 4970,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/letao/f808.html",
@@ -396,81 +396,6 @@
    "since": "2026-11-23T09:24+09:00"
   },
   {
-   "id": "8a5fe77e91",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "SOUNDPEATS Air6HS ワイヤレスイヤホン 2026VGP金賞 AI通話ノイズリダクション LDAC 空間オーディオ BlueTooth6.0 イヤホン探し 高音質 最大45時間再生",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgintoshop%2Fair3deluxehs.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261130132220",
-   "now": 6580,
-   "points": 59,
-   "premium_points": 59,
-   "real": 5593,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "Ginto Shop",
-   "maker": "SOUNDPEATS",
-   "rating": 4.65,
-   "reviews": 715,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
-   "jan": "4582660316203",
-   "coupon": "15%OFFクーポン（対象商品1,000円以上・12/6 23:00まで）",
-   "coupon_url": null,
-   "coupon_price": 5643,
-   "free_real": 4976,
-   "other": 5980,
-   "save": 1004,
-   "save_pct": 17,
-   "badge": "クーポンで安い",
-   "max_coupon": "対象商品15％OFFクーポン（要獲得）",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 32,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 59,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 149,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 299,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 239,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 119,
-     "c": true
-    }
-   ],
-   "pt_max": 769,
-   "pt_max_rate": 15.0,
-   "max_real": 4824,
-   "max_note": "最大の実質は「対象商品15％OFFクーポン（要獲得）」も使ったときの目安です（使える人だけ）",
-   "note": "最大で「対象商品15％OFFクーポン（要獲得）」も使えると実質4,824円（使える人だけ）",
-   "since": "2026-12-05T08:05+09:00"
-  },
-  {
    "unit_price": 986.0,
    "unit": "個",
    "count": 2,
@@ -488,8 +413,8 @@
    "end": 1796569140,
    "shop": "まぐろのヤマシタYahoo! JAPAN店",
    "maker": "ブランド登録なし",
-   "rating": 4.56,
-   "reviews": 312,
+   "rating": 4.58,
+   "reviews": 311,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000009.html",
@@ -558,7 +483,7 @@
    "shop": "まぐろのヤマシタYahoo! JAPAN店",
    "maker": "ブランド登録なし",
    "rating": 4.62,
-   "reviews": 2065,
+   "reviews": 2066,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000001.html",
@@ -1449,11 +1374,11 @@
    "store": "yahoo",
    "name": "【新品】AMD CPU Ryzen 7 9700X BOX",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F0730143315593.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/densidonya_0730143315593",
-   "now": 41220,
+   "image": "https://item-shopping.c.yimg.jp/i/j/densidonya_0730143315593_i_20241006173507",
+   "now": 41196,
    "points": 374,
    "premium_points": 374,
-   "real": 40846,
+   "real": 40723,
    "pt_rate": 0.9,
    "end": null,
    "shop": "電子問屋",
@@ -1465,10 +1390,15 @@
    "page": "https://store.shopping.yahoo.co.jp/densidonya/0730143315593.html",
    "jan": "0730143315593",
    "rank": true,
-   "free_real": 37831,
+   "free_real": 37716,
    "other": 41315,
-   "save": 3484,
+   "save": 3508,
    "save_pct": 8,
+   "note": "お店のLINEを友だち追加するとストア内全品200円OFFクーポン（10,000円以上・値段には入れていません） ／ 最大で「ストア内全品200円OFFクーポン（LINE友だち追加で）」も使えると実質36,869円（使える人だけ）",
+   "max_coupon": "ストア内全品200円OFFクーポン（LINE友だち追加で）",
+   "coupon": "ストア内全品100円OFFクーポン（要獲得・5,000円以上・12/7 0:00まで）",
+   "coupon_url": "https://store.shopping.yahoo.co.jp/densidonya/0730143315593.html",
+   "coupon_price": 41096,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1501,9 +1431,10 @@
      "c": true
     }
    ],
-   "pt_max": 4138,
+   "pt_max": 4127,
    "pt_max_rate": 11.0,
-   "max_real": 37082,
+   "max_real": 36869,
+   "max_note": "最大の実質は「ストア内全品200円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
    "since": "2026-12-06T19:03+09:00"
   },
   {
@@ -1522,7 +1453,7 @@
    "shop": "ドスパラYahoo!店",
    "maker": "インテル",
    "rating": 0,
-   "reviews": 1,
+   "reviews": 2,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/dospara-y/ic615465.html",
@@ -1701,11 +1632,11 @@
    "store": "yahoo",
    "name": "GIGABYTE B850 AORUS ELITE-P ICE ATXマザーボード メーカー直送",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsake-premoa%2F4719331882488.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sake-premoa_4719331882488",
+   "image": "https://item-shopping.c.yimg.jp/i/j/sake-premoa_4719331882488_i_20261119152509",
    "now": 41440,
    "points": 1883,
    "premium_points": 1883,
-   "real": 39557,
+   "real": 39080,
    "pt_rate": 4.5,
    "end": null,
    "shop": "総合通販PREMOA Yahoo!店",
@@ -1717,10 +1648,14 @@
    "page": "https://store.shopping.yahoo.co.jp/sake-premoa/4719331882488.html",
    "jan": "4719331882488",
    "rank": true,
-   "free_real": 38033,
+   "free_real": 37575,
    "other": 40800,
    "save": 2767,
    "save_pct": 7,
+   "note": "お店のLINEを友だち追加するとストア内全品100円OFFクーポン（5,000円以上・値段には入れていません）",
+   "coupon": "ストア内全品500円OFFクーポン（要獲得・10,000円以上・1/1 0:00まで）",
+   "coupon_url": "https://store.shopping.yahoo.co.jp/sake-premoa/4719331882488.html",
+   "coupon_price": 40940,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1753,9 +1688,9 @@
      "c": true
     }
    ],
-   "pt_max": 4160,
+   "pt_max": 4109,
    "pt_max_rate": 11.0,
-   "max_real": 37280,
+   "max_real": 36831,
    "since": "2026-12-06T19:03+09:00"
   },
   {
