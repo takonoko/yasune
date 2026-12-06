@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:56+09:00",
+ "updated": "2026-12-06T13:08+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -87,7 +87,7 @@
    "shop": "LeTAO ルタオ Yahoo!ショッピング店",
    "maker": "ルタオ",
    "rating": 4.82,
-   "reviews": 4967,
+   "reviews": 4968,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/letao/f808.html",
@@ -558,7 +558,7 @@
    "shop": "まぐろのヤマシタYahoo! JAPAN店",
    "maker": "ブランド登録なし",
    "rating": 4.62,
-   "reviews": 2054,
+   "reviews": 2060,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000001.html",
@@ -954,63 +954,63 @@
    "since": "2026-12-05T08:05+09:00"
   },
   {
-   "id": "f26bd61cb9",
+   "id": "8deea8eb39",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771_i_20260928100603",
-   "now": 4232,
-   "points": 38,
-   "premium_points": 38,
-   "real": 4194,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21390385.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21390385",
+   "now": 4436,
+   "points": 40,
+   "premium_points": 40,
+   "real": 4396,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "HJN ヤフー店",
+   "shop": "ECJOY!",
    "maker": "ドウシシャ",
    "rating": 0,
-   "reviews": 0,
+   "reviews": 1,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392771.html",
-   "jan": "4550668292010",
+   "page": "https://store.shopping.yahoo.co.jp/ecj/21390385.html",
+   "jan": "4550668291990",
    "pick": true,
    "postage": 539,
    "postage_pref": "東京都",
-   "free_real": 4077,
+   "free_real": 4274,
    "other": 5480,
-   "save": 864,
-   "save_pct": 16,
+   "save": 667,
+   "save_pct": 12,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 21,
+     "p": 22,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 38,
+     "p": 40,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 96,
+     "p": 100,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 76,
+     "p": 80,
      "c": true
     }
    ],
-   "pt_max": 231,
+   "pt_max": 242,
    "pt_max_rate": 6.0,
-   "max_real": 4001,
-   "since": "2026-12-05T23:18+09:00"
+   "max_real": 4194,
+   "since": "2026-12-06T13:08+09:00"
   },
   {
    "id": "47da7e196b",
@@ -1206,75 +1206,6 @@
    "pt_max_rate": 6.0,
    "max_real": 21511,
    "since": "2026-12-04T13:28+09:00"
-  },
-  {
-   "id": "6583835ce4",
-   "genre": "家電",
-   "store": "yahoo",
-   "name": "【在庫有・即納】象印 IH炊飯ジャー 極め炊き 5.5合 ブラック NV-KA10-BA　炊飯器 シンプル スタンダードモデル 高火力",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8%2F4974305232366.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/daiyu8_4974305232366_i_20261105142605",
-   "now": 20975,
-   "points": 1144,
-   "premium_points": 1140,
-   "real": 19784,
-   "pt_rate": 5.5,
-   "end": null,
-   "shop": "ダイユーエイト.com",
-   "maker": "象印",
-   "rating": 0,
-   "reviews": 1,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/daiyu8/4974305232366.html",
-   "jan": "4974305232366",
-   "rank": true,
-   "free_real": 19207,
-   "other": 20300,
-   "save": 1048,
-   "save_pct": 5,
-   "note": "お店のLINEを友だち追加するとストア内全品200円OFFクーポン（10,000円以上・値段には入れていません） ／ 最大で「ストア内全品200円OFFクーポン（LINE友だち追加で）」も使えると実質18,677円（使える人だけ）",
-   "max_coupon": "ストア内全品200円OFFクーポン（LINE友だち追加で）",
-   "coupon": "ストア内全品50円OFFクーポン（要獲得・10,000円以上・2/28 23:00まで）",
-   "coupon_url": "https://store.shopping.yahoo.co.jp/daiyu8/4974305232366.html",
-   "coupon_price": 20925,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 104,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 190,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 476,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 953,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 381,
-     "c": true
-    }
-   ],
-   "pt_max": 2098,
-   "pt_max_rate": 11.0,
-   "max_real": 18677,
-   "max_note": "最大の実質は「ストア内全品200円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
-   "since": "2026-12-05T08:05+09:00"
   },
   {
    "id": "4b1f315650",
@@ -1513,31 +1444,31 @@
    "since": "2026-12-04T13:28+09:00"
   },
   {
-   "id": "067890778f",
+   "id": "281ccf59ed",
    "genre": "ガジェット",
    "store": "yahoo",
    "name": "【新品】AMDエーエムディー Ryzen 7 9700X BOX without cooler 0730143315593",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fki-zu-na%2F0730143315593.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ki-zu-na_0730143315593_i_20260901183053",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdigitalisland%2F0730143315593.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/digitalisland_0730143315593",
    "now": 41231,
    "points": 374,
    "premium_points": 374,
    "real": 40857,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "KizunaStore",
+   "shop": "digitalisland",
    "maker": "AMD",
    "rating": 0,
    "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ki-zu-na/0730143315593.html",
+   "page": "https://store.shopping.yahoo.co.jp/digitalisland/0730143315593.html",
    "jan": "0730143315593",
    "rank": true,
-   "free_real": 39714,
+   "free_real": 37840,
    "other": 41315,
-   "save": 1601,
-   "save_pct": 4,
+   "save": 3475,
+   "save_pct": 8,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1558,16 +1489,22 @@
      "c": false
     },
     {
+     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
+     "r": 5,
+     "p": 1874,
+     "c": true
+    },
+    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 749,
      "c": true
     }
    ],
-   "pt_max": 2266,
-   "pt_max_rate": 6.0,
-   "max_real": 38965,
-   "since": "2026-12-05T23:18+09:00"
+   "pt_max": 4140,
+   "pt_max_rate": 11.0,
+   "max_real": 37091,
+   "since": "2026-12-06T13:08+09:00"
   },
   {
    "id": "9a000dce23",
@@ -1759,69 +1696,6 @@
    "since": "2026-12-04T13:28+09:00"
   },
   {
-   "id": "877e3e8774",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "PNY｜ピーエヌワイ PNY GeFORCE RTX 5060 Ti 16GB Overclocked Dualfan /  PCI Express 5.0 グラフィックスボード(ブラック) VCG5060T16DFXPB1-O 返品種別B",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F0751492795072-44-73260.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_0751492795072-44-73260_i_20261204112944",
-   "now": 144980,
-   "points": 1318,
-   "premium_points": 17134,
-   "real": 143662,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "Joshin web",
-   "maker": "ブランド登録なし",
-   "rating": 0,
-   "reviews": 0,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/joshin/0751492795072-44-73260.html",
-   "jan": "0751492795072",
-   "rank": true,
-   "free_real": 136643,
-   "other": 144980,
-   "save": 8337,
-   "save_pct": 6,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 724,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 1318,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 3295,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 3000,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 2636,
-     "c": true
-    }
-   ],
-   "pt_max": 10973,
-   "pt_max_rate": 11.0,
-   "max_real": 134007,
-   "since": "2026-12-04T13:28+09:00"
-  },
-  {
    "id": "db6815f3cd",
    "genre": "ガジェット",
    "store": "yahoo",
@@ -1963,7 +1837,7 @@
    "shop": "美味しさは元気の源 自然の館",
    "maker": "美味しさは元気の源 自然の館",
    "rating": 4.6,
-   "reviews": 1591,
+   "reviews": 1592,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
