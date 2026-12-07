@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:58+09:00",
+ "updated": "2026-12-07T13:20+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -282,7 +282,7 @@
   {
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "アンカー ケーブル Anker PowerLine II 3-in-1 ケーブル ライトニング/USB-C/Micro USB端子対応ケーブル Apple MFi認証取得 iPhone XS 0.9m クーポン対象",
+   "name": "アンカー ケーブル Anker PowerLine II 3-in-1 ケーブル ライトニング/USB-C/Micro USB端子対応ケーブル Apple MFi認証取得 iPhone XS/XS Max/XR 0.9m",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2FA8436.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a8436",
    "now": 2290,
@@ -358,6 +358,7 @@
    "save": 844,
    "save_pct": 14,
    "badge": "クーポンで安い",
+   "max_coupon": "対象商品20％OFFクーポン（要獲得）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -386,7 +387,9 @@
    ],
    "pt_max": 290,
    "pt_max_rate": 6.0,
-   "max_real": 5040,
+   "max_real": 4974,
+   "max_note": "最大の実質は「対象商品20％OFFクーポン（要獲得）」も使ったときの目安です（使える人だけ）",
+   "note": "最大で「対象商品20％OFFクーポン（要獲得）」も使えると実質4,974円（使える人だけ）",
    "since": "2026-12-07T07:58+09:00"
   },
   {
@@ -398,7 +401,7 @@
    "store": "yahoo",
    "name": "餃子 ぎょうざ 冷凍餃子 黒餃子96個 惣菜 点心 お取り寄せ グルメ ご家庭料理 ギフト 福袋 お歳暮 爆買",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgyouza-kan%2Fkuro120.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/gyouza-kan_kuro120",
+   "image": "https://item-shopping.c.yimg.jp/i/j/gyouza-kan_kuro120_i_20220916101537",
    "now": 2680,
    "points": 24,
    "premium_points": 24,
@@ -452,7 +455,7 @@
    "store": "yahoo",
    "name": "Ryzen 7 9800X3D　100-100001084WOF　【国内正規品】",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftsukumo-y%2F0730143315289.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/tsukumo-y_0730143315289",
+   "image": "https://item-shopping.c.yimg.jp/i/j/tsukumo-y_0730143315289_i_20241118113803",
    "was": null,
    "now": 75579,
    "off": null,
@@ -565,33 +568,33 @@
    "since": "2026-12-04T13:28+09:00"
   },
   {
-   "id": "8deea8eb39",
+   "id": "5c5f1dcc80",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21390385.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21390385_i_20251127154935",
-   "now": 4436,
-   "points": 40,
-   "premium_points": 40,
-   "real": 4396,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771",
+   "now": 4519,
+   "points": 41,
+   "premium_points": 41,
+   "real": 4478,
    "pt_rate": 0.9,
    "end": null,
    "shop": "ECJOY!",
    "maker": "ドウシシャ",
    "rating": 0,
-   "reviews": 1,
+   "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecj/21390385.html",
-   "jan": "4550668291990",
+   "page": "https://store.shopping.yahoo.co.jp/ecj/21392771.html",
+   "jan": "4550668292010",
    "pick": true,
    "postage": 539,
    "postage_pref": "東京都",
-   "free_real": 4274,
+   "free_real": 4354,
    "other": 5480,
-   "save": 667,
-   "save_pct": 12,
+   "save": 587,
+   "save_pct": 11,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -602,26 +605,26 @@
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 40,
+     "p": 41,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 100,
+     "p": 102,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 80,
+     "p": 82,
      "c": true
     }
    ],
-   "pt_max": 242,
+   "pt_max": 247,
    "pt_max_rate": 6.0,
-   "max_real": 4194,
-   "since": "2026-12-06T13:08+09:00"
+   "max_real": 4272,
+   "since": "2026-12-07T13:20+09:00"
   },
   {
    "id": "47da7e196b",
@@ -692,7 +695,7 @@
    "store": "yahoo",
    "name": "ゴリラのひとふき ドライヤー 大風量 速乾 爆風 軽量540g 時短 静音 マイナスイオン グレー GRD-2501 GY ドウシシャ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-3shop%2F3612-007754.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/y-3shop_3612-007754",
+   "image": "https://item-shopping.c.yimg.jp/i/j/y-3shop_3612-007754_i_20261126231519",
    "now": 13450,
    "points": 122,
    "premium_points": 122,
@@ -923,73 +926,16 @@
    "since": "2026-12-04T13:28+09:00"
   },
   {
-   "id": "76dad9f5e7",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "Anker　Soundcore　ワイヤレスイヤホン　Liberty　5　ミッドナイトブラック　A3957N11　（北海道・沖縄・離島のみ送料必要）　在庫あり",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdendoukougu%2Fa3957n11.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/dendoukougu_a3957n11_i_20260703143053",
-   "now": 11330,
-   "points": 103,
-   "premium_points": 103,
-   "real": 11227,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "現場用品の丸亀機械工具ヤフー店",
-   "maker": "Anker",
-   "rating": 5,
-   "reviews": 3,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/dendoukougu/a3957n11.html",
-   "jan": "4571411228452",
-   "rank": true,
-   "free_real": 10914,
-   "other": 11290,
-   "save": 376,
-   "save_pct": 3,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 56,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 103,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 257,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 206,
-     "c": true
-    }
-   ],
-   "pt_max": 622,
-   "pt_max_rate": 6.0,
-   "max_real": 10708,
-   "since": "2026-12-04T13:28+09:00"
-  },
-  {
    "id": "77f1737df1",
    "genre": "ガジェット",
    "store": "yahoo",
    "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
-   "now": 22958,
+   "now": 22956,
    "points": 208,
    "premium_points": 208,
-   "real": 22750,
+   "real": 22748,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -1001,9 +947,9 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 22115,
+   "free_real": 22113,
    "other": 24178,
-   "save": 2063,
+   "save": 2065,
    "save_pct": 9,
    "pt_parts": [
     {
@@ -1033,34 +979,34 @@
    ],
    "pt_max": 1260,
    "pt_max_rate": 6.0,
-   "max_real": 21698,
+   "max_real": 21696,
    "since": "2026-12-04T13:28+09:00"
   },
   {
-   "id": "281ccf59ed",
+   "id": "5e71ac6295",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "【新品】AMDエーエムディー Ryzen 7 9700X BOX without cooler 0730143315593",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdigitalisland%2F0730143315593.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/digitalisland_0730143315593",
-   "now": 41159,
-   "points": 374,
-   "premium_points": 374,
-   "real": 40785,
+   "name": "【新品】AMD CPU Ryzen 7 9700X BOX",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F0730143315593.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/densidonya_0730143315593",
+   "now": 41124,
+   "points": 373,
+   "premium_points": 373,
+   "real": 40751,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "digitalisland",
+   "shop": "電子問屋",
    "maker": "AMD",
    "rating": 0,
    "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/digitalisland/0730143315593.html",
+   "page": "https://store.shopping.yahoo.co.jp/densidonya/0730143315593.html",
    "jan": "0730143315593",
    "rank": true,
-   "free_real": 39645,
+   "free_real": 39612,
    "other": 41315,
-   "save": 1670,
+   "save": 1703,
    "save_pct": 4,
    "pt_parts": [
     {
@@ -1072,26 +1018,26 @@
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 374,
+     "p": 373,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 935,
+     "p": 934,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 748,
+     "p": 747,
      "c": true
     }
    ],
-   "pt_max": 2262,
+   "pt_max": 2259,
    "pt_max_rate": 6.0,
-   "max_real": 38897,
-   "since": "2026-12-07T07:58+09:00"
+   "max_real": 38865,
+   "since": "2026-12-07T13:20+09:00"
   },
   {
    "id": "9a000dce23",
@@ -1270,7 +1216,7 @@
    "store": "yahoo",
    "name": "GIGABYTE｜ギガバイト GIGABYTE B850 AORUS ELITE-P ICE マザーボード 『神鷹凛モデル』 B850AORUSELITE-P-ICE 返品種別B",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4719331882488-44-72878.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4719331882488-44-72878",
+   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4719331882488-44-72878_i_20261125105708",
    "now": 40800,
    "points": 370,
    "premium_points": 370,
@@ -1327,11 +1273,11 @@
    "store": "yahoo",
    "name": "CORSAIR コルセア 電源ユニット RM850e 2025 Cybenetics Gold ATX3.1 850W/PCIe5.1/フルモジュラー CP-9020296-JP(2644147)",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-zoa%2Fitm0015890259.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/e-zoa_itm0015890259",
+   "image": "https://item-shopping.c.yimg.jp/i/j/e-zoa_itm0015890259_i_20261207105230",
    "now": 14980,
    "points": 680,
    "premium_points": 680,
-   "real": 14300,
+   "real": 14062,
    "pt_rate": 4.5,
    "end": null,
    "shop": "e-zoa",
@@ -1343,10 +1289,14 @@
    "page": "https://store.shopping.yahoo.co.jp/e-zoa/itm0015890259.html",
    "jan": "4537694358347",
    "rank": true,
-   "free_real": 14430,
+   "free_real": 14190,
    "other": 16500,
    "save": 2070,
    "save_pct": 13,
+   "note": "お店のLINEを友だち追加するとストア内全品100円OFFクーポン（値段には入れていません）",
+   "coupon": "ストア内全品250円OFFクーポン（要獲得・10,000円以上・12/14 0:00まで）",
+   "coupon_url": "https://store.shopping.yahoo.co.jp/e-zoa/itm0015890259.html",
+   "coupon_price": 14730,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1373,9 +1323,9 @@
      "c": true
     }
    ],
-   "pt_max": 822,
+   "pt_max": 808,
    "pt_max_rate": 6.0,
-   "max_real": 14158,
+   "max_real": 13922,
    "since": "2026-12-07T07:58+09:00"
   }
  ]
