@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:14+09:00",
+ "updated": "2026-12-08T19:20+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -232,7 +232,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/best-denki_1393148010_i_20220812125827",
    "now": 16240,
    "points": 147,
-   "premium_points": 1181,
+   "premium_points": 1328,
    "real": 15598,
    "pt_rate": 0.9,
    "end": null,
@@ -352,74 +352,6 @@
    "since": "2026-11-29T07:53+09:00"
   },
   {
-   "id": "90ade4478a",
-   "genre": "家電",
-   "store": "yahoo",
-   "name": "デロンギ オイルヒーター サーマルカットフィン 1500W[H771015EFSN-BK]| delonghi 電気ヒーター 静音 ヒーター 安全【保証最大5年】【メーカー公式】",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdelonghi%2F0108776315.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/delonghi_0108776315_i_20251210185209",
-   "now": 17650,
-   "points": 234,
-   "premium_points": 234,
-   "real": 25566,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "デロンギ公式Yahoo!ショッピング店",
-   "maker": "デロンギ",
-   "rating": 4.62,
-   "reviews": 52,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/delonghi/0108776315.html",
-   "jan": "4988371012623",
-   "was": 25800,
-   "off": 32,
-   "badge": "超目玉商品",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 88,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 160,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 401,
-     "c": false
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 1444,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
-     "r": 2,
-     "p": 320,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 320,
-     "c": true
-    }
-   ],
-   "pt_max": 2733,
-   "pt_max_rate": 17.0,
-   "max_real": 14917,
-   "free_real": 15237,
-   "since": "2026-12-07T19:26+09:00"
-  },
-  {
    "genre": "ガジェット",
    "store": "yahoo",
    "name": "アンカー ケーブル Anker PowerLine II 3-in-1 ケーブル ライトニング/USB-C/Micro USB端子対応ケーブル Apple MFi認証取得 iPhone XS/XS Max/XR 0.9m",
@@ -486,6 +418,84 @@
    "max_real": 1876,
    "free_real": 1917,
    "since": "2026-11-23T09:24+09:00"
+  },
+  {
+   "id": "8a5fe77e91",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "SOUNDPEATS Air6HS ワイヤレスイヤホン 2026VGP金賞 AI通話ノイズリダクション LDAC 空間オーディオ BlueTooth6.0 イヤホン探し 高音質 最大45時間再生",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgintoshop%2Fair3deluxehs.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261130132220",
+   "now": 6580,
+   "points": 59,
+   "premium_points": 59,
+   "real": 5543,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "Ginto Shop",
+   "maker": "SOUNDPEATS",
+   "rating": 4.65,
+   "reviews": 715,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
+   "jan": "4582660316203",
+   "coupon": "15%OFFクーポン（対象商品1,000円以上・12/9 0:00まで）",
+   "coupon_url": null,
+   "coupon_price": 5593,
+   "free_real": 4933,
+   "other": 5980,
+   "save": 1047,
+   "save_pct": 18,
+   "badge": "クーポンで安い",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 32,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 59,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 149,
+     "c": false
+    },
+    {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 239,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 179,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 119,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 119,
+     "c": true
+    }
+   ],
+   "pt_max": 761,
+   "pt_max_rate": 15.0,
+   "max_real": 4832,
+   "since": "2026-12-08T19:20+09:00"
   },
   {
    "id": "6c43f6310b",
@@ -942,10 +952,10 @@
    "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
-   "now": 22898,
-   "points": 208,
-   "premium_points": 208,
-   "real": 22690,
+   "now": 22868,
+   "points": 207,
+   "premium_points": 207,
+   "real": 22661,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -957,9 +967,9 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 22056,
+   "free_real": 22026,
    "other": 24178,
-   "save": 2122,
+   "save": 2152,
    "save_pct": 9,
    "pt_parts": [
     {
@@ -989,40 +999,40 @@
    ],
    "pt_max": 1258,
    "pt_max_rate": 6.0,
-   "max_real": 21640,
+   "max_real": 21610,
    "since": "2026-12-08T10:23+09:00"
   },
   {
-   "id": "281ccf59ed",
+   "id": "067890778f",
    "genre": "ガジェット",
    "store": "yahoo",
    "name": "【新品】AMDエーエムディー Ryzen 7 9700X BOX without cooler 0730143315593",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdigitalisland%2F0730143315593.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/digitalisland_0730143315593",
-   "now": 41003,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fki-zu-na%2F0730143315593.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ki-zu-na_0730143315593",
+   "now": 40999,
    "points": 372,
    "premium_points": 372,
-   "real": 40631,
+   "real": 40627,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "digitalisland",
+   "shop": "KizunaStore",
    "maker": "AMD",
    "rating": 0,
    "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/digitalisland/0730143315593.html",
+   "page": "https://store.shopping.yahoo.co.jp/ki-zu-na/0730143315593.html",
    "jan": "0730143315593",
    "rank": true,
-   "free_real": 39495,
+   "free_real": 39492,
    "other": 41315,
-   "save": 1820,
+   "save": 1823,
    "save_pct": 4,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 205,
+     "p": 204,
      "c": false
     },
     {
@@ -1044,10 +1054,10 @@
      "c": true
     }
    ],
-   "pt_max": 2253,
+   "pt_max": 2252,
    "pt_max_rate": 6.0,
-   "max_real": 38750,
-   "since": "2026-12-08T13:14+09:00"
+   "max_real": 38747,
+   "since": "2026-12-08T19:20+09:00"
   },
   {
    "id": "95f30e31e9",
