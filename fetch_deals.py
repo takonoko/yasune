@@ -15,6 +15,7 @@ import time
 import urllib.parse
 import unicodedata
 import urllib.request
+import urllib.error
 from datetime import datetime, timezone, timedelta
 
 from makers import find_maker
@@ -165,8 +166,19 @@ def call_api(genre_ids: str, start: int = 1, query: str = "", discounted: bool =
         params["affiliate_id"] = aff
     url = API + "?" + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, headers={"User-Agent": "yasune-cho/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    global API_FAILS
+    for wait in (5, 20, None):   # 混雑（429）のときは少し待ってやり直す
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or wait is None:
+                API_FAILS += 1
+                raise
+            time.sleep(wait)
+
+
+API_FAILS = 0  # Yahoo!の検索APIが失敗した回数（多すぎる回は保存しない）
 
 
 def load_mock(genre: str) -> dict:
@@ -1261,7 +1273,7 @@ def main(out_path: str) -> None:
                     add_check(best, rk["target"], rk["memo"])
                 continue
             flag = "pick" if pick else "rank"
-            same = [x for x in deals if x["id"] == best["id"]]
+            same = [x for x in deals if x.get("id") == best["id"]]  # 飲み物などは id がまだ無い
             if same:
                 same[0][flag], same[0]["_rank_target"] = True, rk["target"]
                 continue
@@ -1371,6 +1383,10 @@ def main(out_path: str) -> None:
     with open(HIST_PATH, "w", encoding="utf-8") as f:
         json.dump(PRICE_HIST, f, ensure_ascii=False)
 
+    if API_FAILS >= 10:
+        # 混雑などで取得に何度も失敗した回は、商品が少ないサイトにしないよう前回のデータを残す
+        print(f"Yahoo!の取得に{API_FAILS}回失敗したため、今回は保存しません", file=sys.stderr)
+        sys.exit(1)
     if not deals:
         # 全部失敗したときは前回のデータを残す（空のサイトにしない）
         print("掲載できる商品が0件のため、deals.json は更新しません", file=sys.stderr)
