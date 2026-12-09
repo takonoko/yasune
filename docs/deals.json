@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:40+09:00",
+ "updated": "2026-12-09T19:59+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -8,7 +8,7 @@
    "name": "象印マホービン　ZOJIRUSHI　炊飯器 5.5合 豪熱大火力 圧力IHジャー 鉄 -くろがね仕込み- 豪炎かまど釜 ホワイト　NW-YD10-WA",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4974305232328.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4974305232328_i_20260619191122",
-   "now": 41580,
+   "now": 38640,
    "points": 351,
    "premium_points": 702,
    "real": 38289,
@@ -28,32 +28,32 @@
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 207,
+     "p": 193,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 378,
+     "p": 351,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 945,
+     "p": 878,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 756,
+     "p": 702,
      "c": true
     }
    ],
-   "pt_max": 2286,
+   "pt_max": 2124,
    "pt_max_rate": 6.0,
-   "max_real": 39294,
-   "free_real": 40050,
+   "max_real": 36516,
+   "free_real": 37218,
    "since": "2026-12-05T19:05+09:00"
   },
   {
@@ -350,7 +350,7 @@
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
    "jan": "4582660316203",
-   "coupon": "20%OFFクーポン（12/10 0:00まで）",
+   "coupon": "20%OFFクーポン（1,000円以上・12/10 0:00まで）",
    "coupon_url": null,
    "coupon_price": 5330,
    "free_real": 5136,
@@ -408,7 +408,7 @@
    "shop": "美味しさは元気の源 自然の館",
    "maker": "美味しさは元気の源 自然の館",
    "rating": 4.6,
-   "reviews": 1596,
+   "reviews": 1597,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
@@ -453,25 +453,25 @@
    "since": "2026-12-07T19:26+09:00"
   },
   {
-   "id": "f26bd61cb9",
+   "id": "5c5f1dcc80",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771",
    "now": 4420,
    "points": 40,
    "premium_points": 40,
    "real": 4380,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "HJN ヤフー店",
+   "shop": "ECJOY!",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392771.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecj/21392771.html",
    "jan": "4550668292010",
    "pick": true,
    "postage": 539,
@@ -509,7 +509,7 @@
    "pt_max": 242,
    "pt_max_rate": 6.0,
    "max_real": 4178,
-   "since": "2026-12-09T13:40+09:00"
+   "since": "2026-12-09T19:59+09:00"
   },
   {
    "id": "47da7e196b",
@@ -689,25 +689,25 @@
    "since": "2026-12-08T10:23+09:00"
   },
   {
-   "id": "d82ccd2ced",
+   "id": "bb5425227a",
    "genre": "家電",
    "store": "yahoo",
-   "name": "象印 小容量圧力IH炊飯ジャー 極め炊き ブラック NP-RU05-BZ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fnp-ru05-bz.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sanrex_np-ru05-bz",
+   "name": "炊飯器 3合炊き 一人暮らし用 象印 極め炊き 圧力IH NP-RU05-BZ スレートブラック 圧力IH炊飯ジャー ZOJIRUSHI 新生活",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4974305227980.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_4974305227980",
    "now": 22700,
    "points": 206,
    "premium_points": 206,
    "real": 22494,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "サンサン マーケット",
+   "shop": "XPRICE Yahoo!店",
    "maker": "象印",
-   "rating": 3.5,
-   "reviews": 6,
+   "rating": 4.25,
+   "reviews": 8,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/sanrex/np-ru05-bz.html",
+   "page": "https://store.shopping.yahoo.co.jp/aprice/4974305227980.html",
    "jan": "4974305227980",
    "rank": true,
    "free_real": 21866,
@@ -743,7 +743,7 @@
    "pt_max": 1246,
    "pt_max_rate": 6.0,
    "max_real": 21454,
-   "since": "2026-12-09T13:40+09:00"
+   "since": "2026-12-09T19:59+09:00"
   },
   {
    "id": "4b1f315650",
@@ -874,10 +874,10 @@
    "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
-   "now": 22599,
-   "points": 205,
-   "premium_points": 205,
-   "real": 22394,
+   "now": 22519,
+   "points": 204,
+   "premium_points": 204,
+   "real": 22315,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -889,15 +889,15 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 21767,
+   "free_real": 21690,
    "other": 24178,
-   "save": 2411,
+   "save": 2488,
    "save_pct": 10,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 113,
+     "p": 112,
      "c": false
     },
     {
@@ -909,20 +909,77 @@
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 514,
+     "p": 512,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 411,
+     "p": 410,
      "c": true
     }
    ],
-   "pt_max": 1243,
+   "pt_max": 1239,
    "pt_max_rate": 6.0,
-   "max_real": 21356,
+   "max_real": 21280,
    "since": "2026-12-08T10:23+09:00"
+  },
+  {
+   "id": "6312c70461",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "AMD Ryzen 7 9800X3D BOX[ラッピング可]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F730143315289.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_730143315289",
+   "now": 57998,
+   "points": 527,
+   "premium_points": 527,
+   "real": 57471,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "測定の森Yahoo!ショッピング店",
+   "maker": "AMD",
+   "rating": 0,
+   "reviews": 0,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/730143315289.html",
+   "jan": "0730143000000",
+   "rank": true,
+   "free_real": 55864,
+   "other": 60260,
+   "save": 4396,
+   "save_pct": 7,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 289,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 527,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 1318,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 1054,
+     "c": true
+    }
+   ],
+   "pt_max": 3188,
+   "pt_max_rate": 6.0,
+   "max_real": 54810,
+   "since": "2026-12-09T19:59+09:00"
   },
   {
    "id": "6e7a258545",
