@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:09+09:00",
+ "updated": "2026-12-09T13:40+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -9,9 +9,9 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4974305232328.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4974305232328_i_20260619191122",
    "now": 41580,
-   "points": 378,
-   "premium_points": 756,
-   "real": 41202,
+   "points": 351,
+   "premium_points": 702,
+   "real": 38289,
    "pt_rate": 0.9,
    "end": null,
    "shop": "コジマYahoo!店",
@@ -408,7 +408,7 @@
    "shop": "美味しさは元気の源 自然の館",
    "maker": "美味しさは元気の源 自然の館",
    "rating": 4.6,
-   "reviews": 1593,
+   "reviews": 1596,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
@@ -453,33 +453,33 @@
    "since": "2026-12-07T19:26+09:00"
   },
   {
-   "id": "5c5f1dcc80",
+   "id": "f26bd61cb9",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771",
-   "now": 4519,
-   "points": 41,
-   "premium_points": 41,
-   "real": 4478,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771",
+   "now": 4420,
+   "points": 40,
+   "premium_points": 40,
+   "real": 4380,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "ECJOY!",
+   "shop": "HJN ヤフー店",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecj/21392771.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392771.html",
    "jan": "4550668292010",
    "pick": true,
    "postage": 539,
    "postage_pref": "東京都",
-   "free_real": 4354,
+   "free_real": 4258,
    "other": 5480,
-   "save": 587,
-   "save_pct": 11,
+   "save": 683,
+   "save_pct": 12,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -490,26 +490,26 @@
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 41,
+     "p": 40,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 102,
+     "p": 100,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 82,
+     "p": 80,
      "c": true
     }
    ],
-   "pt_max": 247,
+   "pt_max": 242,
    "pt_max_rate": 6.0,
-   "max_real": 4272,
-   "since": "2026-12-09T08:09+09:00"
+   "max_real": 4178,
+   "since": "2026-12-09T13:40+09:00"
   },
   {
    "id": "47da7e196b",
@@ -632,63 +632,6 @@
    "since": "2026-12-08T10:23+09:00"
   },
   {
-   "id": "649af9f161",
-   "genre": "家電",
-   "store": "yahoo",
-   "name": "★dyson / ダイソン Dyson V12 Detect Slim Fluffy SV46 FF2 [シルバー]【掃除機】【送料無料】",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-rise2%2Fp000000989502.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/d-rise2_p000000989502_i_20261124103145",
-   "now": 45310,
-   "points": 411,
-   "premium_points": 411,
-   "real": 44899,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "ディーライズ2号",
-   "maker": "ダイソン",
-   "rating": 0,
-   "reviews": 0,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/d-rise2/p000000989502.html",
-   "jan": "5025155139349",
-   "rank": true,
-   "free_real": 43642,
-   "other": 45197,
-   "save": 1555,
-   "save_pct": 3,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 226,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 412,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 1030,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 824,
-     "c": true
-    }
-   ],
-   "pt_max": 2492,
-   "pt_max_rate": 6.0,
-   "max_real": 42818,
-   "since": "2026-12-08T23:31+09:00"
-  },
-  {
    "id": "693a61b736",
    "genre": "家電",
    "store": "yahoo",
@@ -744,6 +687,63 @@
    "pt_max_rate": 6.0,
    "max_real": 21577,
    "since": "2026-12-08T10:23+09:00"
+  },
+  {
+   "id": "d82ccd2ced",
+   "genre": "家電",
+   "store": "yahoo",
+   "name": "象印 小容量圧力IH炊飯ジャー 極め炊き ブラック NP-RU05-BZ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fnp-ru05-bz.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/sanrex_np-ru05-bz",
+   "now": 22700,
+   "points": 206,
+   "premium_points": 206,
+   "real": 22494,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "サンサン マーケット",
+   "maker": "象印",
+   "rating": 3.5,
+   "reviews": 6,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/sanrex/np-ru05-bz.html",
+   "jan": "4974305227980",
+   "rank": true,
+   "free_real": 21866,
+   "other": 22580,
+   "save": 714,
+   "save_pct": 3,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 113,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 206,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 515,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 412,
+     "c": true
+    }
+   ],
+   "pt_max": 1246,
+   "pt_max_rate": 6.0,
+   "max_real": 21454,
+   "since": "2026-12-09T13:40+09:00"
   },
   {
    "id": "4b1f315650",
@@ -874,10 +874,10 @@
    "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
-   "now": 22699,
-   "points": 206,
-   "premium_points": 206,
-   "real": 22493,
+   "now": 22599,
+   "points": 205,
+   "premium_points": 205,
+   "real": 22394,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -889,9 +889,9 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 21864,
+   "free_real": 21767,
    "other": 24178,
-   "save": 2314,
+   "save": 2411,
    "save_pct": 10,
    "pt_parts": [
     {
@@ -903,26 +903,83 @@
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 206,
+     "p": 205,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 516,
+     "p": 514,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 413,
+     "p": 411,
      "c": true
     }
    ],
-   "pt_max": 1248,
+   "pt_max": 1243,
    "pt_max_rate": 6.0,
-   "max_real": 21451,
+   "max_real": 21356,
    "since": "2026-12-08T10:23+09:00"
+  },
+  {
+   "id": "6e7a258545",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "AMD エーエムディー Ryzen 7 5700X BOX 【国内正規品】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdospara-y%2Fic479652.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/dospara-y_ic479652_i_20221107190445",
+   "now": 29800,
+   "points": 270,
+   "premium_points": 270,
+   "real": 29530,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "ドスパラYahoo!店",
+   "maker": "AMD",
+   "rating": 4.96,
+   "reviews": 47,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/dospara-y/ic479652.html",
+   "jan": null,
+   "rank": true,
+   "free_real": 28704,
+   "other": 31980,
+   "save": 3276,
+   "save_pct": 10,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 149,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 270,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 677,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 541,
+     "c": true
+    }
+   ],
+   "pt_max": 1637,
+   "pt_max_rate": 6.0,
+   "max_real": 28163,
+   "since": "2026-12-09T13:40+09:00"
   },
   {
    "id": "95f30e31e9",
@@ -1044,11 +1101,11 @@
    "store": "yahoo",
    "name": "CORSAIR コルセア 電源ユニット RM850e 2025 Cybenetics Gold ATX3.1 850W/PCIe5.1/フルモジュラー CP-9020296-JP(2644147)",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-zoa%2Fitm0015890259.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/e-zoa_itm0015890259",
+   "image": "https://item-shopping.c.yimg.jp/i/j/e-zoa_itm0015890259_i_20261208125607",
    "now": 14980,
    "points": 680,
    "premium_points": 680,
-   "real": 14300,
+   "real": 14062,
    "pt_rate": 4.5,
    "end": null,
    "shop": "e-zoa",
@@ -1060,10 +1117,14 @@
    "page": "https://store.shopping.yahoo.co.jp/e-zoa/itm0015890259.html",
    "jan": "4537694358347",
    "rank": true,
-   "free_real": 14430,
+   "free_real": 14190,
    "other": 16500,
    "save": 2070,
    "save_pct": 13,
+   "note": "お店のLINEを友だち追加するとストア内全品100円OFFクーポン（値段には入れていません）",
+   "coupon": "ストア内全品250円OFFクーポン（要獲得・10,000円以上・12/14 0:00まで）",
+   "coupon_url": "https://store.shopping.yahoo.co.jp/e-zoa/itm0015890259.html",
+   "coupon_price": 14730,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1090,9 +1151,9 @@
      "c": true
     }
    ],
-   "pt_max": 822,
+   "pt_max": 808,
    "pt_max_rate": 6.0,
-   "max_real": 14158,
+   "max_real": 13922,
    "since": "2026-12-09T08:09+09:00"
   }
  ]
