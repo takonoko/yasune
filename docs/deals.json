@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:07+09:00",
+ "updated": "2026-12-10T08:22+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -10,7 +10,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4974305232328_i_20260619191122",
    "now": 38640,
    "points": 351,
-   "premium_points": 3864,
+   "premium_points": 3512,
    "real": 38289,
    "pt_rate": 0.9,
    "end": null,
@@ -44,16 +44,34 @@
      "c": false
     },
     {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 1405,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 1053,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 702,
+     "c": true
+    },
+    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 702,
      "c": true
     }
    ],
-   "pt_max": 2124,
-   "pt_max_rate": 6.0,
-   "max_real": 36516,
-   "free_real": 37218,
+   "pt_max": 5284,
+   "pt_max_rate": 15.0,
+   "max_real": 33356,
+   "free_real": 34058,
    "since": "2026-12-05T19:05+09:00"
   },
   {
@@ -99,16 +117,34 @@
      "c": false
     },
     {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 206,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 155,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 103,
+     "c": true
+    },
+    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 103,
      "c": true
     }
    ],
-   "pt_max": 310,
-   "pt_max_rate": 6.0,
-   "max_real": 5270,
-   "free_real": 5373,
+   "pt_max": 774,
+   "pt_max_rate": 15.0,
+   "max_real": 4806,
+   "free_real": 4909,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -154,16 +190,34 @@
      "c": false
     },
     {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 79,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 59,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 39,
+     "c": true
+    },
+    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 39,
      "c": true
     }
    ],
-   "pt_max": 117,
-   "pt_max_rate": 6.0,
-   "max_real": 2073,
-   "free_real": 2112,
+   "pt_max": 294,
+   "pt_max_rate": 15.0,
+   "max_real": 1896,
+   "free_real": 1935,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -176,7 +230,7 @@
    "now": 16240,
    "points": 147,
    "premium_points": 1033,
-   "real": 16093,
+   "real": 15598,
    "pt_rate": 0.9,
    "end": null,
    "shop": "ベスト電器Yahoo!店",
@@ -189,6 +243,9 @@
    "jan": "4974305221896",
    "badge": "爆買いタコの注目",
    "note": "対象者限定の500円OFFクーポンあり（もらえる人だけ・11/24 23:00まで）。値段には入れていません",
+   "coupon": "対象商品500円OFFクーポン（要獲得・12/11 23:00まで）",
+   "coupon_url": "https://store.shopping.yahoo.co.jp/best-denki/1393148010.html",
+   "coupon_price": 15740,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -209,16 +266,28 @@
      "c": false
     },
     {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 590,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 295,
+     "c": true
+    },
+    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 295,
      "c": true
     }
    ],
-   "pt_max": 892,
-   "pt_max_rate": 6.0,
-   "max_real": 15348,
-   "free_real": 15643,
+   "pt_max": 1722,
+   "pt_max_rate": 12.0,
+   "max_real": 14018,
+   "free_real": 14304,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -317,16 +386,34 @@
      "c": false
     },
     {
+     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
+     "r": 9,
+     "p": 187,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 62,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 41,
+     "c": true
+    },
+    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 41,
      "c": true
     }
    ],
-   "pt_max": 124,
-   "pt_max_rate": 6.0,
-   "max_real": 2166,
-   "free_real": 2207,
+   "pt_max": 414,
+   "pt_max_rate": 20.0,
+   "max_real": 1876,
+   "free_real": 1917,
    "since": "2026-11-23T09:24+09:00"
   },
   {
@@ -339,7 +426,7 @@
    "now": 6580,
    "points": 59,
    "premium_points": 59,
-   "real": 5283,
+   "real": 5543,
    "pt_rate": 0.9,
    "end": null,
    "shop": "Ginto Shop",
@@ -350,13 +437,13 @@
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
    "jan": "4582660316203",
-   "coupon": "20%OFFクーポン（1,000円以上・12/10 0:00まで）",
+   "coupon": "15%OFFクーポン（対象商品1,000円以上・12/12 0:00まで）",
    "coupon_url": null,
-   "coupon_price": 5330,
-   "free_real": 5136,
+   "coupon_price": 5593,
+   "free_real": 4933,
    "other": 5980,
-   "save": 844,
-   "save_pct": 14,
+   "save": 1047,
+   "save_pct": 18,
    "badge": "クーポンで安い",
    "pt_parts": [
     {
@@ -378,15 +465,33 @@
      "c": false
     },
     {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 239,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 179,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 119,
+     "c": true
+    },
+    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 119,
      "c": true
     }
    ],
-   "pt_max": 290,
-   "pt_max_rate": 6.0,
-   "max_real": 5040,
+   "pt_max": 761,
+   "pt_max_rate": 15.0,
+   "max_real": 4832,
    "since": "2026-12-08T19:20+09:00"
   },
   {
@@ -413,10 +518,10 @@
    "coupon": "50%OFFクーポン（12/11 10:00まで）",
    "coupon_url": null,
    "coupon_price": 1799,
-   "free_real": 1733,
+   "free_real": 1584,
    "other": 3700,
-   "save": 1967,
-   "save_pct": 53,
+   "save": 2116,
+   "save_pct": 57,
    "badge": "クーポンで安い",
    "pt_parts": [
     {
@@ -438,37 +543,55 @@
      "c": false
     },
     {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 133,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 99,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 66,
+     "c": true
+    },
+    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 66,
      "c": true
     }
    ],
-   "pt_max": 99,
-   "pt_max_rate": 6.0,
-   "max_real": 1700,
+   "pt_max": 248,
+   "pt_max_rate": 15.0,
+   "max_real": 1551,
    "since": "2026-12-07T19:26+09:00"
   },
   {
-   "id": "f26bd61cb9",
+   "id": "5c5f1dcc80",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771",
    "now": 4420,
    "points": 40,
    "premium_points": 40,
    "real": 4380,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "HJN ヤフー店",
+   "shop": "ECJOY!",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392771.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecj/21392771.html",
    "jan": "4550668292010",
    "pick": true,
    "postage": 539,
@@ -506,7 +629,7 @@
    "pt_max": 242,
    "pt_max_rate": 6.0,
    "max_real": 4178,
-   "since": "2026-12-10T00:07+09:00"
+   "since": "2026-12-10T08:22+09:00"
   },
   {
    "id": "47da7e196b",
@@ -530,10 +653,10 @@
    "page": "https://store.shopping.yahoo.co.jp/e-goods/ry1105917.html",
    "jan": "4550767144791",
    "pick": true,
-   "free_real": 12234,
+   "free_real": 11634,
    "other": 12800,
-   "save": 566,
-   "save_pct": 4,
+   "save": 1166,
+   "save_pct": 9,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -560,15 +683,27 @@
      "c": true
     },
     {
+     "t": "ボーナスストアPlus 優良ストアでさらに+3%【対象ストア限定】",
+     "r": 3,
+     "p": 360,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 240,
+     "c": true
+    },
+    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 240,
      "c": true
     }
    ],
-   "pt_max": 1206,
-   "pt_max_rate": 10.0,
-   "max_real": 11994,
+   "pt_max": 1806,
+   "pt_max_rate": 15.0,
+   "max_real": 11394,
    "since": "2026-12-08T10:23+09:00"
   },
   {
@@ -634,7 +769,7 @@
    "store": "yahoo",
    "name": "【東証上場の安心企業】【新品・在庫★】EE-DG50-WA ●象印 スチーム式加湿器 4.0L [ホワイト] (EE-DG50)",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fee-dg50-wa.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/mitene-kakaku_ee-dg50-wa",
+   "image": "https://item-shopping.c.yimg.jp/i/j/mitene-kakaku_ee-dg50-wa_i_20260902164655",
    "now": 19680,
    "points": 357,
    "premium_points": 357,
@@ -768,8 +903,6 @@
    "other": 22580,
    "save": 714,
    "save_pct": 3,
-   "note": "お店のLINEを友だち追加するとストア内全品100円OFFクーポン（5,000円以上・値段には入れていません） ／ 最大で「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使えると実質21,354円（使える人だけ）",
-   "max_coupon": "ストア内全品100円OFFクーポン（LINE友だち追加で）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -798,8 +931,7 @@
    ],
    "pt_max": 1246,
    "pt_max_rate": 6.0,
-   "max_real": 21354,
-   "max_note": "最大の実質は「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
+   "max_real": 21454,
    "since": "2026-12-09T19:59+09:00"
   },
   {
@@ -828,8 +960,6 @@
    "other": 20970,
    "save": 760,
    "save_pct": 4,
-   "note": "お店のLINEを友だち追加するとストア内全品100円OFFクーポン（5,000円以上・値段には入れていません） ／ 最大で「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使えると実質19,729円（使える人だけ）",
-   "max_coupon": "ストア内全品100円OFFクーポン（LINE友だち追加で）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -858,8 +988,7 @@
    ],
    "pt_max": 1151,
    "pt_max_rate": 6.0,
-   "max_real": 19729,
-   "max_note": "最大の実質は「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
+   "max_real": 19829,
    "since": "2026-12-08T10:23+09:00"
   },
   {
@@ -888,8 +1017,6 @@
    "other": 19402,
    "save": 762,
    "save_pct": 4,
-   "note": "お店のLINEを友だち追加するとストア内全品100円OFFクーポン（5,000円以上・値段には入れていません） ／ 最大で「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使えると実質18,189円（使える人だけ）",
-   "max_coupon": "ストア内全品100円OFFクーポン（LINE友だち追加で）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -918,8 +1045,7 @@
    ],
    "pt_max": 1061,
    "pt_max_rate": 6.0,
-   "max_real": 18189,
-   "max_note": "最大の実質は「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
+   "max_real": 18289,
    "since": "2026-12-08T10:23+09:00"
   },
   {
@@ -929,10 +1055,10 @@
    "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
-   "now": 22419,
-   "points": 203,
-   "premium_points": 203,
-   "real": 22216,
+   "now": 22299,
+   "points": 202,
+   "premium_points": 202,
+   "real": 22097,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -944,97 +1070,40 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 21593,
+   "free_real": 21479,
    "other": 24178,
-   "save": 2585,
+   "save": 2699,
    "save_pct": 11,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 112,
+     "p": 111,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 204,
+     "p": 202,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 510,
+     "p": 507,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 408,
+     "p": 405,
      "c": true
     }
    ],
-   "pt_max": 1234,
+   "pt_max": 1225,
    "pt_max_rate": 6.0,
-   "max_real": 21185,
+   "max_real": 21074,
    "since": "2026-12-08T10:23+09:00"
-  },
-  {
-   "id": "6312c70461",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "AMD Ryzen 7 9800X3D BOX[ラッピング可]",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F730143315289.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_730143315289_i_20250514130002",
-   "now": 57998,
-   "points": 527,
-   "premium_points": 527,
-   "real": 57471,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "測定の森Yahoo!ショッピング店",
-   "maker": "AMD",
-   "rating": 0,
-   "reviews": 0,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/730143315289.html",
-   "jan": "0730143000000",
-   "rank": true,
-   "free_real": 55864,
-   "other": 60260,
-   "save": 4396,
-   "save_pct": 7,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 289,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 527,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 1318,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 1054,
-     "c": true
-    }
-   ],
-   "pt_max": 3188,
-   "pt_max_rate": 6.0,
-   "max_real": 54810,
-   "since": "2026-12-09T19:59+09:00"
   },
   {
    "id": "6e7a258545",
@@ -1156,7 +1225,7 @@
    "store": "yahoo",
    "name": "GIGABYTE B850 AORUS ELITE-P ICE ATXマザーボード メーカー直送",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4719331882488.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_4719331882488",
+   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_4719331882488_i_20261119152519",
    "now": 40800,
    "points": 1112,
    "premium_points": 1112,
@@ -1213,7 +1282,7 @@
    "store": "yahoo",
    "name": "CORSAIR｜コルセア RM850e -2025- ATX 3.1準拠 PCIe 5.1対応 電源ユニット 850W (ブラック) CP-9020296-JP 返品種別B",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4537694358347-44-74741.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4537694358347-44-74741",
+   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4537694358347-44-74741_i_20251216105322",
    "now": 14980,
    "points": 136,
    "premium_points": 136,
