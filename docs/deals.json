@@ -1,6 +1,81 @@
 {
- "updated": "2026-12-10T08:22+09:00",
+ "updated": "2026-12-10T13:58+09:00",
  "deals": [
+  {
+   "id": "6ea71d486c",
+   "genre": "日用品",
+   "store": "yahoo",
+   "name": "【ポイント15倍！12/1 3:00-31迄】スコッティ フラワーパック 3倍長持ち トイレット ダブル 12ロール×4個 | トイレットペーパー 3倍巻き まとめ買い 備蓄用 長",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4901750227401-4.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/beisia_4901750227401-4_i_20250421175204",
+   "now": 6480,
+   "points": 883,
+   "premium_points": 883,
+   "real": 5318,
+   "pt_rate": 13.6,
+   "end": null,
+   "shop": "ベイシア ヤフーショップ",
+   "maker": "クリネックス",
+   "rating": 4.91,
+   "reviews": 23,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/beisia/4901750227401-4.html",
+   "jan": "4901750227401",
+   "free_real": 5597,
+   "other": 6218,
+   "save": 327,
+   "save_pct": 5,
+   "badge": "爆買いタコおすすめ",
+   "pick": true,
+   "comment": "48ロールで量はすごいけど、置き場所さえあれば家まで運んでくれるから楽。3倍長持ちで交換の手間が少なく、やわらかくて香り付き。",
+   "note": "お店のLINEを友だち追加するとストア内全品300円OFFクーポン（3,000円以上・値段には入れていません）",
+   "coupon": "ストア内全品5％OFFクーポン（要獲得・3,000円以上・値引き1,000円まで・12/11 0:00まで）",
+   "coupon_url": "https://store.shopping.yahoo.co.jp/beisia/4901750227401-4.html",
+   "coupon_price": 6156,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 32,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 58,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 147,
+     "c": false
+    },
+    {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 235,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlusでさらに+2%【対象ストア限定】",
+     "r": 2,
+     "p": 117,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 117,
+     "c": true
+    }
+   ],
+   "pt_max": 670,
+   "pt_max_rate": 12.0,
+   "max_real": 5486,
+   "since": "2026-12-10T13:58+09:00"
+  },
   {
    "id": "43b0a0c256",
    "genre": "家電",
@@ -9,10 +84,10 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4974305232328.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4974305232328_i_20260619191122",
    "now": 38640,
-   "points": 351,
+   "points": 3512,
    "premium_points": 3512,
-   "real": 38289,
-   "pt_rate": 0.9,
+   "real": 35128,
+   "pt_rate": 9.1,
    "end": null,
    "shop": "コジマYahoo!店",
    "maker": "象印",
@@ -90,7 +165,7 @@
    "shop": "LeTAO ルタオ Yahoo!ショッピング店",
    "maker": "ルタオ",
    "rating": 4.82,
-   "reviews": 4973,
+   "reviews": 4974,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/letao/f808.html",
@@ -229,7 +304,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/best-denki_1393148010_i_20220812125827",
    "now": 16240,
    "points": 147,
-   "premium_points": 1033,
+   "premium_points": 1476,
    "real": 15598,
    "pt_rate": 0.9,
    "end": null,
@@ -510,7 +585,7 @@
    "shop": "美味しさは元気の源 自然の館",
    "maker": "美味しさは元気の源 自然の館",
    "rating": 4.6,
-   "reviews": 1597,
+   "reviews": 1598,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
@@ -573,16 +648,73 @@
    "since": "2026-12-07T19:26+09:00"
   },
   {
+   "id": "1ac3fdc31d",
+   "genre": "日用品",
+   "store": "yahoo",
+   "name": "☆ Gillette ジレット フュージョン マニュアル 替刃 12個入 カミソリ 髭剃り 男性用 メンズ 極薄５枚刃 深剃り 長持ち 大容量パック 送料無料",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvaluemarket2%2Frt1-4987176032638.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/valuemarket2_rt1-4987176032638",
+   "now": 4176,
+   "points": 37,
+   "premium_points": 37,
+   "real": 4139,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "ハッピーライフスタイルショップ",
+   "maker": "P&G",
+   "rating": 4.89,
+   "reviews": 9,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/valuemarket2/rt1-4987176032638.html",
+   "jan": "4987176032638",
+   "pick": true,
+   "free_real": 4025,
+   "other": 4579,
+   "save": 554,
+   "save_pct": 12,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 20,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 37,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 94,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 75,
+     "c": true
+    }
+   ],
+   "pt_max": 226,
+   "pt_max_rate": 6.0,
+   "max_real": 3950,
+   "since": "2026-12-10T13:58+09:00"
+  },
+  {
    "id": "5c5f1dcc80",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771",
-   "now": 4420,
-   "points": 40,
-   "premium_points": 40,
-   "real": 4380,
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771_i_20251127175024",
+   "now": 4186,
+   "points": 38,
+   "premium_points": 38,
+   "real": 4148,
    "pt_rate": 0.9,
    "end": null,
    "shop": "ECJOY!",
@@ -596,39 +728,39 @@
    "pick": true,
    "postage": 539,
    "postage_pref": "東京都",
-   "free_real": 4258,
+   "free_real": 4033,
    "other": 5480,
-   "save": 683,
-   "save_pct": 12,
+   "save": 908,
+   "save_pct": 17,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 22,
+     "p": 20,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 40,
+     "p": 38,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 100,
+     "p": 95,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 80,
+     "p": 76,
      "c": true
     }
    ],
-   "pt_max": 242,
+   "pt_max": 229,
    "pt_max_rate": 6.0,
-   "max_real": 4178,
+   "max_real": 3957,
    "since": "2026-12-10T08:22+09:00"
   },
   {
@@ -770,11 +902,11 @@
    "name": "【東証上場の安心企業】【新品・在庫★】EE-DG50-WA ●象印 スチーム式加湿器 4.0L [ホワイト] (EE-DG50)",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fee-dg50-wa.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/mitene-kakaku_ee-dg50-wa_i_20260902164655",
-   "now": 19680,
-   "points": 357,
-   "premium_points": 357,
-   "real": 19323,
-   "pt_rate": 1.8,
+   "now": 19679,
+   "points": 178,
+   "premium_points": 178,
+   "real": 19501,
+   "pt_rate": 0.9,
    "end": null,
    "shop": "見てね価格Yahoo!店",
    "maker": "象印",
@@ -785,9 +917,9 @@
    "page": "https://store.shopping.yahoo.co.jp/mitene-kakaku/ee-dg50-wa.html",
    "jan": "4974305232533",
    "rank": true,
-   "free_real": 18957,
+   "free_real": 18956,
    "other": 19600,
-   "save": 643,
+   "save": 644,
    "save_pct": 3,
    "pt_parts": [
     {
@@ -817,7 +949,7 @@
    ],
    "pt_max": 1080,
    "pt_max_rate": 6.0,
-   "max_real": 18600,
+   "max_real": 18599,
    "since": "2026-12-10T00:07+09:00"
   },
   {
@@ -1055,10 +1187,10 @@
    "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
-   "now": 22299,
-   "points": 202,
-   "premium_points": 202,
-   "real": 22097,
+   "now": 22209,
+   "points": 201,
+   "premium_points": 201,
+   "real": 22008,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -1070,10 +1202,10 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 21479,
+   "free_real": 21391,
    "other": 24178,
-   "save": 2699,
-   "save_pct": 11,
+   "save": 2787,
+   "save_pct": 12,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1090,19 +1222,19 @@
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 507,
+     "p": 505,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 405,
+     "p": 404,
      "c": true
     }
    ],
-   "pt_max": 1225,
+   "pt_max": 1222,
    "pt_max_rate": 6.0,
-   "max_real": 21074,
+   "max_real": 20987,
    "since": "2026-12-08T10:23+09:00"
   },
   {
