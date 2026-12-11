@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:53+09:00",
+ "updated": "2026-12-12T00:00+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -194,7 +194,7 @@
    "now": 16240,
    "points": 147,
    "premium_points": 1476,
-   "real": 15598,
+   "real": 16093,
    "pt_rate": 0.9,
    "end": null,
    "shop": "ベスト電器Yahoo!店",
@@ -206,10 +206,8 @@
    "page": "https://store.shopping.yahoo.co.jp/best-denki/1393148010.html",
    "jan": "4974305221896",
    "badge": "爆買いタコの注目",
-   "note": "対象者限定の500円OFFクーポンあり（もらえる人だけ・11/24 23:00まで）。値段には入れていません",
-   "coupon": "対象商品500円OFFクーポン（要獲得・12/11 23:00まで）",
-   "coupon_url": "https://store.shopping.yahoo.co.jp/best-denki/1393148010.html",
-   "coupon_price": 15740,
+   "note": "対象者限定の500円OFFクーポンあり（もらえる人だけ・11/24 23:00まで）。値段には入れていません ／ 最大で「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使えると実質14,658円（使える人だけ）",
+   "max_coupon": "ストア内全品100円OFFクーポン（LINE友だち追加で）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -242,10 +240,11 @@
      "c": true
     }
    ],
-   "pt_max": 1436,
+   "pt_max": 1482,
    "pt_max_rate": 10.0,
-   "max_real": 14304,
-   "free_real": 14590,
+   "max_real": 14658,
+   "free_real": 15053,
+   "max_note": "最大の実質は「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -618,38 +617,38 @@
    "since": "2026-12-11T00:07+09:00"
   },
   {
-   "id": "f26bd61cb9",
+   "id": "cf5a87b588",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771",
-   "now": 4017,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj30%2F21392771.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj30_21392771",
+   "now": 3984,
    "points": 36,
    "premium_points": 36,
-   "real": 3981,
+   "real": 3948,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "HJN ヤフー店",
+   "shop": "エクセレントショップ",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392771.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj30/21392771.html",
    "jan": "4550668292010",
    "pick": true,
    "postage": 539,
    "postage_pref": "東京都",
-   "free_real": 3870,
+   "free_real": 3839,
    "other": 5480,
-   "save": 1071,
+   "save": 1102,
    "save_pct": 20,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 20,
+     "p": 19,
      "c": false
     },
     {
@@ -661,20 +660,20 @@
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 91,
+     "p": 90,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 73,
+     "p": 72,
      "c": true
     }
    ],
-   "pt_max": 220,
+   "pt_max": 217,
    "pt_max_rate": 6.0,
-   "max_real": 3797,
-   "since": "2026-12-11T19:53+09:00"
+   "max_real": 3767,
+   "since": "2026-12-12T00:00+09:00"
   },
   {
    "id": "47da7e196b",
@@ -745,7 +744,7 @@
    "store": "yahoo",
    "name": "【東証上場の安心企業】【新品・在庫★】EE-DG50-WA ●象印 スチーム式加湿器 4.0L [ホワイト] (EE-DG50)",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmitene-kakaku%2Fee-dg50-wa.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/mitene-kakaku_ee-dg50-wa",
+   "image": "https://item-shopping.c.yimg.jp/i/j/mitene-kakaku_ee-dg50-wa_i_20260902164655",
    "now": 19600,
    "points": 356,
    "premium_points": 356,
@@ -968,73 +967,16 @@
    "since": "2026-12-08T10:23+09:00"
   },
   {
-   "id": "a9967abdbc",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "『新品外箱傷みあり』Apple(アップル) AirPods 5 MKFW4J/A ※1年保証開始済み商品",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F4549995725049-hosyou.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/noahshoping_4549995725049-hosyou",
-   "now": 20600,
-   "points": 187,
-   "premium_points": 187,
-   "real": 20413,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "ノア商社Yahoo!店",
-   "maker": "Apple",
-   "rating": 4.75,
-   "reviews": 4,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/noahshoping/4549995725049-hosyou.html",
-   "jan": "4549995725049",
-   "rank": true,
-   "free_real": 19842,
-   "other": 20653,
-   "save": 811,
-   "save_pct": 4,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 103,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 187,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 468,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 374,
-     "c": true
-    }
-   ],
-   "pt_max": 1132,
-   "pt_max_rate": 6.0,
-   "max_real": 19468,
-   "since": "2026-12-11T19:53+09:00"
-  },
-  {
    "id": "77f1737df1",
    "genre": "ガジェット",
    "store": "yahoo",
    "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531",
-   "now": 22128,
-   "points": 201,
-   "premium_points": 201,
-   "real": 21927,
+   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
+   "now": 22088,
+   "points": 200,
+   "premium_points": 200,
+   "real": 21888,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -1046,9 +988,9 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 21315,
+   "free_real": 21276,
    "other": 24178,
-   "save": 2863,
+   "save": 2902,
    "save_pct": 12,
    "pt_parts": [
     {
@@ -1060,7 +1002,7 @@
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 201,
+     "p": 200,
      "c": false
     },
     {
@@ -1072,70 +1014,13 @@
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 402,
+     "p": 401,
      "c": true
     }
    ],
-   "pt_max": 1215,
+   "pt_max": 1213,
    "pt_max_rate": 6.0,
-   "max_real": 20913,
-   "since": "2026-12-11T19:53+09:00"
-  },
-  {
-   "id": "6312c70461",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "AMD Ryzen 7 9800X3D BOX[ラッピング可]",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F730143315289.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_730143315289",
-   "now": 57998,
-   "points": 527,
-   "premium_points": 527,
-   "real": 57471,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "測定の森Yahoo!ショッピング店",
-   "maker": "AMD",
-   "rating": 0,
-   "reviews": 0,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/730143315289.html",
-   "jan": "0730143000000",
-   "rank": true,
-   "free_real": 55864,
-   "other": 60260,
-   "save": 4396,
-   "save_pct": 7,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 289,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 527,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 1318,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 1054,
-     "c": true
-    }
-   ],
-   "pt_max": 3188,
-   "pt_max_rate": 6.0,
-   "max_real": 54810,
+   "max_real": 20875,
    "since": "2026-12-11T19:53+09:00"
   },
   {
