@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:30+09:00",
+ "updated": "2026-12-11T13:53+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -194,7 +194,7 @@
    "now": 16240,
    "points": 147,
    "premium_points": 1476,
-   "real": 15598,
+   "real": 16093,
    "pt_rate": 0.9,
    "end": null,
    "shop": "ベスト電器Yahoo!店",
@@ -207,9 +207,6 @@
    "jan": "4974305221896",
    "badge": "爆買いタコの注目",
    "note": "対象者限定の500円OFFクーポンあり（もらえる人だけ・11/24 23:00まで）。値段には入れていません",
-   "coupon": "対象商品500円OFFクーポン（要獲得・12/11 23:00まで）",
-   "coupon_url": "https://store.shopping.yahoo.co.jp/best-denki/1393148010.html",
-   "coupon_price": 15740,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -242,10 +239,10 @@
      "c": true
     }
    ],
-   "pt_max": 1436,
+   "pt_max": 1482,
    "pt_max_rate": 10.0,
-   "max_real": 14304,
-   "free_real": 14590,
+   "max_real": 14758,
+   "free_real": 15053,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -322,14 +319,12 @@
    "shop": "靴下の岡本公式 Yahoo!ショッピング店",
    "maker": "靴下サプリ",
    "rating": 4.74,
-   "reviews": 106,
+   "reviews": 107,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/okamoto-official/b329992.html",
    "jan": "4550311357288",
    "badge": "超目玉商品",
-   "note": "お店のLINEを友だち追加するとストア内全品200円OFFクーポン（3,500円以上・値段には入れていません） ／ 最大で「ストア内全品200円OFFクーポン（LINE友だち追加で）」も使えると実質3,041円（使える人だけ）",
-   "max_coupon": "ストア内全品200円OFFクーポン（LINE友だち追加で）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -364,9 +359,8 @@
    ],
    "pt_max": 323,
    "pt_max_rate": 10.0,
-   "max_real": 3041,
+   "max_real": 3241,
    "free_real": 3305,
-   "max_note": "最大の実質は「ストア内全品200円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
    "since": "2026-12-11T08:30+09:00"
   },
   {
@@ -501,24 +495,21 @@
    "now": 3598,
    "points": 33,
    "premium_points": 33,
-   "real": 1783,
+   "real": 3565,
    "pt_rate": 0.9,
    "end": null,
    "shop": "美味しさは元気の源 自然の館",
    "maker": "美味しさは元気の源 自然の館",
    "rating": 4.6,
-   "reviews": 1601,
+   "reviews": 1602,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
    "jan": "4946763051315",
-   "coupon": "50%OFFクーポン（12/11 10:00まで）",
-   "coupon_url": null,
-   "coupon_price": 1799,
-   "free_real": 1666,
+   "free_real": 3332,
    "other": 3700,
-   "save": 2034,
-   "save_pct": 55,
+   "save": 368,
+   "save_pct": 10,
    "badge": "クーポンで安い",
    "pt_parts": [
     {
@@ -552,9 +543,9 @@
      "c": true
     }
    ],
-   "pt_max": 166,
+   "pt_max": 332,
    "pt_max_rate": 10.0,
-   "max_real": 1633,
+   "max_real": 3266,
    "since": "2026-12-07T19:26+09:00"
   },
   {
@@ -639,7 +630,7 @@
    "shop": "まぐろのヤマシタYahoo! JAPAN店",
    "maker": "ブランド登録なし",
    "rating": 4.62,
-   "reviews": 2100,
+   "reviews": 2101,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000001.html",
@@ -684,25 +675,25 @@
    "since": "2026-12-11T00:07+09:00"
   },
   {
-   "id": "f26bd61cb9",
+   "id": "5c5f1dcc80",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392771.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392771",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392771.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392771",
    "now": 4017,
    "points": 36,
    "premium_points": 36,
    "real": 3981,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "HJN ヤフー店",
+   "shop": "ECJOY!",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392771.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecj/21392771.html",
    "jan": "4550668292010",
    "pick": true,
    "postage": 539,
@@ -740,7 +731,7 @@
    "pt_max": 220,
    "pt_max_rate": 6.0,
    "max_real": 3797,
-   "since": "2026-12-11T08:30+09:00"
+   "since": "2026-12-11T13:53+09:00"
   },
   {
    "id": "47da7e196b",
@@ -918,63 +909,6 @@
    "pt_max_rate": 6.0,
    "max_real": 21454,
    "since": "2026-12-09T19:59+09:00"
-  },
-  {
-   "id": "4b1f315650",
-   "genre": "家電",
-   "store": "yahoo",
-   "name": "加湿空気清浄機 シャープ KC-T50-W プラズマクラスター7000 ホワイト系 SHARP (空清23畳/加湿14畳まで) 加湿器 花粉対策 除菌 脱臭 集じん リビング 新生活",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F2980000205811.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/aprice_2980000205811_i_20260402111217",
-   "now": 20980,
-   "points": 190,
-   "premium_points": 190,
-   "real": 20790,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "XPRICE Yahoo!店",
-   "maker": "シャープ",
-   "rating": 4.62,
-   "reviews": 992,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/aprice/2980000205811.html",
-   "jan": "4550556135856",
-   "rank": true,
-   "free_real": 20210,
-   "other": 20970,
-   "save": 760,
-   "save_pct": 4,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 104,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 190,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 476,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 381,
-     "c": true
-    }
-   ],
-   "pt_max": 1151,
-   "pt_max_rate": 6.0,
-   "max_real": 19829,
-   "since": "2026-12-08T10:23+09:00"
   },
   {
    "id": "23d6c84dd0",
@@ -1202,63 +1136,6 @@
    "pt_max": 2242,
    "pt_max_rate": 6.0,
    "max_real": 38558,
-   "since": "2026-12-10T00:07+09:00"
-  },
-  {
-   "id": "736e9f1d64",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "CORSAIR｜コルセア RM850e -2025- ATX 3.1準拠 PCIe 5.1対応 電源ユニット 850W (ブラック) CP-9020296-JP 返品種別B",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4537694358347-44-74741.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4537694358347-44-74741_i_20251216105322",
-   "now": 14980,
-   "points": 136,
-   "premium_points": 1361,
-   "real": 14844,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "Joshin web",
-   "maker": "CORSAIR",
-   "rating": 0,
-   "reviews": 2,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/joshin/4537694358347-44-74741.html",
-   "jan": "4537694358347",
-   "rank": true,
-   "free_real": 14430,
-   "other": 16500,
-   "save": 2070,
-   "save_pct": 13,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 74,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 136,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 340,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 272,
-     "c": true
-    }
-   ],
-   "pt_max": 822,
-   "pt_max_rate": 6.0,
-   "max_real": 14158,
    "since": "2026-12-10T00:07+09:00"
   }
  ]
