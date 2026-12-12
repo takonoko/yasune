@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T16:12:06+09:00",
+ "checked": "2026-12-13T00:13:19+09:00",
  "items": [
   {
    "id": "8a5fe77e91",
@@ -10,13 +10,13 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261209195045",
    "now": 6580,
    "target": 5980,
-   "coupon_yen": 1316,
+   "coupon_yen": 987,
    "coupon_min": 1000,
-   "coupon_end": "2026-12-13T00:00:00+09:00",
-   "coupon_text": "20%OFFクーポン（1,000円以上・時間限定・12/13 0:00まで）",
-   "total": 5205,
-   "save": 775,
-   "checked": "2026-12-12"
+   "coupon_end": "2026-12-14T00:00:00+09:00",
+   "coupon_text": "15%OFFクーポン（12/14 0:00まで）",
+   "total": 5534,
+   "save": 446,
+   "checked": "2026-12-13"
   },
   {
    "id": "a9967abdbc",
@@ -30,10 +30,27 @@
    "coupon_yen": 1000,
    "coupon_min": 15000,
    "coupon_end": "2026-12-16T00:00:00+09:00",
-   "coupon_text": "1,000円OFFクーポン（15,000円以上・12/16 0:00まで・Yahoo!ショッピング発行）",
+   "coupon_text": "1,000円OFFクーポン（15,000円以上・12/16 0:00まで）",
    "total": 19869,
    "save": 784,
-   "checked": "2026-12-12"
+   "checked": "2026-12-13"
+  },
+  {
+   "id": "1423f700ae",
+   "page": "https://store.shopping.yahoo.co.jp/petforestvalor/pf-4562358788574.html",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetforestvalor%2Fpf-4562358788574.html",
+   "name": "◇ニュートロ　ワイルドレシピ　超小型犬〜小型犬用　成犬用　サーモン　4kg",
+   "genre": "日用品",
+   "image": "https://item-shopping.c.yimg.jp/i/j/petforestvalor_pf-4562358788574",
+   "now": 6979,
+   "target": 6980,
+   "coupon_yen": 200,
+   "coupon_min": 6000,
+   "coupon_end": "2026-12-14T00:00:00+09:00",
+   "coupon_text": "200円OFFクーポン（6,000円以上・12/14 0:00まで）",
+   "total": 6524,
+   "save": 456,
+   "checked": "2026-12-13"
   },
   {
    "id": "f57aa05398",
