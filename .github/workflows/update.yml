@@ -26,6 +26,8 @@ jobs:
           YAHOO_APPID: ${{ secrets.YAHOO_APPID }}
           VC_AFFILIATE_ID: ${{ secrets.VC_AFFILIATE_ID }}
         run: python fetch_deals.py docs/deals.json
+      - name: リンクにバリューコマースの番号が付いているか確認
+        run: python fix_links.py
       - name: 検索用の商品ページとサイトマップを作る
         run: python gen_pages.py
       - name: 変更があれば保存
