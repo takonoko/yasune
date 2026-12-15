@@ -1,0 +1,41 @@
+name: リンクの番号を確認
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - docs/amazon.json
+      - docs/deals.json
+      - docs/check.json
+      - docs/review.json
+      - docs/watch.json
+      - fix_links.py
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 外れていたら付け直して保存
+        run: |
+          git config user.name "yasune-bot"
+          git config user.email "yasune-bot@users.noreply.github.com"
+          # ほかの更新とぶつかったら、最新の状態からやり直す
+          for i in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python fix_links.py
+            git add docs/*.json
+            git diff --cached --quiet && exit 0
+            git commit -m "リンクの番号を付け直す"
+            git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
