@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T16:09:58+09:00",
+ "checked": "2026-12-16T00:10:34+09:00",
  "items": [
   {
    "id": "8a5fe77e91",
@@ -16,41 +16,7 @@
    "coupon_text": "対象商品15％OFFクーポン（1,000円以上・12/18 0:00まで）",
    "total": 5534,
    "save": 446,
-   "checked": "2026-12-15"
-  },
-  {
-   "id": "49de8a68fe",
-   "page": "https://store.shopping.yahoo.co.jp/recommendo/zj-4974305232366.html",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frecommendo%2Fzj-4974305232366.html",
-   "name": "炊飯器 5.5合 5.5合炊き 象印 ZOJIRUSHI IH炊飯ジャー NV-KA10-BA 極め炊き 豪熱沸とう うるつや保温 ブラック 白米炊き分け3コース 黒まる厚釜",
-   "genre": "家電",
-   "image": "https://item-shopping.c.yimg.jp/i/j/recommendo_zj-4974305232366",
-   "now": 20801,
-   "target": 20300,
-   "coupon_yen": 1000,
-   "coupon_min": 15000,
-   "coupon_end": "2026-12-16T00:00:00+09:00",
-   "coupon_text": "ストア内全品1,000円OFFクーポン（15,000円以上・12/16 0:00まで）",
-   "total": 19612,
-   "save": 688,
-   "checked": "2026-12-15"
-  },
-  {
-   "id": "f57aa05398",
-   "page": "https://store.shopping.yahoo.co.jp/excellar-plus/1000030682.html",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fexcellar-plus%2F1000030682.html",
-   "name": "AMD Ryzen 7 9700X 100-000001404 3.8GHz Socket AM5",
-   "genre": "ガジェット",
-   "image": "https://item-shopping.c.yimg.jp/i/j/excellar-plus_1000030682",
-   "now": 41040,
-   "target": 41315,
-   "coupon_yen": 2000,
-   "coupon_min": 40000,
-   "coupon_end": "2026-12-16T00:00:00+09:00",
-   "coupon_text": "2,000円OFFクーポン（40,000円以上・12/16 0:00まで・Yahoo!ショッピング発行）",
-   "total": 38130,
-   "save": 3185,
-   "checked": "2026-12-12"
+   "checked": "2026-12-16"
   },
   {
    "id": "d926dd8cd3",
@@ -68,23 +34,6 @@
    "total": 25452,
    "save": 1437,
    "checked": "2026-12-03"
-  },
-  {
-   "id": "a9967abdbc",
-   "page": "https://store.shopping.yahoo.co.jp/noahshoping/4549995725049-hosyou.html",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F4549995725049-hosyou.html",
-   "name": "『新品外箱傷みあり』Apple(アップル) AirPods 5 MKFW4J/A ※1年保証開始済み商品",
-   "genre": "ガジェット",
-   "image": "https://item-shopping.c.yimg.jp/i/j/noahshoping_4549995725049-hosyou",
-   "now": 21060,
-   "target": 20653,
-   "coupon_yen": 1000,
-   "coupon_min": 15000,
-   "coupon_end": "2026-12-16T00:00:00+09:00",
-   "coupon_text": "1,000円OFFクーポン（15,000円以上・12/16 0:00まで・Yahoo!ショッピング発行）",
-   "total": 19869,
-   "save": 784,
-   "checked": "2026-12-14"
   }
  ]
 }
