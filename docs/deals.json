@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:24+09:00",
+ "updated": "2026-12-17T18:46+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -8,10 +8,10 @@
    "name": "象印マホービン　ZOJIRUSHI　炊飯器 5.5合 豪熱大火力 圧力IHジャー 鉄 -くろがね仕込み- 豪炎かまど釜 ホワイト　NW-YD10-WA",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4974305232328.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4974305232328_i_20260619191122",
-   "now": 38640,
-   "points": 3512,
-   "premium_points": 3512,
-   "real": 35128,
+   "now": 35450,
+   "points": 3222,
+   "premium_points": 3222,
+   "real": 32228,
    "pt_rate": 9.1,
    "end": null,
    "shop": "コジマYahoo!店",
@@ -28,39 +28,39 @@
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 193,
+     "p": 177,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 351,
+     "p": 322,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 878,
+     "p": 805,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 702,
+     "p": 644,
      "c": true
     }
    ],
-   "pt_max": 2124,
+   "pt_max": 1948,
    "pt_max_rate": 6.0,
-   "max_real": 36516,
-   "free_real": 37218,
+   "max_real": 33502,
+   "free_real": 34146,
    "since": "2026-12-05T19:05+09:00"
   },
   {
    "id": "ce20f48ced",
    "genre": "食品",
    "store": "yahoo",
-   "name": "お歳暮 クリスマス 2026 スイーツ  ギフト チーズケーキ ケーキ ルタオ 選べるドゥーブル2点 セット お菓子",
+   "name": "超PayPay祭 お歳暮 クリスマス 2026 スイーツ  ギフト チーズケーキ ケーキ ルタオ 選べるドゥーブル2点 セット お菓子",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fletao%2Ff808.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/letao_f808",
    "now": 5580,
@@ -224,23 +224,27 @@
    "since": "2026-11-23T06:34+09:00"
   },
   {
+   "id": "d6413afc8d",
    "genre": "その他",
    "store": "yahoo",
-   "name": "WEB限定2足セット！ 公式限定ノベルティ付き 靴下サプリ まるでこたつ おでかけソックス レディース 靴下の岡本公式 あったか靴下 まるでこたつソックス 外用",
+   "name": "WEB限定2足セット！ トートバッグ付き 靴下サプリ まるでこたつ おでかけソックス レディース 靴下の岡本公式 あったか靴下 まるでこたつソックス 外用",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fokamoto-official%2Fb329992.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/okamoto-official_b329992_i_20261203104832",
+   "image": "https://item-shopping.c.yimg.jp/i/j/okamoto-official_b329992_i_20261217103219",
    "now": 3564,
-   "points": 0,
-   "premium_points": 0,
-   "real": 3564,
+   "points": 32,
+   "premium_points": 32,
+   "real": 3532,
+   "pt_rate": 0.9,
+   "end": 1797789540,
    "shop": "靴下の岡本公式 Yahoo!ショッピング店",
-   "maker": "",
+   "maker": "靴下サプリ",
+   "rating": 4.74,
+   "reviews": 121,
+   "free_shipping": true,
+   "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/okamoto-official/b329992.html",
    "jan": "4550311357288",
-   "ship": 2,
-   "free_shipping": true,
    "badge": "超目玉商品",
-   "id": "d6413afc8d",
    "note": "お店のLINEを友だち追加するとストア内全品200円OFFクーポン（3,500円以上・値段には入れていません） ／ 最大で「ストア内全品200円OFFクーポン（LINE友だち追加で）」も使えると実質3,170円（使える人だけ）",
    "max_coupon": "ストア内全品200円OFFクーポン（LINE友だち追加で）",
    "pt_parts": [
@@ -675,7 +679,7 @@
    "store": "yahoo",
    "name": "DAINICHI ダイニチ HD-RXT725 気化ハイブリッド式加湿器 木造12畳 プレハブ洋室19畳 加湿量700ml/h ショコラブラウン",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21866326.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21866326",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21866326_i_20261211174943",
    "now": 22483,
    "points": 204,
    "premium_points": 204,
@@ -843,31 +847,88 @@
    "since": "2026-12-13T03:08+09:00"
   },
   {
-   "id": "eda42bf20d",
+   "id": "a9967abdbc",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "SONY イヤホン・ヘッドホン WF-1000XM5 ブラック",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flight-hikari%2F4548736143470-k.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/light-hikari_4548736143470-k",
-   "now": 22456,
-   "points": 204,
-   "premium_points": 204,
-   "real": 22252,
+   "name": "『新品外箱傷みあり』Apple(アップル) AirPods 5 MKFW4J/A ※1年保証開始済み商品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F4549995725049-hosyou.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/noahshoping_4549995725049-hosyou",
+   "now": 20740,
+   "points": 188,
+   "premium_points": 188,
+   "real": 20552,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "らいぶshop",
-   "maker": "ソニー",
-   "rating": 4.6,
-   "reviews": 10,
+   "shop": "ノア商社Yahoo!店",
+   "maker": "Apple",
+   "rating": 4.75,
+   "reviews": 4,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/light-hikari/4548736143470-k.html",
-   "jan": "4548736143470",
+   "page": "https://store.shopping.yahoo.co.jp/noahshoping/4549995725049-hosyou.html",
+   "jan": "4549995725049",
    "rank": true,
-   "free_real": 21630,
+   "free_real": 19978,
+   "other": 20653,
+   "save": 675,
+   "save_pct": 3,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 103,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 188,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 471,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 377,
+     "c": true
+    }
+   ],
+   "pt_max": 1139,
+   "pt_max_rate": 6.0,
+   "max_real": 19601,
+   "since": "2026-12-17T18:46+09:00"
+  },
+  {
+   "id": "77f1737df1",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531",
+   "now": 22568,
+   "points": 205,
+   "premium_points": 205,
+   "real": 22363,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "測定の森Yahoo!ショッピング店",
+   "maker": "ソニー",
+   "rating": 4.63,
+   "reviews": 8,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
+   "jan": null,
+   "rank": true,
+   "free_real": 21739,
    "other": 24178,
-   "save": 2548,
-   "save_pct": 11,
+   "save": 2439,
+   "save_pct": 10,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -878,83 +939,26 @@
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 204,
+     "p": 205,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 510,
+     "p": 512,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 408,
+     "p": 410,
      "c": true
     }
    ],
-   "pt_max": 1234,
+   "pt_max": 1239,
    "pt_max_rate": 6.0,
-   "max_real": 21222,
-   "since": "2026-12-17T11:24+09:00"
-  },
-  {
-   "id": "86fee502b1",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "Core Ultra 7 270K Plus BOX/intel",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibasoko%2F0735858553308.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/akibasoko_0735858553308_i_20260725111829",
-   "now": 53450,
-   "points": 485,
-   "premium_points": 485,
-   "real": 52965,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "アキバ倉庫",
-   "maker": "インテル",
-   "rating": 0,
-   "reviews": 0,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/akibasoko/0735858553308.html",
-   "jan": "0735858553308",
-   "rank": true,
-   "free_real": 51484,
-   "other": 53430,
-   "save": 1946,
-   "save_pct": 4,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 267,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 485,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 1214,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 971,
-     "c": true
-    }
-   ],
-   "pt_max": 2937,
-   "pt_max_rate": 6.0,
-   "max_real": 50513,
-   "since": "2026-12-17T04:35+09:00"
+   "max_real": 21329,
+   "since": "2026-12-17T18:46+09:00"
   },
   {
    "id": "ca267dc3e8",
