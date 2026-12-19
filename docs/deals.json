@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:15+09:00",
+ "updated": "2026-12-19T10:21+09:00",
  "deals": [
   {
    "id": "6ea71d486c",
@@ -367,7 +367,7 @@
    "now": 16240,
    "points": 147,
    "premium_points": 1476,
-   "real": 15895,
+   "real": 15598,
    "pt_rate": 0.9,
    "end": null,
    "shop": "ベスト電器Yahoo!店",
@@ -380,9 +380,9 @@
    "jan": "4974305221896",
    "badge": "爆買いタコの注目",
    "note": "対象者限定の500円OFFクーポンあり（もらえる人だけ・11/24 23:00まで）。値段には入れていません",
-   "coupon": "ストア内全品200円OFFクーポン（要獲得・10,000円以上・12/21 2:00まで）",
+   "coupon": "対象商品500円OFFクーポン（要獲得・12/21 2:00まで）",
    "coupon_url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-denki%2F1393148010.html",
-   "coupon_price": 16040,
+   "coupon_price": 15740,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -421,10 +421,10 @@
      "c": true
     }
    ],
-   "pt_max": 2046,
+   "pt_max": 2008,
    "pt_max_rate": 14.0,
-   "max_real": 13994,
-   "free_real": 14285,
+   "max_real": 13732,
+   "free_real": 14018,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -2363,27 +2363,23 @@
    "since": "2026-12-18T10:36+09:00"
   },
   {
-   "id": "f092ffd0a4",
    "genre": "家電",
    "store": "yahoo",
    "name": "ドライヤー ヘアドライヤー ダイソン Dyson Supersonic r  セラミックパティーナ／トパーズ HD17CPATO",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdyson%2F476722-01.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/dyson_476722-01_i_20261217164730",
    "now": 25900,
-   "points": 235,
-   "premium_points": 235,
-   "real": 25665,
-   "pt_rate": 0.9,
-   "end": 1797785940,
+   "points": 0,
+   "premium_points": 0,
+   "real": 25900,
    "shop": "Dyson公式Yahoo!ショッピング店",
-   "maker": "ダイソン",
-   "rating": 4.61,
-   "reviews": 38,
-   "free_shipping": true,
-   "ship": 2,
+   "maker": "",
    "page": "https://store.shopping.yahoo.co.jp/dyson/476722-01.html",
    "jan": "5025155089811",
+   "ship": 2,
+   "free_shipping": true,
    "badge": "目玉商品",
+   "id": "f092ffd0a4",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -3841,7 +3837,7 @@
    "shop": "Ginto Shop",
    "maker": "SOUNDPEATS",
    "rating": 4.54,
-   "reviews": 97,
+   "reviews": 98,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/gintoshop/air6hs-bk-sp-yh-jp.html",
@@ -3906,11 +3902,11 @@
    "store": "yahoo",
    "name": "ニュートロ ワイルド レシピ 超小型犬〜小型犬用 成犬用 サーモン 4kg",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fleo-momo%2F4562358788574.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/leo-momo_4562358788574",
+   "image": "https://item-shopping.c.yimg.jp/i/j/leo-momo_4562358788574_i_20240215160038",
    "now": 6990,
    "points": 127,
    "premium_points": 190,
-   "real": 6863,
+   "real": 6471,
    "pt_rate": 1.8,
    "end": null,
    "shop": "Leo&Momoテイスト",
@@ -3922,10 +3918,13 @@
    "page": "https://store.shopping.yahoo.co.jp/leo-momo/4562358788574.html",
    "jan": "4562358788574",
    "pick": true,
-   "free_real": 6481,
+   "free_real": 6111,
    "other": 6980,
    "save": 499,
    "save_pct": 7,
+   "coupon": "ストア内全品400円OFFクーポン（要獲得・4,000円以上・1/1 0:00まで）",
+   "coupon_url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fleo-momo%2F4562358788574.html",
+   "coupon_price": 6590,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -3958,9 +3957,9 @@
      "c": true
     }
    ],
-   "pt_max": 636,
+   "pt_max": 599,
    "pt_max_rate": 10.0,
-   "max_real": 6354,
+   "max_real": 5991,
    "since": "2026-12-19T03:15+09:00"
   },
   {
@@ -4326,7 +4325,7 @@
    "store": "yahoo",
    "name": "【特価セール】 加湿レス空気清浄機 プラズマクラスター7000搭載 14畳 ホワイト系 SHARP (シャープ) FU-S50-W★",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftelaffy%2Ffu-s50-w.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/telaffy_fu-s50-w",
+   "image": "https://item-shopping.c.yimg.jp/i/j/telaffy_fu-s50-w_i_20261120120709",
    "now": 19350,
    "points": 703,
    "premium_points": 691,
@@ -4346,6 +4345,8 @@
    "other": 19402,
    "save": 1465,
    "save_pct": 8,
+   "note": "お店のLINEを友だち追加するとストア内全品100円OFFクーポン（10,000円以上・値段には入れていません） ／ 最大で「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使えると実質17,486円（使える人だけ）",
+   "max_coupon": "ストア内全品100円OFFクーポン（LINE友だち追加で）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -4380,7 +4381,8 @@
    ],
    "pt_max": 1764,
    "pt_max_rate": 10.0,
-   "max_real": 17586,
+   "max_real": 17486,
+   "max_note": "最大の実質は「ストア内全品100円OFFクーポン（LINE友だち追加で）」も使ったときの目安です（使える人だけ）",
    "since": "2026-12-19T03:15+09:00"
   },
   {
@@ -4641,11 +4643,11 @@
    "store": "yahoo",
    "name": "コルセア　CORSAIR　RM850e -2025- ［850W /ATX /Gold］　CP-9020296-JP",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4537694358347.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4537694358347",
+   "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4537694358347_i_20261118134053",
    "now": 17510,
    "points": 1591,
    "premium_points": 1591,
-   "real": 15919,
+   "real": 15738,
    "pt_rate": 9.1,
    "end": null,
    "shop": "コジマYahoo!店",
@@ -4657,10 +4659,13 @@
    "page": "https://store.shopping.yahoo.co.jp/y-kojima/4537694358347.html",
    "jan": "4537694358347",
    "rank": true,
-   "free_real": 15516,
+   "free_real": 15339,
    "other": 16500,
    "save": 984,
    "save_pct": 6,
+   "coupon": "ストア内全品200円OFFクーポン（要獲得・10,000円以上・12/24 0:00まで）",
+   "coupon_url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4537694358347.html",
+   "coupon_price": 17310,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -4705,9 +4710,9 @@
      "c": true
     }
    ],
-   "pt_max": 2312,
+   "pt_max": 2285,
    "pt_max_rate": 14.5,
-   "max_real": 15198,
+   "max_real": 15025,
    "since": "2026-12-19T03:15+09:00"
   }
  ]
