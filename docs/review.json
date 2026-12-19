@@ -1,6 +1,23 @@
 {
- "checked": "2026-12-19T16:14:41+09:00",
+ "checked": "2026-12-20T00:13:19+09:00",
  "items": [
+  {
+   "id": "3ac1aadbe6",
+   "page": "https://store.shopping.yahoo.co.jp/kaikyou/4974305232311.html",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaikyou%2F4974305232311.html",
+   "name": "【新品】象印 豪熱大火力 炊飯器 5.5合 NW-YD10-BA [ブラック]【日曜日以外即日発送】【送料無料】",
+   "genre": "家電",
+   "image": "https://item-shopping.c.yimg.jp/i/j/kaikyou_4974305232311",
+   "now": 31270,
+   "target": 30400,
+   "coupon_yen": 1500,
+   "coupon_min": 30000,
+   "coupon_end": "2026-12-21T02:00:00+09:00",
+   "coupon_text": "1,500円OFFクーポン（30,000円以上・12/21 2:00まで・Yahoo!ショッピング発行）",
+   "total": 29486,
+   "save": 914,
+   "checked": "2026-12-20"
+  },
   {
    "id": "bcd66f4c0c",
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4549995635232.html",
@@ -13,10 +30,10 @@
    "coupon_yen": 1500,
    "coupon_min": 30000,
    "coupon_end": "2026-12-21T02:00:00+09:00",
-   "coupon_text": "1,500円OFFクーポン（30,000円以上・12/21 2:00まで・Yahoo!ショッピング発行・4回使える）",
+   "coupon_text": "1,500円OFFクーポン（30,000円以上・12/21 2:00まで・Yahoo!ショッピング発行）",
    "total": 32944,
    "save": 1056,
-   "checked": "2026-12-19"
+   "checked": "2026-12-20"
   },
   {
    "id": "d7e3dd072e",
