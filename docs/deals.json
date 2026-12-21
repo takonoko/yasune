@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:14+09:00",
+ "updated": "2026-12-21T19:34+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -11,7 +11,7 @@
    "now": 35450,
    "points": 322,
    "premium_points": 644,
-   "real": 35128,
+   "real": 32057,
    "pt_rate": 0.9,
    "end": null,
    "shop": "コジマYahoo!店",
@@ -24,6 +24,9 @@
    "jan": "4974305232328",
    "badge": "爆買いタコの注目",
    "note": "対象者限定の4,300円OFFクーポンあり（もらえる人だけ・11/28 0:00まで）。値段には入れていません",
+   "coupon": "対象商品3,100円OFFクーポン（要獲得・12/23 0:00まで）",
+   "coupon_url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4974305232328.html",
+   "coupon_price": 32350,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -50,17 +53,17 @@
      "c": true
     }
    ],
-   "pt_max": 1948,
+   "pt_max": 1777,
    "pt_max_rate": 6.0,
-   "max_real": 33502,
-   "free_real": 34146,
+   "max_real": 30573,
+   "free_real": 31161,
    "since": "2026-12-05T19:05+09:00"
   },
   {
    "id": "ce20f48ced",
    "genre": "食品",
    "store": "yahoo",
-   "name": "超PayPay祭 お歳暮 クリスマス 2026 スイーツ  ギフト チーズケーキ ケーキ ルタオ 選べるドゥーブル2点 セット お菓子",
+   "name": "クリスマス 2026 スイーツ  ギフト チーズケーキ ケーキ ルタオ 選べるドゥーブル2点 セット お菓子",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fletao%2Ff808.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/letao_f808",
    "now": 5580,
@@ -78,7 +81,8 @@
    "page": "https://store.shopping.yahoo.co.jp/letao/f808.html",
    "jan": null,
    "badge": "爆買いタコの注目",
-   "note": "お店のLINEを友だち追加すると100円OFFクーポン（11/23に商品ページで確認）",
+   "note": "お店のLINEを友だち追加すると100円OFFクーポン（11/23に商品ページで確認） ／ 最大で「ストア内全品100円OFFクーポン（対象者限定）」も使えると実質5,170円（使える人だけ）",
+   "max_coupon": "ストア内全品100円OFFクーポン（対象者限定）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -107,8 +111,9 @@
    ],
    "pt_max": 310,
    "pt_max_rate": 6.0,
-   "max_real": 5270,
+   "max_real": 5170,
    "free_real": 5373,
+   "max_note": "最大の実質は「ストア内全品100円OFFクーポン（対象者限定）」も使ったときの目安です（使える人だけ）",
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -222,6 +227,66 @@
    "since": "2026-11-23T06:34+09:00"
   },
   {
+   "id": "90ade4478a",
+   "genre": "家電",
+   "store": "yahoo",
+   "name": "デロンギ オイルヒーター サーマルカットフィン 1500W[H771015EFSN-BK]| delonghi 電気ヒーター 静音 ヒーター 安全【保証最大5年】【メーカー公式】",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdelonghi%2F0108776315.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/delonghi_0108776315_i_20251210185209",
+   "now": 17650,
+   "points": 160,
+   "premium_points": 160,
+   "real": 17490,
+   "pt_rate": 0.9,
+   "end": 1798037940,
+   "shop": "デロンギ公式Yahoo!ショッピング店",
+   "maker": "デロンギ",
+   "rating": 4.54,
+   "reviews": 56,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/delonghi/0108776315.html",
+   "jan": "4988371012623",
+   "badge": "超目玉商品",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 88,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 160,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 401,
+     "c": false
+    },
+    {
+     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
+     "r": 9,
+     "p": 1444,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 320,
+     "c": true
+    }
+   ],
+   "pt_max": 2413,
+   "pt_max_rate": 15.0,
+   "max_real": 15237,
+   "free_real": 15557,
+   "since": "2026-12-21T19:34+09:00"
+  },
+  {
    "genre": "ガジェット",
    "store": "yahoo",
    "name": "アンカー ケーブル Anker PowerLine II 3-in-1 ケーブル ライトニング/USB-C/Micro USB端子対応ケーブル Apple MFi認証取得 iPhone XS/XS Max/XR 0.9m",
@@ -270,6 +335,66 @@
    "max_real": 2166,
    "free_real": 2207,
    "since": "2026-11-23T09:24+09:00"
+  },
+  {
+   "id": "8a5fe77e91",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "SOUNDPEATS Air6HS ワイヤレスイヤホン 2026VGP金賞 AI通話ノイズリダクション LDAC 空間オーディオ BlueTooth6.0 イヤホン探し 高音質 最大45時間再生",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgintoshop%2Fair3deluxehs.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261221131250",
+   "now": 6580,
+   "points": 59,
+   "premium_points": 59,
+   "real": 5217,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "Ginto Shop",
+   "maker": "SOUNDPEATS",
+   "rating": 4.65,
+   "reviews": 715,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
+   "jan": "4582660316203",
+   "coupon": "20%OFFクーポン（対象商品1,000円以上・12/22 0:00まで）",
+   "coupon_url": null,
+   "coupon_price": 5264,
+   "free_real": 5072,
+   "other": 5980,
+   "save": 908,
+   "save_pct": 15,
+   "badge": "クーポンで安い",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 32,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 59,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 149,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 119,
+     "c": true
+    }
+   ],
+   "pt_max": 287,
+   "pt_max_rate": 6.0,
+   "max_real": 4977,
+   "since": "2026-12-21T19:34+09:00"
   },
   {
    "id": "2372dacef9",
@@ -572,7 +697,7 @@
    "shop": "あっと!テラフィ ヤフー店",
    "maker": "シャープ",
    "rating": 4.67,
-   "reviews": 45,
+   "reviews": 46,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/telaffy/fu-s50-w.html",
@@ -620,10 +745,10 @@
    "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
-   "now": 22648,
+   "now": 22639,
    "points": 205,
    "premium_points": 205,
-   "real": 22443,
+   "real": 22434,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -635,9 +760,9 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 21816,
+   "free_real": 21807,
    "other": 24178,
-   "save": 2362,
+   "save": 2371,
    "save_pct": 10,
    "pt_parts": [
     {
@@ -667,7 +792,7 @@
    ],
    "pt_max": 1243,
    "pt_max_rate": 6.0,
-   "max_real": 21405,
+   "max_real": 21396,
    "since": "2026-12-20T18:26+09:00"
   },
   {
