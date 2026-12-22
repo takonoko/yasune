@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:25+09:00",
+ "updated": "2026-12-23T01:49+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -10,8 +10,8 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4974305232328_i_20260619191122",
    "now": 35450,
    "points": 322,
-   "premium_points": 3222,
-   "real": 32057,
+   "premium_points": 3545,
+   "real": 35128,
    "pt_rate": 0.9,
    "end": null,
    "shop": "コジマYahoo!店",
@@ -24,9 +24,6 @@
    "jan": "4974305232328",
    "badge": "爆買いタコの注目",
    "note": "対象者限定の4,300円OFFクーポンあり（もらえる人だけ・11/28 0:00まで）。値段には入れていません",
-   "coupon": "対象商品3,100円OFFクーポン（要獲得・12/23 0:00まで）",
-   "coupon_url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4974305232328.html",
-   "coupon_price": 32350,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -59,10 +56,10 @@
      "c": true
     }
    ],
-   "pt_max": 2953,
+   "pt_max": 3237,
    "pt_max_rate": 10.0,
-   "max_real": 29397,
-   "free_real": 29984,
+   "max_real": 32213,
+   "free_real": 32857,
    "since": "2026-12-05T19:05+09:00"
   },
   {
@@ -81,14 +78,13 @@
    "shop": "LeTAO ルタオ Yahoo!ショッピング店",
    "maker": "ルタオ",
    "rating": 4.82,
-   "reviews": 4983,
+   "reviews": 4985,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/letao/f808.html",
    "jan": null,
    "badge": "爆買いタコの注目",
-   "note": "お店のLINEを友だち追加すると100円OFFクーポン（11/23に商品ページで確認） ／ 最大で「ストア内全品100円OFFクーポン（対象者限定）」も使えると実質4,964円（使える人だけ）",
-   "max_coupon": "ストア内全品100円OFFクーポン（対象者限定）",
+   "note": "お店のLINEを友だち追加すると100円OFFクーポン（11/23に商品ページで確認）",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -123,9 +119,8 @@
    ],
    "pt_max": 516,
    "pt_max_rate": 10.0,
-   "max_real": 4964,
+   "max_real": 5064,
    "free_real": 5167,
-   "max_note": "最大の実質は「ストア内全品100円OFFクーポン（対象者限定）」も使ったときの目安です（使える人だけ）",
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -192,7 +187,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/best-denki_1393148010_i_20220812125827",
    "now": 16240,
    "points": 147,
-   "premium_points": 1476,
+   "premium_points": 1328,
    "real": 16093,
    "pt_rate": 0.9,
    "end": null,
@@ -305,6 +300,56 @@
    "since": "2026-12-21T19:34+09:00"
   },
   {
+   "genre": "食品",
+   "store": "yahoo",
+   "name": "米 10kg 令和8年産100％使用 白米 和の輝き ブレンド米 令和8年産 国産 5kg 2袋 10キロ 低温製法米 送料無料 アイリスオーヤマ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1928032.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/irisplaza_1928032_i_20261009091131",
+   "now": 4480,
+   "points": 0,
+   "premium_points": 0,
+   "real": 4480,
+   "shop": "アイリスプラザ Yahoo!店",
+   "maker": "",
+   "page": "https://store.shopping.yahoo.co.jp/irisplaza/1928032.html",
+   "jan": "4967576174527",
+   "ship": 2,
+   "free_shipping": true,
+   "badge": "超目玉商品",
+   "id": "8b8729b8ef",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 22,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 41,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 103,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 82,
+     "c": true
+    }
+   ],
+   "pt_max": 248,
+   "pt_max_rate": 6.0,
+   "max_real": 4232,
+   "free_real": 4314,
+   "since": "2026-12-23T01:49+09:00"
+  },
+  {
    "genre": "ガジェット",
    "store": "yahoo",
    "name": "アンカー ケーブル Anker PowerLine II 3-in-1 ケーブル ライトニング/USB-C/Micro USB端子対応ケーブル Apple MFi認証取得 iPhone XS/XS Max/XR 0.9m",
@@ -381,7 +426,7 @@
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
    "jan": "4582660316203",
-   "coupon": "15%OFFクーポン（対象商品1,000円以上・12/24 0:00まで）",
+   "coupon": "15%OFFクーポン（12/24 0:00まで）",
    "coupon_url": null,
    "coupon_price": 5593,
    "free_real": 5186,
@@ -427,12 +472,12 @@
    "since": "2026-12-22T12:25+09:00"
   },
   {
-   "id": "2372dacef9",
+   "id": "eccb9d68b8",
    "genre": "家電",
    "store": "yahoo",
-   "name": "DOSHISHA ゴリラの握手 GRT-2501PK [ピンク]【お取り寄せ（3営業日から6営業日程度）での入荷、発送】（2100000017416）",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fai-gr%2F2100000017416.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ai-gr_2100000017416_i_20250627154302",
+   "name": "DOSHISHA ゴリラの握手 GRT-2501PU [パープル]【お取り寄せ（3営業日から6営業日程度）での入荷、発送】（2100000017417）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fai-gr%2F2100000017417.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ai-gr_2100000017417",
    "now": 4522,
    "points": 41,
    "premium_points": 41,
@@ -445,8 +490,8 @@
    "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ai-gr/2100000017416.html",
-   "jan": "4550668292003",
+   "page": "https://store.shopping.yahoo.co.jp/ai-gr/2100000017417.html",
+   "jan": "4550668292010",
    "pick": true,
    "free_real": 4357,
    "other": 5480,
@@ -481,7 +526,7 @@
    "pt_max": 247,
    "pt_max_rate": 6.0,
    "max_real": 4275,
-   "since": "2026-12-17T04:35+09:00"
+   "since": "2026-12-23T01:49+09:00"
   },
   {
    "id": "fbab47c1b0",
@@ -824,6 +869,63 @@
    "pt_max_rate": 6.0,
    "max_real": 21396,
    "since": "2026-12-20T18:26+09:00"
+  },
+  {
+   "id": "86fee502b1",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "Core Ultra 7 270K Plus BOX/intel",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibasoko%2F0735858553308.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/akibasoko_0735858553308",
+   "now": 53450,
+   "points": 485,
+   "premium_points": 485,
+   "real": 52965,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "アキバ倉庫",
+   "maker": "インテル",
+   "rating": 0,
+   "reviews": 0,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/akibasoko/0735858553308.html",
+   "jan": "0735858553308",
+   "rank": true,
+   "free_real": 51484,
+   "other": 53430,
+   "save": 1946,
+   "save_pct": 4,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 267,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 485,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 1214,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 971,
+     "c": true
+    }
+   ],
+   "pt_max": 2937,
+   "pt_max_rate": 6.0,
+   "max_real": 50513,
+   "since": "2026-12-23T01:49+09:00"
   },
   {
    "id": "3e455851e5",
