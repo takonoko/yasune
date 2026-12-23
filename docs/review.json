@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23T16:12:04+09:00",
+ "checked": "2026-12-24T00:10:07+09:00",
  "items": [
   {
    "id": "8a5fe77e91",
@@ -10,13 +10,64 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261221131250",
    "now": 6580,
    "target": 5980,
-   "coupon_yen": 987,
+   "coupon_yen": 1316,
    "coupon_min": 1000,
-   "coupon_end": "2026-12-24T00:00:00+09:00",
-   "coupon_text": "15%OFFクーポン（1,000円以上・12/24 0:00まで）",
-   "total": 5534,
-   "save": 446,
-   "checked": "2026-12-23"
+   "coupon_end": "2026-12-25T00:00:00+09:00",
+   "coupon_text": "20％OFFクーポン（12/25 0:00まで・1,000円以上）",
+   "total": 5205,
+   "save": 775,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "eeb9be402e",
+   "page": "https://store.shopping.yahoo.co.jp/glassgow/4974305232564.html",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fglassgow%2F4974305232564.html",
+   "name": "象印 スチーム式加湿器 EE-RV50 WAホワイト 乾燥防止 ベーシックタイプ 清潔",
+   "genre": "家電",
+   "image": "https://item-shopping.c.yimg.jp/i/j/glassgow_4974305232564",
+   "now": 15675,
+   "target": 15180,
+   "coupon_yen": 1000,
+   "coupon_min": 15000,
+   "coupon_end": "2026-12-25T00:00:00+09:00",
+   "coupon_text": "ストア内全品1,000円OFFクーポン（12/25 0:00まで・15,000円以上）",
+   "total": 14533,
+   "save": 647,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "63df933866",
+   "page": "https://store.shopping.yahoo.co.jp/d-price-ys/nv-ka10-wa.html",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fd-price-ys%2Fnv-ka10-wa.html",
+   "name": "NV-KA10-WA ZOJIRUSHI 象印 極め炊き IH炊飯ジャー 5.5合炊き ホワイト",
+   "genre": "家電",
+   "image": "https://item-shopping.c.yimg.jp/i/j/d-price-ys_nv-ka10-wa",
+   "now": 20642,
+   "target": 20300,
+   "coupon_yen": 1000,
+   "coupon_min": 15000,
+   "coupon_end": "2026-12-25T00:00:00+09:00",
+   "coupon_text": "ストア内全品1,000円OFFクーポン（12/25 0:00まで・15,000円以上）",
+   "total": 19455,
+   "save": 845,
+   "checked": "2026-12-24"
+  },
+  {
+   "id": "31f5600d3f",
+   "page": "https://store.shopping.yahoo.co.jp/itempost/1-pc4u-92924.html",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitempost%2F1-pc4u-92924.html",
+   "name": "Corsair RM850e 2025 フルモジュラータイプの電源ユニット 850W｜CP-9020296-JP",
+   "genre": "ガジェット",
+   "image": "https://item-shopping.c.yimg.jp/i/j/itempost_1-pc4u-92924",
+   "now": 17200,
+   "target": 16500,
+   "coupon_yen": 1000,
+   "coupon_min": 15000,
+   "coupon_end": "2026-12-25T00:00:00+09:00",
+   "coupon_text": "ストア内全品1,000円OFFクーポン（12/25 0:00まで・15,000円以上）",
+   "total": 15888,
+   "save": 612,
+   "checked": "2026-12-24"
   }
  ]
 }
