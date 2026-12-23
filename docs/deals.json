@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:16+09:00",
+ "updated": "2026-12-23T18:59+09:00",
  "deals": [
   {
    "id": "6ea71d486c",
@@ -88,7 +88,7 @@
    "shop": "コジマYahoo!店",
    "maker": "象印",
    "rating": 0,
-   "reviews": 0,
+   "reviews": 1,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/y-kojima/4974305232328.html",
@@ -282,7 +282,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/best-denki_1393148010_i_20220812125827",
    "now": 16240,
    "points": 147,
-   "premium_points": 1328,
+   "premium_points": 1476,
    "real": 16093,
    "pt_rate": 0.9,
    "end": null,
@@ -545,7 +545,7 @@
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
    "jan": "4582660316203",
-   "coupon": "15%OFFクーポン（12/24 0:00まで）",
+   "coupon": "15%OFFクーポン（1,000円以上・12/24 0:00まで）",
    "coupon_url": null,
    "coupon_price": 5593,
    "free_real": 4933,
@@ -608,7 +608,7 @@
    "store": "yahoo",
    "name": "OXICLEAN オキシクリーン 5.26kg 粉末 マルチパーパスクリーナー 除菌 酸素の力 コストコ定番商品28137",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgyy-shop%2Foxiclean-max-efficiency-5-26kg.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/gyy-shop_oxiclean-max-efficiency-5-26kg",
+   "image": "https://item-shopping.c.yimg.jp/i/j/gyy-shop_oxiclean-max-efficiency-5-26kg_i_20241110214426",
    "was": 4480,
    "now": 3428,
    "off": 23,
@@ -668,12 +668,12 @@
    "since": "2026-12-23T11:16+09:00"
   },
   {
-   "id": "2372dacef9",
+   "id": "eccb9d68b8",
    "genre": "家電",
    "store": "yahoo",
-   "name": "DOSHISHA ゴリラの握手 GRT-2501PK [ピンク]【お取り寄せ（3営業日から6営業日程度）での入荷、発送】（2100000017416）",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fai-gr%2F2100000017416.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ai-gr_2100000017416",
+   "name": "DOSHISHA ゴリラの握手 GRT-2501PU [パープル]【お取り寄せ（3営業日から6営業日程度）での入荷、発送】（2100000017417）",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fai-gr%2F2100000017417.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ai-gr_2100000017417",
    "now": 4522,
    "points": 41,
    "premium_points": 41,
@@ -686,8 +686,8 @@
    "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ai-gr/2100000017416.html",
-   "jan": "4550668292003",
+   "page": "https://store.shopping.yahoo.co.jp/ai-gr/2100000017417.html",
+   "jan": "4550668292010",
    "pick": true,
    "free_real": 4357,
    "other": 5480,
@@ -722,7 +722,7 @@
    "pt_max": 247,
    "pt_max_rate": 6.0,
    "max_real": 4275,
-   "since": "2026-12-23T11:16+09:00"
+   "since": "2026-12-23T18:59+09:00"
   },
   {
    "id": "fbab47c1b0",
@@ -1016,10 +1016,10 @@
    "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
-   "now": 22639,
+   "now": 22637,
    "points": 205,
    "premium_points": 205,
-   "real": 22434,
+   "real": 22432,
    "pt_rate": 0.9,
    "end": null,
    "shop": "測定の森Yahoo!ショッピング店",
@@ -1031,9 +1031,9 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 21807,
+   "free_real": 21805,
    "other": 24178,
-   "save": 2371,
+   "save": 2373,
    "save_pct": 10,
    "pt_parts": [
     {
@@ -1063,65 +1063,8 @@
    ],
    "pt_max": 1243,
    "pt_max_rate": 6.0,
-   "max_real": 21396,
+   "max_real": 21394,
    "since": "2026-12-20T18:26+09:00"
-  },
-  {
-   "id": "86fee502b1",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "Core Ultra 7 270K Plus BOX/intel",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakibasoko%2F0735858553308.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/akibasoko_0735858553308_i_20260725111829",
-   "now": 53450,
-   "points": 485,
-   "premium_points": 485,
-   "real": 52965,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "アキバ倉庫",
-   "maker": "インテル",
-   "rating": 0,
-   "reviews": 0,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/akibasoko/0735858553308.html",
-   "jan": "0735858553308",
-   "rank": true,
-   "free_real": 51484,
-   "other": 53430,
-   "save": 1946,
-   "save_pct": 4,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 267,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 485,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 1214,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 971,
-     "c": true
-    }
-   ],
-   "pt_max": 2937,
-   "pt_max_rate": 6.0,
-   "max_real": 50513,
-   "since": "2026-12-23T01:49+09:00"
   },
   {
    "id": "3e455851e5",
