@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:16+09:00",
+ "updated": "2026-12-25T04:40+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -10,7 +10,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4974305232328_i_20260619191122",
    "now": 35450,
    "points": 322,
-   "premium_points": 644,
+   "premium_points": 3222,
    "real": 35128,
    "pt_rate": 0.9,
    "end": null,
@@ -175,7 +175,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/best-denki_1393148010_i_20220812125827",
    "now": 16240,
    "points": 147,
-   "premium_points": 147,
+   "premium_points": 1476,
    "real": 16093,
    "pt_rate": 0.9,
    "end": null,
@@ -335,7 +335,7 @@
    "now": 6580,
    "points": 59,
    "premium_points": 59,
-   "real": 5217,
+   "real": 5543,
    "pt_rate": 0.9,
    "end": null,
    "shop": "Ginto Shop",
@@ -346,13 +346,13 @@
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
    "jan": "4582660316203",
-   "coupon": "20%OFFクーポン（時間限定・12/25 0:00まで）",
+   "coupon": "15％OFFクーポン（1,000円以上・12/26 0:00まで）",
    "coupon_url": null,
-   "coupon_price": 5264,
-   "free_real": 5072,
+   "coupon_price": 5593,
+   "free_real": 5389,
    "other": 5980,
-   "save": 908,
-   "save_pct": 15,
+   "save": 591,
+   "save_pct": 10,
    "badge": "クーポンで安い",
    "pt_parts": [
     {
@@ -380,9 +380,9 @@
      "c": true
     }
    ],
-   "pt_max": 287,
+   "pt_max": 305,
    "pt_max_rate": 6.0,
-   "max_real": 4977,
+   "max_real": 5288,
    "since": "2026-12-24T11:34+09:00"
   },
   {
@@ -391,7 +391,7 @@
    "store": "yahoo",
    "name": "ミックスナッツ クランベリーとりんご入りミックスナッツ 600g ナッツ くるみ カシューナッツ アーモンド クランベリー  爆買",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshizennoyakata%2Fca-mixnuts.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/shizennoyakata_ca-mixnuts",
+   "image": "https://item-shopping.c.yimg.jp/i/j/shizennoyakata_ca-mixnuts_i_20240628133323",
    "now": 3598,
    "points": 33,
    "premium_points": 33,
@@ -406,7 +406,7 @@
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
    "jan": "4946763051315",
-   "coupon": "50%OFFクーポン（対象商品・12/25 10:00まで）",
+   "coupon": "50％OFFクーポン（12/25 10:00まで）",
    "coupon_url": null,
    "coupon_price": 1799,
    "free_real": 1733,
@@ -444,6 +444,215 @@
    "pt_max_rate": 6.0,
    "max_real": 1700,
    "since": "2026-12-24T19:16+09:00"
+  },
+  {
+   "unit_price": 986.0,
+   "unit": "個",
+   "count": 2,
+   "id": "2ec3a798da",
+   "genre": "食品",
+   "store": "yahoo",
+   "name": "ミナミまぐろ100% ねぎとろ 100g×2 複数購入で最大おまけ7パック!![南まぐろ 200g 100g×2パック] 天然まぐろ冷凍 インドマグロ  個包装",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaguronoyamashita%2F10000009.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/maguronoyamashita_10000009",
+   "now": 1990,
+   "points": 18,
+   "premium_points": 18,
+   "real": 1972,
+   "pt_rate": 0.9,
+   "end": 1798383540,
+   "shop": "まぐろのヤマシタYahoo! JAPAN店",
+   "maker": "ブランド登録なし",
+   "rating": 4.55,
+   "reviews": 324,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000009.html",
+   "jan": null,
+   "badge": "目玉商品",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 9,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 18,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 46,
+     "c": false
+    },
+    {
+     "t": "5のつく日　+4％【支払方法指定あり】",
+     "r": 4,
+     "p": 73,
+     "c": true
+    },
+    {
+     "t": "LINE友だち追加",
+     "r": 5,
+     "p": 92,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 36,
+     "c": true
+    }
+   ],
+   "pt_max": 274,
+   "pt_max_rate": 15.0,
+   "max_real": 1716,
+   "free_real": 1752,
+   "since": "2026-12-25T04:40+09:00"
+  },
+  {
+   "unit_price": 614.5,
+   "unit": "個",
+   "count": 2,
+   "id": "c59183cc7b",
+   "genre": "食品",
+   "store": "yahoo",
+   "name": "ねぎとろ100g×2 複数購入で最大700gおまけ 5セット購入で100g×17Pの総量1.7kgが6,200円 ネギトロ [ねぎとろ 200g 100g×2パック] ふるさと納税でも人気 小分け",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaguronoyamashita%2F10000001.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/maguronoyamashita_10000001",
+   "now": 1240,
+   "points": 11,
+   "premium_points": 11,
+   "real": 1229,
+   "pt_rate": 0.9,
+   "end": 1798383540,
+   "shop": "まぐろのヤマシタYahoo! JAPAN店",
+   "maker": "ブランド登録なし",
+   "rating": 4.63,
+   "reviews": 2149,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000001.html",
+   "jan": "4589469610402",
+   "badge": "目玉商品",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 6,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 11,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 28,
+     "c": false
+    },
+    {
+     "t": "5のつく日　+4％【支払方法指定あり】",
+     "r": 4,
+     "p": 45,
+     "c": true
+    },
+    {
+     "t": "LINE友だち追加",
+     "r": 5,
+     "p": 57,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 22,
+     "c": true
+    }
+   ],
+   "pt_max": 169,
+   "pt_max_rate": 15.0,
+   "max_real": 1071,
+   "free_real": 1093,
+   "since": "2026-12-25T04:40+09:00"
+  },
+  {
+   "id": "6288f26891",
+   "genre": "家電",
+   "store": "yahoo",
+   "name": "ノンフライヤーシート エアフライヤー シート エアフライヤー用紙 ノンフライヤー用紙 四角型 蒸し紙 16cm 200枚",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F2ndhand%2Fpapertray02.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/2ndhand_papertray02",
+   "was": 2480,
+   "now": 1538,
+   "off": 38,
+   "points": 13,
+   "premium_points": 13,
+   "real": 1525,
+   "real_off": 39,
+   "pt_rate": 0.8,
+   "end": 1798383600,
+   "shop": "SKK",
+   "maker": "ONE STEP",
+   "rating": 4.8,
+   "reviews": 10,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/2ndhand/papertray02.html",
+   "jan": null,
+   "usual": 2458,
+   "usual_save": 933,
+   "badge": "いつもより安い",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 7,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 13,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 34,
+     "c": false
+    },
+    {
+     "t": "5のつく日　+4％【支払方法指定あり】",
+     "r": 4,
+     "p": 55,
+     "c": true
+    },
+    {
+     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
+     "r": 4,
+     "p": 55,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 27,
+     "c": true
+    }
+   ],
+   "pt_max": 191,
+   "pt_max_rate": 14.0,
+   "max_real": 1347,
+   "free_real": 1374,
+   "since": "2026-12-25T04:40+09:00"
   },
   {
    "id": "c761ac48c3",
@@ -511,33 +720,96 @@
    "since": "2026-12-23T11:16+09:00"
   },
   {
-   "id": "f7d7c3c81c",
+   "id": "1423f700ae",
+   "genre": "日用品",
+   "store": "yahoo",
+   "name": "◇ニュートロ　ワイルドレシピ　超小型犬〜小型犬用　成犬用　サーモン　4kg",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetforestvalor%2Fpf-4562358788574.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/petforestvalor_pf-4562358788574",
+   "now": 6979,
+   "points": 63,
+   "premium_points": 63,
+   "real": 6916,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "ペットフォレストヤフー店",
+   "maker": "WILD RECIPE",
+   "rating": 0,
+   "reviews": 1,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/petforestvalor/pf-4562358788574.html",
+   "jan": "4562358788574",
+   "pick": true,
+   "free_real": 6471,
+   "other": 6980,
+   "save": 509,
+   "save_pct": 7,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 34,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 63,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 158,
+     "c": false
+    },
+    {
+     "t": "5のつく日　+4％【支払方法指定あり】",
+     "r": 4,
+     "p": 253,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 126,
+     "c": true
+    }
+   ],
+   "pt_max": 634,
+   "pt_max_rate": 10.0,
+   "max_real": 6345,
+   "since": "2026-12-25T04:40+09:00"
+  },
+  {
+   "id": "cb8ea35075",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392770.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392770_i_20251127154936",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392770.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392770",
    "now": 4330,
    "points": 39,
    "premium_points": 39,
    "real": 4291,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "ECJOY!",
+   "shop": "HJN ヤフー店",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecj/21392770.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392770.html",
    "jan": "4550668292003",
    "pick": true,
    "postage": 539,
    "postage_pref": "東京都",
-   "free_real": 4172,
+   "free_real": 4015,
    "other": 5480,
-   "save": 769,
-   "save_pct": 14,
+   "save": 926,
+   "save_pct": 17,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -558,16 +830,22 @@
      "c": false
     },
     {
+     "t": "5のつく日　+4％【支払方法指定あり】",
+     "r": 4,
+     "p": 157,
+     "c": true
+    },
+    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 78,
      "c": true
     }
    ],
-   "pt_max": 236,
-   "pt_max_rate": 6.0,
-   "max_real": 4094,
-   "since": "2026-12-24T11:34+09:00"
+   "pt_max": 393,
+   "pt_max_rate": 10.0,
+   "max_real": 3937,
+   "since": "2026-12-25T04:40+09:00"
   },
   {
    "id": "47da7e196b",
@@ -633,88 +911,94 @@
    "since": "2026-12-24T05:42+09:00"
   },
   {
-   "id": "fbab47c1b0",
+   "id": "6707da4781",
    "genre": "家電",
    "store": "yahoo",
-   "name": "象印　加湿器 EE-TC60 BM（ソフトブラック）",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fee-tc60-bm.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sanrex_ee-tc60-bm",
-   "now": 24100,
-   "points": 657,
-   "premium_points": 657,
-   "real": 23443,
-   "pt_rate": 2.7,
+   "name": "象印　スチーム式加湿器　EE-TC60-BM　4.0L　ソフトブラック　木造10畳　プレハブ洋室17畳　ZOJIRUSHI",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fto-rulease%2F1-240001019770.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/to-rulease_1-240001019770",
+   "now": 24380,
+   "points": 221,
+   "premium_points": 221,
+   "real": 24159,
+   "pt_rate": 0.9,
    "end": null,
-   "shop": "サンサン マーケット",
+   "shop": "ディスカウントショップとーるりーす",
    "maker": "象印",
    "rating": 0,
-   "reviews": 1,
+   "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/sanrex/ee-tc60-bm.html",
+   "page": "https://store.shopping.yahoo.co.jp/to-rulease/1-240001019770.html",
    "jan": "4974305232502",
    "rank": true,
-   "free_real": 23214,
+   "free_real": 22598,
    "other": 24200,
-   "save": 986,
-   "save_pct": 4,
+   "save": 1602,
+   "save_pct": 7,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 120,
+     "p": 121,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 219,
+     "p": 221,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 547,
+     "p": 554,
      "c": false
+    },
+    {
+     "t": "5のつく日　+4％【支払方法指定あり】",
+     "r": 4,
+     "p": 886,
+     "c": true
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 438,
+     "p": 443,
      "c": true
     }
    ],
-   "pt_max": 1324,
-   "pt_max_rate": 6.0,
-   "max_real": 22776,
-   "since": "2026-12-24T19:16+09:00"
+   "pt_max": 2225,
+   "pt_max_rate": 10.0,
+   "max_real": 22155,
+   "since": "2026-12-25T04:40+09:00"
   },
   {
-   "id": "cbf6a2a70f",
+   "id": "08fc46ac1f",
    "genre": "家電",
    "store": "yahoo",
-   "name": "象印 スチーム式加湿器 EE-DG50 4.0L 480mL/h 木造8畳 プレハブ13畳 全2色",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firodorikukan%2F23410613.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/irodorikukan_23410613",
-   "now": 19470,
-   "points": 177,
-   "premium_points": 177,
-   "real": 19293,
-   "pt_rate": 0.9,
+   "name": "象印 スチーム式加湿器 4.0L 木造8畳 プレハブ13畳 EE-DG50-HA グレー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpc-akindo%2Fee-dg50-ha.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/pc-akindo_ee-dg50-ha",
+   "now": 19480,
+   "points": 354,
+   "premium_points": 354,
+   "real": 19126,
+   "pt_rate": 1.8,
    "end": null,
-   "shop": "彩り空間",
+   "shop": "PCあきんど",
    "maker": "象印",
-   "rating": 4.44,
-   "reviews": 18,
+   "rating": 0,
+   "reviews": 2,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/irodorikukan/23410613.html",
-   "jan": null,
+   "page": "https://store.shopping.yahoo.co.jp/pc-akindo/ee-dg50-ha.html",
+   "jan": "4974305232540",
    "rank": true,
-   "free_real": 18754,
+   "free_real": 18056,
    "other": 19600,
-   "save": 846,
-   "save_pct": 4,
+   "save": 1544,
+   "save_pct": 8,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -735,16 +1019,22 @@
      "c": false
     },
     {
+     "t": "5のつく日　+4％【支払方法指定あり】",
+     "r": 4,
+     "p": 708,
+     "c": true
+    },
+    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 354,
      "c": true
     }
    ],
-   "pt_max": 1070,
-   "pt_max_rate": 6.0,
-   "max_real": 18400,
-   "since": "2026-12-24T19:16+09:00"
+   "pt_max": 1778,
+   "pt_max_rate": 10.0,
+   "max_real": 17702,
+   "since": "2026-12-25T04:40+09:00"
   },
   {
    "id": "693a61b736",
@@ -809,11 +1099,11 @@
    "store": "yahoo",
    "name": "ZOJIRUSHI（象印）NW-YD10-BA　圧力IH炊飯ジャー  豪熱大火力 5.5合炊き ブラック",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F67893.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/giga-web2_67893",
-   "now": 30548,
+   "image": "https://item-shopping.c.yimg.jp/i/j/giga-web2_67893_i_20260805140432",
+   "now": 30499,
    "points": 277,
    "premium_points": 277,
-   "real": 30271,
+   "real": 30222,
    "pt_rate": 0.9,
    "end": null,
    "shop": "GIGA ヤフー店",
@@ -825,9 +1115,9 @@
    "page": "https://store.shopping.yahoo.co.jp/giga-web2/67893.html",
    "jan": "4974305232311",
    "rank": true,
-   "free_real": 29425,
+   "free_real": 29376,
    "other": 30400,
-   "save": 975,
+   "save": 1024,
    "save_pct": 3,
    "pt_parts": [
     {
@@ -857,7 +1147,7 @@
    ],
    "pt_max": 1678,
    "pt_max_rate": 6.0,
-   "max_real": 28870,
+   "max_real": 28821,
    "since": "2026-12-24T19:16+09:00"
   },
   {
@@ -923,7 +1213,7 @@
    "store": "yahoo",
    "name": "KC-T50-W シャープ 加湿空気清浄機 ホワイト 空清〜23畳 加湿空清〜15畳 エントリーモデル",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaden-sakura%2Fkc-t50-w.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/kaden-sakura_kc-t50-w",
+   "image": "https://item-shopping.c.yimg.jp/i/j/kaden-sakura_kc-t50-w_i_20241101162557",
    "now": 21000,
    "points": 190,
    "premium_points": 190,
@@ -1032,61 +1322,130 @@
    "since": "2026-12-19T03:15+09:00"
   },
   {
-   "id": "c7b247481a",
+   "id": "0c1531a05e",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "【新品】SONY ソニー ワイヤレスイヤホン WF-1000XM5S プラチナシルバー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4548736143531.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/densidonya_4548736143531",
-   "now": 23000,
-   "points": 209,
-   "premium_points": 209,
-   "real": 22791,
+   "name": "【新品 箱不良・シュリンク破れ品】SONY ソニー フルワイヤレスイヤホン WF-1000XM5BC ブラック",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4548736143470-a.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/densidonya_4548736143470-a",
+   "now": 21900,
+   "points": 199,
+   "premium_points": 199,
+   "real": 21701,
    "pt_rate": 0.9,
    "end": null,
    "shop": "電子問屋",
    "maker": "ソニー",
-   "rating": 5,
-   "reviews": 12,
+   "rating": 3.75,
+   "reviews": 4,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/densidonya/4548736143531.html",
-   "jan": "4548736143531",
+   "page": "https://store.shopping.yahoo.co.jp/densidonya/4548736143470-a.html",
+   "jan": "4548736143470",
    "rank": true,
-   "free_real": 22154,
+   "free_real": 20299,
    "other": 24178,
-   "save": 2024,
-   "save_pct": 8,
+   "save": 3879,
+   "save_pct": 16,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 115,
+     "p": 109,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 209,
+     "p": 199,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 522,
+     "p": 497,
      "c": false
+    },
+    {
+     "t": "5のつく日　+4％【支払方法指定あり】",
+     "r": 4,
+     "p": 796,
+     "c": true
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 418,
+     "p": 398,
      "c": true
     }
    ],
-   "pt_max": 1264,
-   "pt_max_rate": 6.0,
-   "max_real": 21736,
-   "since": "2026-12-24T19:16+09:00"
+   "pt_max": 1999,
+   "pt_max_rate": 10.0,
+   "max_real": 19901,
+   "since": "2026-12-25T04:40+09:00"
+  },
+  {
+   "id": "465acdd8f1",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "Intel Core Ultra 7 270K Plus BOX ArrowLake-S Refresh LGA1851 BX80768270K",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdear-i%2Ficpintdu7r0005.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/dear-i_icpintdu7r0005",
+   "now": 54343,
+   "points": 1482,
+   "premium_points": 1976,
+   "real": 52861,
+   "pt_rate": 2.7,
+   "end": null,
+   "shop": "DEAR-I Yahoo!店",
+   "maker": "インテル",
+   "rating": 5,
+   "reviews": 4,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/dear-i/icpintdu7r0005.html",
+   "jan": "0735858553308",
+   "rank": true,
+   "free_real": 50367,
+   "other": 53430,
+   "save": 3063,
+   "save_pct": 6,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 271,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 494,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 1235,
+     "c": false
+    },
+    {
+     "t": "5のつく日　+4％【支払方法指定あり】",
+     "r": 4,
+     "p": 1976,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 988,
+     "c": true
+    }
+   ],
+   "pt_max": 4964,
+   "pt_max_rate": 10.0,
+   "max_real": 49379,
+   "since": "2026-12-25T04:40+09:00"
   },
   {
    "id": "3e455851e5",
@@ -1096,10 +1455,10 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faprice%2F4719331882488.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/aprice_4719331882488_i_20261119152519",
    "now": 40800,
-   "points": 1112,
-   "premium_points": 1112,
-   "real": 39688,
-   "pt_rate": 2.7,
+   "points": 1854,
+   "premium_points": 1854,
+   "real": 38946,
+   "pt_rate": 4.5,
    "end": null,
    "shop": "XPRICE Yahoo!店",
    "maker": "GIGA-BYTE",
@@ -1144,6 +1503,69 @@
    "pt_max_rate": 6.0,
    "max_real": 38558,
    "since": "2026-12-22T07:49+09:00"
+  },
+  {
+   "id": "31f5600d3f",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "Corsair RM850e 2025 フルモジュラータイプの電源ユニット 850W｜CP-9020296-JP",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fitempost%2F1-pc4u-92924.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/itempost_1-pc4u-92924",
+   "now": 17200,
+   "points": 781,
+   "premium_points": 781,
+   "real": 16419,
+   "pt_rate": 4.5,
+   "end": null,
+   "shop": "shopooo by GMO",
+   "maker": "CORSAIR",
+   "rating": 0,
+   "reviews": 0,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/itempost/1-pc4u-92924.html",
+   "jan": "4537694358347",
+   "rank": true,
+   "free_real": 15943,
+   "other": 16500,
+   "save": 557,
+   "save_pct": 3,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 86,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 156,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 390,
+     "c": false
+    },
+    {
+     "t": "5のつく日　+4％【支払方法指定あり】",
+     "r": 4,
+     "p": 625,
+     "c": true
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 312,
+     "c": true
+    }
+   ],
+   "pt_max": 1569,
+   "pt_max_rate": 10.0,
+   "max_real": 15631,
+   "since": "2026-12-25T04:40+09:00"
   }
  ]
 }
