@@ -1,77 +1,6 @@
 {
- "updated": "2026-12-26T04:29+09:00",
+ "updated": "2026-12-26T11:24+09:00",
  "deals": [
-  {
-   "id": "6ea71d486c",
-   "genre": "日用品",
-   "store": "yahoo",
-   "name": "【ポイント15倍！12/1 3:00-31迄】スコッティ フラワーパック 3倍長持ち トイレット ダブル 12ロール×4個 | トイレットペーパー 3倍巻き まとめ買い 備蓄用 長",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4901750227401-4.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/beisia_4901750227401-4_i_20250421175204",
-   "now": 6480,
-   "points": 883,
-   "premium_points": 883,
-   "real": 5597,
-   "pt_rate": 13.6,
-   "end": null,
-   "shop": "ベイシア ヤフーショップ",
-   "maker": "クリネックス",
-   "rating": 4.92,
-   "reviews": 24,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/beisia/4901750227401-4.html",
-   "jan": "4901750227401",
-   "free_real": 5773,
-   "other": 6218,
-   "save": 445,
-   "save_pct": 7,
-   "badge": "爆買いタコおすすめ",
-   "pick": true,
-   "comment": "48ロールで量はすごいけど、置き場所さえあれば家まで運んでくれるから楽。3倍長持ちで交換の手間が少なく、やわらかくて香り付き。",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 32,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 58,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 147,
-     "c": false
-    },
-    {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 235,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 235,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 117,
-     "c": true
-    }
-   ],
-   "pt_max": 824,
-   "pt_max_rate": 14.0,
-   "max_real": 5656,
-   "since": "2026-12-25T11:35+09:00"
-  },
   {
    "id": "43b0a0c256",
    "genre": "家電",
@@ -115,34 +44,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 1289,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 1289,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 644,
      "c": true
-    },
-    {
-     "t": "LINE友だち追加",
-     "r": 0.5,
-     "p": 161,
-     "c": true
     }
    ],
-   "pt_max": 4687,
-   "pt_max_rate": 14.5,
-   "max_real": 30763,
-   "free_real": 31407,
+   "pt_max": 1948,
+   "pt_max_rate": 6.0,
+   "max_real": 33502,
+   "free_real": 34146,
    "since": "2026-12-05T19:05+09:00"
   },
   {
@@ -188,28 +99,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 206,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 206,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 103,
      "c": true
     }
    ],
-   "pt_max": 722,
-   "pt_max_rate": 14.0,
-   "max_real": 4858,
-   "free_real": 4961,
+   "pt_max": 310,
+   "pt_max_rate": 6.0,
+   "max_real": 5270,
+   "free_real": 5373,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -255,28 +154,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 79,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 79,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 39,
      "c": true
     }
    ],
-   "pt_max": 275,
-   "pt_max_rate": 14.0,
-   "max_real": 1915,
-   "free_real": 1954,
+   "pt_max": 117,
+   "pt_max_rate": 6.0,
+   "max_real": 2073,
+   "free_real": 2112,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -322,85 +209,17 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 590,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 590,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 295,
      "c": true
     }
    ],
-   "pt_max": 2072,
-   "pt_max_rate": 14.0,
-   "max_real": 14168,
-   "free_real": 14463,
+   "pt_max": 892,
+   "pt_max_rate": 6.0,
+   "max_real": 15348,
+   "free_real": 15643,
    "since": "2026-11-23T06:34+09:00"
-  },
-  {
-   "genre": "食品",
-   "store": "yahoo",
-   "name": "米 10kg 令和8年産100％使用 白米 和の輝き ブレンド米 令和8年産 国産 5kg 2袋 10キロ 低温製法米 送料無料 アイリスオーヤマ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1928032.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/irisplaza_1928032_i_20261009091131",
-   "now": 4480,
-   "points": 0,
-   "premium_points": 0,
-   "real": 4480,
-   "shop": "アイリスプラザ Yahoo!店",
-   "maker": "",
-   "page": "https://store.shopping.yahoo.co.jp/irisplaza/1928032.html",
-   "jan": "4967576174527",
-   "ship": 2,
-   "free_shipping": true,
-   "badge": "超目玉商品",
-   "id": "8b8729b8ef",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 22,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 41,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 103,
-     "c": false
-    },
-    {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 165,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 82,
-     "c": true
-    }
-   ],
-   "pt_max": 413,
-   "pt_max_rate": 10.0,
-   "max_real": 4067,
-   "free_real": 4149,
-   "since": "2026-12-25T11:35+09:00"
   },
   {
    "id": "c9f72c95e5",
@@ -418,7 +237,7 @@
    "shop": "Anker 公式ストア ヤフー店",
    "maker": "Anker",
    "rating": 4.71,
-   "reviews": 769,
+   "reviews": 770,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/ankerdirect/d1202.html",
@@ -444,28 +263,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 199,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 449,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 99,
      "c": true
     }
    ],
-   "pt_max": 947,
-   "pt_max_rate": 19.0,
-   "max_real": 4543,
-   "free_real": 4642,
+   "pt_max": 299,
+   "pt_max_rate": 6.0,
+   "max_real": 5191,
+   "free_real": 5290,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -510,28 +317,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 163,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 367,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 81,
      "c": true
     }
    ],
-   "pt_max": 775,
-   "pt_max_rate": 19.0,
-   "max_real": 3715,
-   "free_real": 3796,
+   "pt_max": 245,
+   "pt_max_rate": 6.0,
+   "max_real": 4245,
+   "free_real": 4326,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -572,28 +367,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 108,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 244,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 54,
      "c": true
     }
    ],
-   "pt_max": 514,
-   "pt_max_rate": 19.0,
-   "max_real": 2476,
-   "free_real": 2530,
+   "pt_max": 162,
+   "pt_max_rate": 6.0,
+   "max_real": 2828,
+   "free_real": 2882,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -638,28 +421,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 79,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 179,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 39,
      "c": true
     }
    ],
-   "pt_max": 375,
-   "pt_max_rate": 19.0,
-   "max_real": 1815,
-   "free_real": 1854,
+   "pt_max": 117,
+   "pt_max_rate": 6.0,
+   "max_real": 2073,
+   "free_real": 2112,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -700,28 +471,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 50,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 113,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 25,
      "c": true
     }
    ],
-   "pt_max": 237,
-   "pt_max_rate": 19.0,
-   "max_real": 1153,
-   "free_real": 1178,
+   "pt_max": 74,
+   "pt_max_rate": 6.0,
+   "max_real": 1316,
+   "free_real": 1341,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -766,28 +525,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 61,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 138,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 30,
      "c": true
     }
    ],
-   "pt_max": 290,
-   "pt_max_rate": 19.0,
-   "max_real": 1400,
-   "free_real": 1430,
+   "pt_max": 91,
+   "pt_max_rate": 6.0,
+   "max_real": 1599,
+   "free_real": 1629,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -828,28 +575,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 68,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 154,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 34,
      "c": true
     }
    ],
-   "pt_max": 324,
-   "pt_max_rate": 19.0,
-   "max_real": 1566,
-   "free_real": 1600,
+   "pt_max": 102,
+   "pt_max_rate": 6.0,
+   "max_real": 1788,
+   "free_real": 1822,
    "since": "2026-11-23T09:24+09:00"
   },
   {
@@ -894,28 +629,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 90,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 203,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 45,
      "c": true
     }
    ],
-   "pt_max": 428,
-   "pt_max_rate": 19.0,
-   "max_real": 2062,
-   "free_real": 2107,
+   "pt_max": 135,
+   "pt_max_rate": 6.0,
+   "max_real": 2355,
+   "free_real": 2400,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -956,28 +679,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 199,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 449,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 99,
      "c": true
     }
    ],
-   "pt_max": 947,
-   "pt_max_rate": 19.0,
-   "max_real": 4543,
-   "free_real": 4642,
+   "pt_max": 299,
+   "pt_max_rate": 6.0,
+   "max_real": 5191,
+   "free_real": 5290,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -1022,48 +733,40 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 908,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 2044,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 454,
      "c": true
     }
    ],
-   "pt_max": 4324,
-   "pt_max_rate": 19.0,
-   "max_real": 20666,
-   "free_real": 21120,
+   "pt_max": 1372,
+   "pt_max_rate": 6.0,
+   "max_real": 23618,
+   "free_real": 24072,
    "since": "2026-12-25T11:35+09:00"
   },
   {
+   "id": "3be3128db4",
    "genre": "ガジェット",
    "store": "yahoo",
    "name": "ヘッドホン Anker Soundcore Q20i Bluetooth 5.3 ワイヤレス アクティブノイズキャンセリング / ハイレゾ対応有線 / 外音取り込みモード / 重低音 / アンカー",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa3004.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a3004",
    "now": 6490,
-   "points": 0,
-   "premium_points": 0,
-   "real": 6490,
+   "points": 59,
+   "premium_points": 59,
+   "real": 6431,
+   "pt_rate": 0.9,
+   "end": 1798383540,
    "shop": "Anker 公式ストア ヤフー店",
-   "maker": "",
+   "maker": "Anker",
+   "rating": 4.71,
+   "reviews": 85,
+   "free_shipping": true,
+   "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/ankerdirect/a3004.html",
    "jan": "4571411185342",
-   "ship": 2,
-   "free_shipping": true,
    "badge": "Anker",
-   "id": "3be3128db4",
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1084,28 +787,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 236,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 531,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 118,
      "c": true
     }
    ],
-   "pt_max": 1123,
-   "pt_max_rate": 19.0,
-   "max_real": 5367,
-   "free_real": 5485,
+   "pt_max": 356,
+   "pt_max_rate": 6.0,
+   "max_real": 6134,
+   "free_real": 6252,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -1150,28 +841,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 199,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 449,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 99,
      "c": true
     }
    ],
-   "pt_max": 947,
-   "pt_max_rate": 19.0,
-   "max_real": 4543,
-   "free_real": 4642,
+   "pt_max": 299,
+   "pt_max_rate": 6.0,
+   "max_real": 5191,
+   "free_real": 5290,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -1212,74 +891,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 225,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 506,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 112,
      "c": true
     }
    ],
-   "pt_max": 1069,
-   "pt_max_rate": 19.0,
-   "max_real": 5121,
-   "free_real": 5233,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "id": "c86f6cbc50",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "Google Play ギフトコード",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgoogleplay%2F10000.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/googleplay_10000",
-   "now": 10000,
-   "points": 100,
-   "premium_points": 100,
-   "real": 9900,
-   "pt_rate": 1.0,
-   "end": null,
-   "shop": "Google Play ギフトコード認定店",
-   "maker": "Google",
-   "rating": 4.64,
-   "reviews": 851,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/googleplay/10000.html",
-   "jan": null,
-   "free_real": 9500,
-   "other": 10000,
-   "save": 500,
-   "save_pct": 5,
-   "badge": "Google Playギフトコード",
-   "note": "商品ページで100円〜50,000円まで金額を選べます（どの金額でも10%OFF）",
-   "pt_parts": [
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 100,
-     "c": false
-    },
-    {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 400,
-     "c": true
-    }
-   ],
-   "pt_max": 500,
-   "pt_max_rate": 5,
-   "max_real": 9500,
+   "pt_max": 338,
+   "pt_max_rate": 6.0,
+   "max_real": 5852,
+   "free_real": 5964,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -1306,10 +927,10 @@
    "coupon": "対象商品20％OFFクーポン（12/27 0:00まで）",
    "coupon_url": null,
    "coupon_price": 5264,
-   "free_real": 4690,
+   "free_real": 5072,
    "other": 5980,
-   "save": 1290,
-   "save_pct": 22,
+   "save": 908,
+   "save_pct": 15,
    "badge": "クーポンで安い",
    "pt_parts": [
     {
@@ -1331,27 +952,15 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 239,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 239,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 119,
      "c": true
     }
    ],
-   "pt_max": 669,
-   "pt_max_rate": 14.0,
-   "max_real": 4595,
+   "pt_max": 287,
+   "pt_max_rate": 6.0,
+   "max_real": 4977,
    "since": "2026-12-24T11:34+09:00"
   },
   {
@@ -1398,28 +1007,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 1820,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 1820,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 910,
      "c": true
     }
    ],
-   "pt_max": 6392,
-   "pt_max_rate": 14.0,
-   "max_real": 43658,
-   "free_real": 44568,
+   "pt_max": 2752,
+   "pt_max_rate": 6.0,
+   "max_real": 47298,
+   "free_real": 48208,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -1441,7 +1038,7 @@
    "shop": "まぐろのヤマシタYahoo! JAPAN店",
    "maker": "ブランド登録なし",
    "rating": 4.55,
-   "reviews": 324,
+   "reviews": 325,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000009.html",
@@ -1467,12 +1064,6 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 73,
-     "c": true
-    },
-    {
      "t": "LINE友だち追加",
      "r": 5,
      "p": 92,
@@ -1485,10 +1076,10 @@
      "c": true
     }
    ],
-   "pt_max": 274,
-   "pt_max_rate": 15.0,
-   "max_real": 1716,
-   "free_real": 1752,
+   "pt_max": 201,
+   "pt_max_rate": 11.0,
+   "max_real": 1789,
+   "free_real": 1825,
    "since": "2026-12-25T04:40+09:00"
   },
   {
@@ -1509,8 +1100,8 @@
    "end": 1798383540,
    "shop": "まぐろのヤマシタYahoo! JAPAN店",
    "maker": "ブランド登録なし",
-   "rating": 4.62,
-   "reviews": 2152,
+   "rating": 4.63,
+   "reviews": 2155,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000001.html",
@@ -1536,12 +1127,6 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 45,
-     "c": true
-    },
-    {
      "t": "LINE友だち追加",
      "r": 5,
      "p": 57,
@@ -1554,10 +1139,10 @@
      "c": true
     }
    ],
-   "pt_max": 169,
-   "pt_max_rate": 15.0,
-   "max_real": 1071,
-   "free_real": 1093,
+   "pt_max": 124,
+   "pt_max_rate": 11.0,
+   "max_real": 1116,
+   "free_real": 1138,
    "since": "2026-12-25T04:40+09:00"
   },
   {
@@ -1607,28 +1192,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 55,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 55,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 27,
      "c": true
     }
    ],
-   "pt_max": 191,
-   "pt_max_rate": 14.0,
-   "max_real": 1347,
-   "free_real": 1374,
+   "pt_max": 81,
+   "pt_max_rate": 6.0,
+   "max_real": 1457,
+   "free_real": 1484,
    "since": "2026-12-25T04:40+09:00"
   },
   {
@@ -1678,12 +1251,6 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 127,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 63,
@@ -1696,95 +1263,32 @@
      "c": true
     }
    ],
-   "pt_max": 332,
-   "pt_max_rate": 10.5,
-   "max_real": 3096,
-   "free_real": 3159,
+   "pt_max": 205,
+   "pt_max_rate": 6.5,
+   "max_real": 3223,
+   "free_real": 3286,
    "since": "2026-12-23T11:16+09:00"
   },
   {
-   "id": "1423f700ae",
-   "genre": "日用品",
-   "store": "yahoo",
-   "name": "◇ニュートロ　ワイルドレシピ　超小型犬〜小型犬用　成犬用　サーモン　4kg",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetforestvalor%2Fpf-4562358788574.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/petforestvalor_pf-4562358788574_i_20240627121750",
-   "now": 6979,
-   "points": 63,
-   "premium_points": 63,
-   "real": 6916,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "ペットフォレストヤフー店",
-   "maker": "WILD RECIPE",
-   "rating": 0,
-   "reviews": 1,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/petforestvalor/pf-4562358788574.html",
-   "jan": "4562358788574",
-   "pick": true,
-   "free_real": 6471,
-   "other": 6980,
-   "save": 509,
-   "save_pct": 7,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 34,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 63,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 158,
-     "c": false
-    },
-    {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 253,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 126,
-     "c": true
-    }
-   ],
-   "pt_max": 634,
-   "pt_max_rate": 10.0,
-   "max_real": 6345,
-   "since": "2026-12-25T04:40+09:00"
-  },
-  {
-   "id": "f7d7c3c81c",
+   "id": "cb8ea35075",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392770.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392770",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392770.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392770",
    "now": 4330,
    "points": 39,
    "premium_points": 39,
    "real": 4291,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "ECJOY!",
+   "shop": "HJN ヤフー店",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecj/21392770.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392770.html",
    "jan": "4550668292003",
    "pick": true,
    "postage": 539,
@@ -1822,7 +1326,7 @@
    "pt_max": 236,
    "pt_max_rate": 6.0,
    "max_real": 4094,
-   "since": "2026-12-26T04:29+09:00"
+   "since": "2026-12-26T11:24+09:00"
   },
   {
    "id": "47da7e196b",
@@ -1846,10 +1350,10 @@
    "page": "https://store.shopping.yahoo.co.jp/e-goods/ry1105917.html",
    "jan": "4550767144791",
    "pick": true,
-   "free_real": 11754,
+   "free_real": 12234,
    "other": 12800,
-   "save": 1046,
-   "save_pct": 8,
+   "save": 566,
+   "save_pct": 4,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1870,12 +1374,6 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 480,
-     "c": true
-    },
-    {
      "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
      "r": 4,
      "p": 480,
@@ -1888,9 +1386,9 @@
      "c": true
     }
    ],
-   "pt_max": 1686,
-   "pt_max_rate": 14.0,
-   "max_real": 11514,
+   "pt_max": 1206,
+   "pt_max_rate": 10.0,
+   "max_real": 11994,
    "since": "2026-12-24T05:42+09:00"
   },
   {
@@ -1915,10 +1413,10 @@
    "page": "https://store.shopping.yahoo.co.jp/sanrex/ee-tc60-bm.html",
    "jan": "4974305232502",
    "rank": true,
-   "free_real": 22338,
+   "free_real": 23214,
    "other": 24200,
-   "save": 1862,
-   "save_pct": 8,
+   "save": 986,
+   "save_pct": 4,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1939,21 +1437,15 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 876,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 438,
      "c": true
     }
    ],
-   "pt_max": 2200,
-   "pt_max_rate": 10.0,
-   "max_real": 21900,
+   "pt_max": 1324,
+   "pt_max_rate": 6.0,
+   "max_real": 22776,
    "since": "2026-12-25T19:24+09:00"
   },
   {
@@ -1978,10 +1470,10 @@
    "page": "https://store.shopping.yahoo.co.jp/sanrex/ee-dg50-ha.html",
    "jan": "4974305232540",
    "rank": true,
-   "free_real": 17612,
+   "free_real": 18302,
    "other": 19600,
-   "save": 1988,
-   "save_pct": 10,
+   "save": 1298,
+   "save_pct": 7,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -2002,21 +1494,15 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 690,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 345,
      "c": true
     }
    ],
-   "pt_max": 1733,
-   "pt_max_rate": 10.0,
-   "max_real": 17267,
+   "pt_max": 1043,
+   "pt_max_rate": 6.0,
+   "max_real": 17957,
    "since": "2026-12-25T19:24+09:00"
   },
   {
@@ -2041,10 +1527,10 @@
    "page": "https://store.shopping.yahoo.co.jp/tokka/4951272036050.html",
    "jan": "4951272036050",
    "rank": true,
-   "free_real": 21162,
+   "free_real": 21992,
    "other": 24799,
-   "save": 3637,
-   "save_pct": 15,
+   "save": 2807,
+   "save_pct": 11,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -2065,85 +1551,73 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 830,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 415,
      "c": true
     }
    ],
-   "pt_max": 2084,
-   "pt_max_rate": 10.0,
-   "max_real": 20747,
+   "pt_max": 1254,
+   "pt_max_rate": 6.0,
+   "max_real": 21577,
    "since": "2026-12-18T18:37+09:00"
   },
   {
-   "id": "108cd1a72e",
+   "id": "4b5a2d8bf4",
    "genre": "家電",
    "store": "yahoo",
-   "name": "ZOJIRUSHI（象印）NW-YD10-BA　圧力IH炊飯ジャー  豪熱大火力 5.5合炊き ブラック",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgiga-web2%2F67893.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/giga-web2_67893_i_20260805140432",
-   "now": 30450,
-   "points": 276,
-   "premium_points": 276,
-   "real": 30174,
+   "name": "象印　圧力 IH 炊飯ジャー5.5合炊き　NW-YD10-WA　ホワイト",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakeden-toshi%2F4974305232328.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/takeden-toshi_4974305232328",
+   "now": 29800,
+   "points": 270,
+   "premium_points": 270,
+   "real": 29530,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "GIGA ヤフー店",
+   "shop": "takeweb",
    "maker": "象印",
    "rating": 0,
    "reviews": 1,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/giga-web2/67893.html",
-   "jan": "4974305232311",
+   "page": "https://store.shopping.yahoo.co.jp/takeden-toshi/4974305232328.html",
+   "jan": "4974305232328",
    "rank": true,
-   "free_real": 28223,
+   "free_real": 28704,
    "other": 30400,
-   "save": 2177,
-   "save_pct": 7,
+   "save": 1696,
+   "save_pct": 6,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 152,
+     "p": 149,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 276,
+     "p": 270,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 692,
+     "p": 677,
      "c": false
-    },
-    {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 1107,
-     "c": true
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 553,
+     "p": 541,
      "c": true
     }
    ],
-   "pt_max": 2780,
-   "pt_max_rate": 10.0,
-   "max_real": 27670,
-   "since": "2026-12-24T19:16+09:00"
+   "pt_max": 1637,
+   "pt_max_rate": 6.0,
+   "max_real": 28163,
+   "since": "2026-12-26T11:24+09:00"
   },
   {
    "id": "d82ccd2ced",
@@ -2151,7 +1625,7 @@
    "store": "yahoo",
    "name": "象印 小容量圧力IH炊飯ジャー 極め炊き ブラック NP-RU05-BZ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fnp-ru05-bz.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sanrex_np-ru05-bz",
+   "image": "https://item-shopping.c.yimg.jp/i/j/sanrex_np-ru05-bz_i_20250204161006",
    "now": 21390,
    "points": 194,
    "premium_points": 194,
@@ -2203,69 +1677,6 @@
    "since": "2026-12-26T04:29+09:00"
   },
   {
-   "id": "febe72226a",
-   "genre": "家電",
-   "store": "yahoo",
-   "name": "KC-T50-W シャープ 加湿空気清浄機 ホワイト 空清〜23畳 加湿空清〜15畳 エントリーモデル",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fkaden-sakura%2Fkc-t50-w.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/kaden-sakura_kc-t50-w_i_20241101162557",
-   "now": 21000,
-   "points": 190,
-   "premium_points": 190,
-   "real": 20810,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "家電のSAKURA",
-   "maker": "シャープ",
-   "rating": 4.43,
-   "reviews": 7,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/kaden-sakura/kc-t50-w.html",
-   "jan": "4550556135856",
-   "rank": true,
-   "free_real": 19465,
-   "other": 20970,
-   "save": 1505,
-   "save_pct": 7,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 105,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 190,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 477,
-     "c": false
-    },
-    {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 763,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 381,
-     "c": true
-    }
-   ],
-   "pt_max": 1916,
-   "pt_max_rate": 10.0,
-   "max_real": 19084,
-   "since": "2026-12-24T19:16+09:00"
-  },
-  {
    "id": "cbeedfc581",
    "genre": "家電",
    "store": "yahoo",
@@ -2287,10 +1698,10 @@
    "page": "https://store.shopping.yahoo.co.jp/telaffy/fu-s50-w.html",
    "jan": "4550556111393",
    "rank": true,
-   "free_real": 17937,
+   "free_real": 18640,
    "other": 19402,
-   "save": 1465,
-   "save_pct": 8,
+   "save": 762,
+   "save_pct": 4,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -2311,21 +1722,15 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 703,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 351,
      "c": true
     }
    ],
-   "pt_max": 1764,
-   "pt_max_rate": 10.0,
-   "max_real": 17586,
+   "pt_max": 1061,
+   "pt_max_rate": 6.0,
+   "max_real": 18289,
    "since": "2026-12-19T03:15+09:00"
   },
   {
@@ -2350,10 +1755,10 @@
    "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
    "jan": null,
    "rank": true,
-   "free_real": 20187,
+   "free_real": 20978,
    "other": 24178,
-   "save": 3991,
-   "save_pct": 17,
+   "save": 3200,
+   "save_pct": 13,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -2374,21 +1779,15 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 791,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 395,
      "c": true
     }
    ],
-   "pt_max": 1985,
-   "pt_max_rate": 10.0,
-   "max_real": 19792,
+   "pt_max": 1194,
+   "pt_max_rate": 6.0,
+   "max_real": 20583,
    "since": "2026-12-25T11:35+09:00"
   },
   {
@@ -2413,10 +1812,10 @@
    "page": "https://store.shopping.yahoo.co.jp/joshin/4719331882488-44-72878.html",
    "jan": "4719331882488",
    "rank": true,
-   "free_real": 37816,
+   "free_real": 39299,
    "other": 40800,
-   "save": 2984,
-   "save_pct": 7,
+   "save": 1501,
+   "save_pct": 4,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -2437,21 +1836,15 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 1483,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 741,
      "c": true
     }
    ],
-   "pt_max": 3725,
-   "pt_max_rate": 10.0,
-   "max_real": 37075,
+   "pt_max": 2242,
+   "pt_max_rate": 6.0,
+   "max_real": 38558,
    "since": "2026-12-25T19:24+09:00"
   },
   {
@@ -2476,10 +1869,10 @@
    "page": "https://store.shopping.yahoo.co.jp/joshin/4537694358347-44-74741.html",
    "jan": "4537694358347",
    "rank": true,
-   "free_real": 14350,
+   "free_real": 14912,
    "other": 16500,
-   "save": 2150,
-   "save_pct": 13,
+   "save": 1588,
+   "save_pct": 10,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -2500,91 +1893,16 @@
      "c": false
     },
     {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 562,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 281,
      "c": true
     }
    ],
-   "pt_max": 1411,
-   "pt_max_rate": 10.0,
-   "max_real": 14069,
+   "pt_max": 849,
+   "pt_max_rate": 6.0,
+   "max_real": 14631,
    "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "id": "6c43f6310b",
-   "genre": "食品",
-   "store": "yahoo",
-   "name": "ミックスナッツ クランベリーとりんご入りミックスナッツ 600g ナッツ くるみ カシューナッツ アーモンド クランベリー  爆買",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshizennoyakata%2Fca-mixnuts.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/shizennoyakata_ca-mixnuts_i_20240628133323",
-   "now": 3598,
-   "points": 33,
-   "premium_points": 33,
-   "real": 3565,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "美味しさは元気の源 自然の館",
-   "maker": "美味しさは元気の源 自然の館",
-   "rating": 4.6,
-   "reviews": 1616,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
-   "jan": "4946763051315",
-   "pick": true,
-   "free_real": 3199,
-   "other": 3700,
-   "save": 501,
-   "save_pct": 14,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 17,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 33,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 83,
-     "c": false
-    },
-    {
-     "t": "5のつく日　+4％【支払方法指定あり】",
-     "r": 4,
-     "p": 133,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 133,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 66,
-     "c": true
-    }
-   ],
-   "pt_max": 465,
-   "pt_max_rate": 14.0,
-   "max_real": 3133,
-   "since": "2026-12-24T19:16+09:00"
   }
  ]
 }
