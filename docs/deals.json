@@ -1,84 +1,13 @@
 {
- "updated": "2026-12-27T19:15+09:00",
+ "updated": "2026-12-28T04:37+09:00",
  "deals": [
-  {
-   "id": "6ea71d486c",
-   "genre": "日用品",
-   "store": "yahoo",
-   "name": "【ポイント15倍！12/1 3:00-31迄】スコッティ フラワーパック 3倍長持ち トイレット ダブル 12ロール×4個 | トイレットペーパー 3倍巻き まとめ買い 備蓄用 長",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbeisia%2F4901750227401-4.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/beisia_4901750227401-4_i_20250421175204",
-   "now": 6480,
-   "points": 883,
-   "premium_points": 883,
-   "real": 5597,
-   "pt_rate": 13.6,
-   "end": null,
-   "shop": "ベイシア ヤフーショップ",
-   "maker": "クリネックス",
-   "rating": 4.92,
-   "reviews": 24,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/beisia/4901750227401-4.html",
-   "jan": "4901750227401",
-   "free_real": 5714,
-   "other": 6218,
-   "save": 504,
-   "save_pct": 8,
-   "badge": "爆買いタコおすすめ",
-   "pick": true,
-   "comment": "48ロールで量はすごいけど、置き場所さえあれば家まで運んでくれるから楽。3倍長持ちで交換の手間が少なく、やわらかくて香り付き。",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 32,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 58,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 147,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 294,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 235,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 117,
-     "c": true
-    }
-   ],
-   "pt_max": 883,
-   "pt_max_rate": 15.0,
-   "max_real": 5597,
-   "since": "2026-12-27T10:34+09:00"
-  },
   {
    "id": "43b0a0c256",
    "genre": "家電",
    "store": "yahoo",
    "name": "象印マホービン　ZOJIRUSHI　炊飯器 5.5合 豪熱大火力 圧力IHジャー 鉄 -くろがね仕込み- 豪炎かまど釜 ホワイト　NW-YD10-WA",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-kojima%2F4974305232328.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4974305232328_i_20260619191122",
+   "image": "https://item-shopping.c.yimg.jp/i/j/y-kojima_4974305232328",
    "now": 35450,
    "points": 3222,
    "premium_points": 3222,
@@ -115,28 +44,16 @@
      "c": false
     },
     {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 1611,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 1289,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 644,
      "c": true
     }
    ],
-   "pt_max": 4848,
-   "pt_max_rate": 15.0,
-   "max_real": 30602,
-   "free_real": 31246,
+   "pt_max": 1948,
+   "pt_max_rate": 6.0,
+   "max_real": 33502,
+   "free_real": 34146,
    "since": "2026-12-05T19:05+09:00"
   },
   {
@@ -155,7 +72,7 @@
    "shop": "LeTAO ルタオ Yahoo!ショッピング店",
    "maker": "ルタオ",
    "rating": 4.82,
-   "reviews": 4989,
+   "reviews": 4990,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/letao/f808.html",
@@ -182,28 +99,16 @@
      "c": false
     },
     {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 258,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 206,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 103,
      "c": true
     }
    ],
-   "pt_max": 774,
-   "pt_max_rate": 15.0,
-   "max_real": 4806,
-   "free_real": 4909,
+   "pt_max": 310,
+   "pt_max_rate": 6.0,
+   "max_real": 5270,
+   "free_real": 5373,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -212,7 +117,7 @@
    "store": "yahoo",
    "name": "＜ネコポス発送 送料無料＞ ニューバランス（new balance）　LAM35689  GR　マルチSP　シューズアクセサリー  サポーティブ リバウンド インソール  24SS",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fas-y%2Fnbj-lam35689-gr.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/as-y_nbj-lam35689-gr_i_20260717185357",
+   "image": "https://item-shopping.c.yimg.jp/i/j/as-y_nbj-lam35689-gr",
    "now": 2190,
    "points": 19,
    "premium_points": 19,
@@ -249,28 +154,16 @@
      "c": false
     },
     {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 99,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 79,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 39,
      "c": true
     }
    ],
-   "pt_max": 295,
-   "pt_max_rate": 15.0,
-   "max_real": 1895,
-   "free_real": 1934,
+   "pt_max": 117,
+   "pt_max_rate": 6.0,
+   "max_real": 2073,
+   "free_real": 2112,
    "since": "2026-11-23T06:34+09:00"
   },
   {
@@ -279,10 +172,10 @@
    "store": "yahoo",
    "name": "象印マホービン PU-SA35-WA 空気清浄機 ホワイト",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbest-denki%2F1393148010.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/best-denki_1393148010_i_20220812125827",
+   "image": "https://item-shopping.c.yimg.jp/i/j/best-denki_1393148010",
    "now": 16240,
    "points": 147,
-   "premium_points": 1476,
+   "premium_points": 147,
    "real": 16093,
    "pt_rate": 0.9,
    "end": null,
@@ -316,417 +209,17 @@
      "c": false
     },
     {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 738,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 590,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 295,
      "c": true
     }
    ],
-   "pt_max": 2220,
-   "pt_max_rate": 15.0,
-   "max_real": 14020,
-   "free_real": 14315,
+   "pt_max": 892,
+   "pt_max_rate": 6.0,
+   "max_real": 15348,
+   "free_real": 15643,
    "since": "2026-11-23T06:34+09:00"
-  },
-  {
-   "id": "c9f72c95e5",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "ワイヤレスイヤホン Anker Soundcore P31i / ノイズキャンセリング / かわいい / 通学 / IP55 防塵・防水規格 / マルチポイント接続 / 最大50時間再生 アンカー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fd1202.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_d1202",
-   "now": 5490,
-   "points": 49,
-   "premium_points": 49,
-   "real": 5441,
-   "pt_rate": 0.9,
-   "end": 1798383540,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "Anker",
-   "rating": 4.71,
-   "reviews": 773,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/d1202.html",
-   "jan": "4571651009590",
-   "badge": "Anker",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 27,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 49,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 124,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 249,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 449,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 99,
-     "c": true
-    }
-   ],
-   "pt_max": 997,
-   "pt_max_rate": 20.0,
-   "max_real": 4493,
-   "free_real": 4592,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "id": "ec56deb9b5",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "充電器 Anker Zolo Charger (70W, 4 Ports) 70W USB-C急速充電器 Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合 アンカー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa121c.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a121c",
-   "now": 4490,
-   "points": 40,
-   "premium_points": 40,
-   "real": 4450,
-   "pt_rate": 0.9,
-   "end": 1798383540,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "Anker",
-   "rating": 4.85,
-   "reviews": 107,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/a121c.html",
-   "jan": "4571651007817",
-   "badge": "Anker",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 22,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 40,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 102,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 204,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 367,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 81,
-     "c": true
-    }
-   ],
-   "pt_max": 816,
-   "pt_max_rate": 20.0,
-   "max_real": 3674,
-   "free_real": 3755,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "充電器 Anker 523 Charger (Nano 3, 47W) USB PD USB-C 急速充電器PowerIQ 3 Gen2搭載/PSE技術基準適合/折りたたみ式プラグiPhone 18 / 17 アンカー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2FA2039.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a2039",
-   "now": 2990,
-   "points": 0,
-   "premium_points": 0,
-   "real": 2990,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "",
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/A2039.html",
-   "jan": null,
-   "ship": 2,
-   "free_shipping": true,
-   "badge": "Anker",
-   "id": "7bfbe0c616",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 14,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 27,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 67,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 135,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 244,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 54,
-     "c": true
-    }
-   ],
-   "pt_max": 541,
-   "pt_max_rate": 20.0,
-   "max_real": 2449,
-   "free_real": 2503,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "id": "62ab46f2ef",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "充電器 Anker 511 Charger (Nano 3, 30W)30W USB-C 急速充電器 ノートPC GaN採用 折りたたみ式 プラグ搭載 PD PPS対応 Air アンカー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa2147.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a2147",
-   "now": 2190,
-   "points": 19,
-   "premium_points": 19,
-   "real": 2171,
-   "pt_rate": 0.9,
-   "end": 1798383540,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "Anker",
-   "rating": 4.78,
-   "reviews": 514,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/a2147.html",
-   "jan": "4571411200151",
-   "badge": "Anker",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 10,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 19,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 49,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 99,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 179,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 39,
-     "c": true
-    }
-   ],
-   "pt_max": 395,
-   "pt_max_rate": 20.0,
-   "max_real": 1795,
-   "free_real": 1834,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "ケーブル Anker PowerLine III Flow USB-C & USB-C ケーブル Anker絡まないケーブル PD対応 シリコン素材採用 240W アンカー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2FA855.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a855",
-   "now": 1390,
-   "points": 0,
-   "premium_points": 0,
-   "real": 1390,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "",
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/A855.html",
-   "jan": "4571411185823",
-   "ship": 2,
-   "free_shipping": true,
-   "badge": "Anker",
-   "id": "daa13583c5",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 6,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 12,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 31,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 63,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 113,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 25,
-     "c": true
-    }
-   ],
-   "pt_max": 250,
-   "pt_max_rate": 20.0,
-   "max_real": 1140,
-   "free_real": 1165,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "id": "6b99741fb2",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "ケーブル Anker USB-C & USB-C ケーブル (240W, 高耐久ナイロン) type-c タイプC USB PD対応 MacBook Pro iPhone 18 / 17 / 16 Galaxy アンカー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa82e2.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a82e2",
-   "now": 1690,
-   "points": 15,
-   "premium_points": 15,
-   "real": 1675,
-   "pt_rate": 0.9,
-   "end": 1798383540,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "Anker",
-   "rating": 4.8,
-   "reviews": 144,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/a82e2.html",
-   "jan": "4571411180347",
-   "badge": "Anker",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 8,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 15,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 38,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 76,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 138,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 30,
-     "c": true
-    }
-   ],
-   "pt_max": 305,
-   "pt_max_rate": 20.0,
-   "max_real": 1385,
-   "free_real": 1415,
-   "since": "2026-12-25T11:35+09:00"
   },
   {
    "genre": "ガジェット",
@@ -734,10 +227,10 @@
    "name": "アンカー ケーブル Anker PowerLine II 3-in-1 ケーブル ライトニング/USB-C/Micro USB端子対応ケーブル Apple MFi認証取得 iPhone XS/XS Max/XR 0.9m",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2FA8436.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a8436",
-   "now": 1890,
+   "now": 2290,
    "points": 0,
    "premium_points": 0,
-   "real": 1890,
+   "real": 2290,
    "shop": "Anker 公式ストア ヤフー店",
    "maker": "",
    "page": "https://store.shopping.yahoo.co.jp/ankerdirect/A8436.html",
@@ -750,1005 +243,54 @@
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 9,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 17,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 42,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 85,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 154,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 34,
-     "c": true
-    }
-   ],
-   "pt_max": 341,
-   "pt_max_rate": 20.0,
-   "max_real": 1549,
-   "free_real": 1583,
-   "since": "2026-11-23T09:24+09:00"
-  },
-  {
-   "id": "fe032ef8d1",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "電源タップ Anker USB Power Strip (10-in-1, 20W) USB付き 6個口 延長コード アンカー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa91f2.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a91f2",
-   "now": 2490,
-   "points": 22,
-   "premium_points": 22,
-   "real": 2468,
-   "pt_rate": 0.9,
-   "end": 1798383540,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "Anker",
-   "rating": 4.71,
-   "reviews": 152,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/a91f2.html",
-   "jan": "4571411216350",
-   "badge": "Anker",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 12,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 22,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 56,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 113,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 203,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 45,
-     "c": true
-    }
-   ],
-   "pt_max": 451,
-   "pt_max_rate": 20.0,
-   "max_real": 2039,
-   "free_real": 2084,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "電源タップ Anker Nano Charging Station (6-in-1, 67W) USBタップ AC差込口 2口 USB-C 2ポート USB-A 2ポート 延長コード 1.5m PSE技術基準適合 アンカー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2FA9129.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a9129",
-   "now": 5490,
-   "points": 0,
-   "premium_points": 0,
-   "real": 5490,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "",
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/A9129.html",
-   "jan": "4571411211355",
-   "ship": 2,
-   "free_shipping": true,
-   "badge": "Anker",
-   "id": "9326c490b1",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 27,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 49,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 124,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 249,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 449,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 99,
-     "c": true
-    }
-   ],
-   "pt_max": 997,
-   "pt_max_rate": 20.0,
-   "max_real": 4493,
-   "free_real": 4592,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "id": "92a7edf12a",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "睡眠用イヤホン Anker Soundcore Sleep A30 Bluetooth 5.4 睡眠用 / IPX4防水規格 / 最大50時間音楽再生 / アンカー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fd1301.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_d1301",
-   "now": 24990,
-   "points": 227,
-   "premium_points": 227,
-   "real": 24763,
-   "pt_rate": 0.9,
-   "end": 1798383540,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "Anker",
-   "rating": 4.34,
-   "reviews": 47,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/d1301.html",
-   "jan": "4571651004038",
-   "badge": "Anker",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 124,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 227,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 567,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 1135,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 2044,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 454,
-     "c": true
-    }
-   ],
-   "pt_max": 4551,
-   "pt_max_rate": 20.0,
-   "max_real": 20439,
-   "free_real": 20893,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "id": "3be3128db4",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "ヘッドホン Anker Soundcore Q20i Bluetooth 5.3 ワイヤレス アクティブノイズキャンセリング / ハイレゾ対応有線 / 外音取り込みモード / 重低音 / アンカー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa3004.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a3004",
-   "now": 6490,
-   "points": 59,
-   "premium_points": 59,
-   "real": 6431,
-   "pt_rate": 0.9,
-   "end": 1798383540,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "Anker",
-   "rating": 4.71,
-   "reviews": 85,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/a3004.html",
-   "jan": "4571411185342",
-   "badge": "Anker",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 32,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 59,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 147,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 295,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 531,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 118,
-     "c": true
-    }
-   ],
-   "pt_max": 1182,
-   "pt_max_rate": 20.0,
-   "max_real": 5308,
-   "free_real": 5426,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "オープンイヤー Anker Soundcore V20i / ワイヤレス / フック型 / ながら聴き / IP55防塵・防水規格/ 最大36時間再生 / マルチポイント接続 アンカー",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2Fa3876.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a3876",
-   "now": 5490,
-   "points": 0,
-   "premium_points": 0,
-   "real": 5490,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "",
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/a3876.html",
-   "jan": null,
-   "ship": 2,
-   "free_shipping": true,
-   "badge": "Anker",
-   "id": "b24a301f99",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 27,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 49,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 124,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 249,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 449,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 99,
-     "c": true
-    }
-   ],
-   "pt_max": 997,
-   "pt_max_rate": 20.0,
-   "max_real": 4493,
-   "free_real": 4592,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "スピーカー Bluetooth Anker Soundcore 3 IPX7 防水規格 24時間連続再生 USB-C接続 アンカー サウンドコア",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fankerdirect%2FA3117.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ankerdirect_a3117",
-   "now": 6190,
-   "points": 0,
-   "premium_points": 0,
-   "real": 6190,
-   "shop": "Anker 公式ストア ヤフー店",
-   "maker": "",
-   "page": "https://store.shopping.yahoo.co.jp/ankerdirect/A3117.html",
-   "jan": "4571411193170",
-   "ship": 2,
-   "free_shipping": true,
-   "badge": "Anker",
-   "id": "c87c1ff489",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 30,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 56,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 140,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 281,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋9％【対象ストア限定】",
-     "r": 9,
-     "p": 506,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 112,
-     "c": true
-    }
-   ],
-   "pt_max": 1125,
-   "pt_max_rate": 20.0,
-   "max_real": 5065,
-   "free_real": 5177,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "id": "8a5fe77e91",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "SOUNDPEATS Air6HS ワイヤレスイヤホン 2026VGP金賞 AI通話ノイズリダクション LDAC 空間オーディオ BlueTooth6.0 イヤホン探し 高音質 最大45時間再生",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgintoshop%2Fair3deluxehs.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/gintoshop_air3deluxehs_i_20261221131250",
-   "now": 6580,
-   "points": 59,
-   "premium_points": 59,
-   "real": 5543,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "Ginto Shop",
-   "maker": "SOUNDPEATS",
-   "rating": 4.65,
-   "reviews": 715,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
-   "jan": "4582660316203",
-   "coupon": "15%OFFクーポン（対象商品1,000円以上・12/28 0:00まで）",
-   "coupon_url": null,
-   "coupon_price": 5593,
-   "free_real": 4932,
-   "other": 5980,
-   "save": 1048,
-   "save_pct": 18,
-   "badge": "クーポンで安い",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 32,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 59,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 149,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 299,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 239,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 119,
-     "c": true
-    }
-   ],
-   "pt_max": 762,
-   "pt_max_rate": 15.0,
-   "max_real": 4831,
-   "since": "2026-12-24T11:34+09:00"
-  },
-  {
-   "id": "6c43f6310b",
-   "genre": "食品",
-   "store": "yahoo",
-   "name": "ミックスナッツ クランベリーとりんご入りミックスナッツ 600g ナッツ くるみ カシューナッツ アーモンド クランベリー  爆買",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshizennoyakata%2Fca-mixnuts.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/shizennoyakata_ca-mixnuts_i_20240628133323",
-   "now": 3598,
-   "points": 33,
-   "premium_points": 33,
-   "real": 1713,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "美味しさは元気の源 自然の館",
-   "maker": "美味しさは元気の源 自然の館",
-   "rating": 4.6,
-   "reviews": 1617,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
-   "jan": "4946763051315",
-   "coupon": "52%OFFクーポン（今日だけタイムセール・12/28 10:00まで）",
-   "coupon_url": null,
-   "coupon_price": 1728,
-   "free_real": 1521,
-   "other": 3700,
-   "save": 2179,
-   "save_pct": 59,
-   "badge": "クーポンで安い",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 17,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 33,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 83,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 166,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 133,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 66,
-     "c": true
-    }
-   ],
-   "pt_max": 239,
-   "pt_max_rate": 15.0,
-   "max_real": 1489,
-   "since": "2026-12-26T18:54+09:00"
-  },
-  {
-   "id": "7ced12991e",
-   "genre": "家電",
-   "store": "yahoo",
-   "name": "40%OFF シャーク Shark EVOPOWER SYSTEM iQ+ コードレススティッククリーナー CS851JMVAE＋プレシジョンダスターセット スティック型 掃除機 スタンド付き",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshark%2Fcs851jae-4064ffj360j.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/shark_cs851jae-4064ffj360j_i_20261225090303",
-   "now": 50050,
-   "points": 455,
-   "premium_points": 455,
-   "real": 49595,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "SharkNinja公式ヤフーショッピング店",
-   "maker": "シャーク",
-   "rating": 4.65,
-   "reviews": 40,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/shark/cs851jae-4064ffj360j.html",
-   "jan": "0622356265614",
-   "was": 84150,
-   "off": 41,
-   "badge": "目玉商品",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 250,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 455,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 1137,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 2275,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 1820,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 910,
-     "c": true
-    }
-   ],
-   "pt_max": 6847,
-   "pt_max_rate": 15.0,
-   "max_real": 43203,
-   "free_real": 44113,
-   "since": "2026-12-25T11:35+09:00"
-  },
-  {
-   "unit_price": 986.0,
-   "unit": "個",
-   "count": 2,
-   "id": "2ec3a798da",
-   "genre": "食品",
-   "store": "yahoo",
-   "name": "ミナミまぐろ100% ねぎとろ 100g×2 複数購入で最大おまけ7パック!![南まぐろ 200g 100g×2パック] 天然まぐろ冷凍 インドマグロ  個包装",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaguronoyamashita%2F10000009.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/maguronoyamashita_10000009_i_20260820103949",
-   "now": 1990,
-   "points": 18,
-   "premium_points": 18,
-   "real": 1972,
-   "pt_rate": 0.9,
-   "end": 1798383540,
-   "shop": "まぐろのヤマシタYahoo! JAPAN店",
-   "maker": "ブランド登録なし",
-   "rating": 4.55,
-   "reviews": 325,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000009.html",
-   "jan": null,
-   "badge": "目玉商品",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 9,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 18,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 46,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 92,
-     "c": true
-    },
-    {
-     "t": "LINE友だち追加",
-     "r": 5,
-     "p": 92,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 36,
-     "c": true
-    }
-   ],
-   "pt_max": 293,
-   "pt_max_rate": 16.0,
-   "max_real": 1697,
-   "free_real": 1733,
-   "since": "2026-12-25T04:40+09:00"
-  },
-  {
-   "unit_price": 614.5,
-   "unit": "個",
-   "count": 2,
-   "id": "c59183cc7b",
-   "genre": "食品",
-   "store": "yahoo",
-   "name": "年末年始間に合う ねぎとろ100g×2 複数購入で最大700gおまけ 5セット購入で100g×17Pの総量1.7kgが6,200円 ネギトロ [ねぎとろ 200g 100g×2パック] 小分け",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmaguronoyamashita%2F10000001.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/maguronoyamashita_10000001_i_20260621000215",
-   "now": 1240,
-   "points": 11,
-   "premium_points": 11,
-   "real": 1229,
-   "pt_rate": 0.9,
-   "end": 1798383540,
-   "shop": "まぐろのヤマシタYahoo! JAPAN店",
-   "maker": "ブランド登録なし",
-   "rating": 4.62,
-   "reviews": 2164,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/maguronoyamashita/10000001.html",
-   "jan": "4589469610402",
-   "badge": "目玉商品",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 6,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
      "p": 11,
      "c": false
     },
     {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 28,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 57,
-     "c": true
-    },
-    {
-     "t": "LINE友だち追加",
-     "r": 5,
-     "p": 57,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 22,
-     "c": true
-    }
-   ],
-   "pt_max": 181,
-   "pt_max_rate": 16.0,
-   "max_real": 1059,
-   "free_real": 1081,
-   "since": "2026-12-25T04:40+09:00"
-  },
-  {
-   "id": "6288f26891",
-   "genre": "家電",
-   "store": "yahoo",
-   "name": "ノンフライヤーシート エアフライヤー シート エアフライヤー用紙 ノンフライヤー用紙 四角型 蒸し紙 16cm 200枚",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F2ndhand%2Fpapertray02.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/2ndhand_papertray02_i_20260630173455",
-   "was": 2480,
-   "now": 1538,
-   "off": 38,
-   "points": 13,
-   "premium_points": 13,
-   "real": 1525,
-   "real_off": 39,
-   "pt_rate": 0.8,
-   "end": 1798383600,
-   "shop": "SKK",
-   "maker": "ONE STEP",
-   "rating": 4.8,
-   "reviews": 10,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/2ndhand/papertray02.html",
-   "jan": null,
-   "usual": 2458,
-   "usual_save": 933,
-   "badge": "いつもより安い",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 7,
-     "c": false
-    },
-    {
      "t": "ストアポイント",
      "r": 1,
-     "p": 13,
+     "p": 20,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 34,
+     "p": 52,
      "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 69,
-     "c": true
-    },
-    {
-     "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
-     "r": 4,
-     "p": 55,
-     "c": true
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 27,
+     "p": 41,
      "c": true
     }
    ],
-   "pt_max": 205,
-   "pt_max_rate": 15.0,
-   "max_real": 1333,
-   "free_real": 1360,
-   "since": "2026-12-25T04:40+09:00"
+   "pt_max": 124,
+   "pt_max_rate": 6.0,
+   "max_real": 2166,
+   "free_real": 2207,
+   "since": "2026-11-23T09:24+09:00"
   },
   {
-   "id": "c761ac48c3",
-   "genre": "日用品",
-   "store": "yahoo",
-   "name": "OXICLEAN オキシクリーン 5.26kg 粉末 マルチパーパスクリーナー 除菌 酸素の力 コストコ定番商品28137",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgyy-shop%2Foxiclean-max-efficiency-5-26kg.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/gyy-shop_oxiclean-max-efficiency-5-26kg_i_20241110214426",
-   "was": 4480,
-   "now": 3428,
-   "off": 23,
-   "points": 31,
-   "premium_points": 31,
-   "real": 3397,
-   "real_off": 24,
-   "pt_rate": 0.9,
-   "end": 1798369200,
-   "shop": "GYY",
-   "maker": "OXICLEAN",
-   "rating": 4.79,
-   "reviews": 14,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/gyy-shop/oxiclean-max-efficiency-5-26kg.html",
-   "jan": "0757037000915",
-   "usual": 4439,
-   "usual_save": 1042,
-   "badge": "いつもより安い",
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 17,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 31,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 79,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 158,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 63,
-     "c": true
-    },
-    {
-     "t": "LINE友だち追加",
-     "r": 0.5,
-     "p": 15,
-     "c": true
-    }
-   ],
-   "pt_max": 363,
-   "pt_max_rate": 11.5,
-   "max_real": 3065,
-   "free_real": 3128,
-   "since": "2026-12-23T11:16+09:00"
-  },
-  {
-   "id": "1423f700ae",
-   "genre": "日用品",
-   "store": "yahoo",
-   "name": "◇ニュートロ　ワイルドレシピ　超小型犬〜小型犬用　成犬用　サーモン　4kg",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpetforestvalor%2Fpf-4562358788574.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/petforestvalor_pf-4562358788574_i_20240627121750",
-   "now": 6979,
-   "points": 63,
-   "premium_points": 63,
-   "real": 6916,
-   "pt_rate": 0.9,
-   "end": null,
-   "shop": "ペットフォレストヤフー店",
-   "maker": "WILD RECIPE",
-   "rating": 0,
-   "reviews": 1,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/petforestvalor/pf-4562358788574.html",
-   "jan": "4562358788574",
-   "pick": true,
-   "free_real": 6407,
-   "other": 6980,
-   "save": 573,
-   "save_pct": 8,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 34,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 63,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 158,
-     "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 317,
-     "c": true
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 126,
-     "c": true
-    }
-   ],
-   "pt_max": 698,
-   "pt_max_rate": 11.0,
-   "max_real": 6281,
-   "since": "2026-12-27T03:10+09:00"
-  },
-  {
-   "id": "f7d7c3c81c",
+   "id": "23c5f5fccb",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392770.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392770",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj30%2F21392770.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj30_21392770",
    "now": 4330,
    "points": 39,
    "premium_points": 39,
    "real": 4291,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "ECJOY!",
+   "shop": "エクセレントショップ",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecj/21392770.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj30/21392770.html",
    "jan": "4550668292003",
    "pick": true,
    "postage": 539,
@@ -1786,7 +328,7 @@
    "pt_max": 236,
    "pt_max_rate": 6.0,
    "max_real": 4094,
-   "since": "2026-12-27T19:15+09:00"
+   "since": "2026-12-28T04:37+09:00"
   },
   {
    "id": "47da7e196b",
@@ -1794,7 +336,7 @@
    "store": "yahoo",
    "name": "ドウシシャ ゴリラのゴリ霧中 GRK-2601 スチーム式加湿器 2.8L 熱帯雨林モード ハイパワー加湿 上部給水",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fe-goods%2Fry1105917.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/e-goods_ry1105917_i_20261029100842",
+   "image": "https://item-shopping.c.yimg.jp/i/j/e-goods_ry1105917",
    "now": 13200,
    "points": 720,
    "premium_points": 720,
@@ -1810,10 +352,10 @@
    "page": "https://store.shopping.yahoo.co.jp/e-goods/ry1105917.html",
    "jan": "4550767144791",
    "pick": true,
-   "free_real": 11634,
+   "free_real": 12234,
    "other": 12800,
-   "save": 1166,
-   "save_pct": 9,
+   "save": 566,
+   "save_pct": 4,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1834,12 +376,6 @@
      "c": false
     },
     {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 600,
-     "c": true
-    },
-    {
      "t": "ボーナスストアPlus ＋4％【対象ストア限定】",
      "r": 4,
      "p": 480,
@@ -1852,73 +388,67 @@
      "c": true
     }
    ],
-   "pt_max": 1806,
-   "pt_max_rate": 15.0,
-   "max_real": 11394,
+   "pt_max": 1206,
+   "pt_max_rate": 10.0,
+   "max_real": 11994,
    "since": "2026-12-24T05:42+09:00"
   },
   {
-   "id": "a4b3828496",
+   "id": "88700127da",
    "genre": "家電",
    "store": "yahoo",
-   "name": "【年内出荷可能】 ドウシシャ ゴリラのひとふき グレー GRD-2501GY ドライヤー ゴリラ ハイパワー 速乾 時短 大風量",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdaiyu8%2F4550668656416.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/daiyu8_4550668656416_i_20261001031423",
-   "now": 14086,
-   "points": 768,
-   "premium_points": 768,
-   "real": 13318,
-   "pt_rate": 5.5,
+   "name": "ダイソン　掃除機　Dyson V12 Detect Slim Fluffy SV46 FF2 [シルバー]",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fwink-digital%2F276684.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/wink-digital_276684",
+   "now": 45339,
+   "points": 412,
+   "premium_points": 412,
+   "real": 44927,
+   "pt_rate": 0.9,
    "end": null,
-   "shop": "ダイユーエイト.com",
-   "maker": "ドウシシャ",
-   "rating": 4.33,
-   "reviews": 3,
+   "shop": "ウインクデジタル ヤフー店",
+   "maker": "ダイソン",
+   "rating": 0,
+   "reviews": 0,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/daiyu8/4550668656416.html",
-   "jan": "4550668656416",
-   "pick": true,
-   "free_real": 12928,
-   "other": 13780,
-   "save": 852,
-   "save_pct": 6,
+   "page": "https://store.shopping.yahoo.co.jp/wink-digital/276684.html",
+   "jan": "5025155139349",
+   "rank": true,
+   "free_real": 43671,
+   "other": 45197,
+   "save": 1526,
+   "save_pct": 3,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 70,
+     "p": 226,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 128,
+     "p": 412,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 320,
+     "p": 1030,
      "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 640,
-     "c": true
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 256,
+     "p": 824,
      "c": true
     }
    ],
-   "pt_max": 1414,
-   "pt_max_rate": 11.0,
-   "max_real": 12672,
-   "since": "2026-12-27T03:10+09:00"
+   "pt_max": 2492,
+   "pt_max_rate": 6.0,
+   "max_real": 42847,
+   "since": "2026-12-28T04:37+09:00"
   },
   {
    "id": "e186dc52e4",
@@ -1942,10 +472,10 @@
    "page": "https://store.shopping.yahoo.co.jp/densidonya/5025155139639-a.html",
    "jan": "5025155139639",
    "rank": true,
-   "free_real": 24596,
+   "free_real": 25814,
    "other": 26889,
-   "save": 2293,
-   "save_pct": 9,
+   "save": 1075,
+   "save_pct": 4,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -1966,21 +496,15 @@
      "c": false
     },
     {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 1218,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 487,
      "c": true
     }
    ],
-   "pt_max": 2691,
-   "pt_max_rate": 11.0,
-   "max_real": 24109,
+   "pt_max": 1473,
+   "pt_max_rate": 6.0,
+   "max_real": 25327,
    "since": "2026-12-27T19:15+09:00"
   },
   {
@@ -1989,7 +513,7 @@
    "store": "yahoo",
    "name": "象印　加湿器 EE-DG50 HA（グレー）",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fee-dg50-ha.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sanrex_ee-dg50-ha_i_20260903163701",
+   "image": "https://item-shopping.c.yimg.jp/i/j/sanrex_ee-dg50-ha",
    "now": 19000,
    "points": 172,
    "premium_points": 172,
@@ -2046,7 +570,7 @@
    "store": "yahoo",
    "name": "ダイニチ HD-RXT725T ショコラブラウン 加湿器 プレハブ洋室19畳/木造和室 12畳 加湿量 700mL/h",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feccurrent%2F4951272036050.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/eccurrent_4951272036050_i_20251106035111",
+   "image": "https://item-shopping.c.yimg.jp/i/j/eccurrent_4951272036050",
    "now": 22698,
    "points": 206,
    "premium_points": 206,
@@ -2103,7 +627,7 @@
    "store": "yahoo",
    "name": "象印　圧力 IH 炊飯ジャー5.5合炊き　NW-YD10-WA　ホワイト",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftakeden-toshi%2F4974305232328.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/takeden-toshi_4974305232328_i_20261013171513",
+   "image": "https://item-shopping.c.yimg.jp/i/j/takeden-toshi_4974305232328",
    "now": 29800,
    "points": 270,
    "premium_points": 270,
@@ -2160,7 +684,7 @@
    "store": "yahoo",
    "name": "象印 小容量圧力IH炊飯ジャー 極め炊き ブラック NP-RU05-BZ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsanrex%2Fnp-ru05-bz.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sanrex_np-ru05-bz_i_20250204161006",
+   "image": "https://item-shopping.c.yimg.jp/i/j/sanrex_np-ru05-bz",
    "now": 21390,
    "points": 194,
    "premium_points": 194,
@@ -2217,7 +741,7 @@
    "store": "yahoo",
    "name": "【特価セール】 加湿レス空気清浄機 プラズマクラスター7000搭載 14畳 ホワイト系 SHARP (シャープ) FU-S50-W★",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftelaffy%2Ffu-s50-w.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/telaffy_fu-s50-w_i_20261120120709",
+   "image": "https://item-shopping.c.yimg.jp/i/j/telaffy_fu-s50-w",
    "now": 19350,
    "points": 703,
    "premium_points": 691,
@@ -2233,10 +757,10 @@
    "page": "https://store.shopping.yahoo.co.jp/telaffy/fu-s50-w.html",
    "jan": "4550556111393",
    "rank": true,
-   "free_real": 17761,
+   "free_real": 18640,
    "other": 19402,
-   "save": 1641,
-   "save_pct": 8,
+   "save": 762,
+   "save_pct": 4,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -2257,142 +781,73 @@
      "c": false
     },
     {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 879,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 351,
      "c": true
     }
    ],
-   "pt_max": 1940,
-   "pt_max_rate": 11.0,
-   "max_real": 17410,
+   "pt_max": 1061,
+   "pt_max_rate": 6.0,
+   "max_real": 18289,
    "since": "2026-12-19T03:15+09:00"
   },
   {
-   "id": "77f1737df1",
+   "id": "c7b247481a",
    "genre": "ガジェット",
    "store": "yahoo",
-   "name": "SONY ソニー ワイヤレスイヤホン WF-1000XM5 (S) プラチナシルバー Bluetooth ノイズキャンセリング ノイキャン ハイレゾ【ラッピング対応可】 R-LOGI",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsokuteikiya%2F4548736143531.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sokuteikiya_4548736143531_i_20230905190605",
-   "now": 21778,
-   "points": 197,
-   "premium_points": 197,
-   "real": 21581,
+   "name": "【新品】SONY ソニー ワイヤレスイヤホン WF-1000XM5S プラチナシルバー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4548736143531.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/densidonya_4548736143531",
+   "now": 22650,
+   "points": 205,
+   "premium_points": 205,
+   "real": 22445,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "測定の森Yahoo!ショッピング店",
+   "shop": "電子問屋",
    "maker": "ソニー",
-   "rating": 4.63,
-   "reviews": 8,
-   "free_shipping": true,
-   "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/sokuteikiya/4548736143531.html",
-   "jan": null,
-   "rank": true,
-   "free_real": 20979,
-   "other": 24178,
-   "save": 3199,
-   "save_pct": 13,
-   "pt_parts": [
-    {
-     "t": "＜税込決済額対象＞PayPay残高",
-     "r": 0.5,
-     "p": 108,
-     "c": false
-    },
-    {
-     "t": "ストアポイント",
-     "r": 1,
-     "p": 197,
-     "c": false
-    },
-    {
-     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
-     "r": 2.5,
-     "p": 494,
-     "c": false
-    },
-    {
-     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
-     "r": 2,
-     "p": 395,
-     "c": true
-    }
-   ],
-   "pt_max": 1194,
-   "pt_max_rate": 6.0,
-   "max_real": 20584,
-   "since": "2026-12-27T10:34+09:00"
-  },
-  {
-   "id": "465acdd8f1",
-   "genre": "ガジェット",
-   "store": "yahoo",
-   "name": "Intel Core Ultra 7 270K Plus BOX ArrowLake-S Refresh LGA1851 BX80768270K",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdear-i%2Ficpintdu7r0005.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/dear-i_icpintdu7r0005_i_20260407113507",
-   "now": 54343,
-   "points": 1482,
-   "premium_points": 1976,
-   "real": 52861,
-   "pt_rate": 2.7,
-   "end": null,
-   "shop": "DEAR-I Yahoo!店",
-   "maker": "インテル",
    "rating": 5,
-   "reviews": 4,
+   "reviews": 12,
    "free_shipping": true,
    "ship": 2,
-   "page": "https://store.shopping.yahoo.co.jp/dear-i/icpintdu7r0005.html",
-   "jan": "0735858553308",
+   "page": "https://store.shopping.yahoo.co.jp/densidonya/4548736143531.html",
+   "jan": "4548736143531",
    "rank": true,
-   "free_real": 49873,
-   "other": 53430,
-   "save": 3557,
-   "save_pct": 7,
+   "free_real": 21818,
+   "other": 24178,
+   "save": 2360,
+   "save_pct": 10,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 271,
+     "p": 113,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 494,
+     "p": 205,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 1235,
+     "p": 514,
      "c": false
-    },
-    {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 2470,
-     "c": true
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 988,
+     "p": 411,
      "c": true
     }
    ],
-   "pt_max": 5458,
-   "pt_max_rate": 11.0,
-   "max_real": 48885,
-   "since": "2026-12-27T03:10+09:00"
+   "pt_max": 1243,
+   "pt_max_rate": 6.0,
+   "max_real": 21407,
+   "since": "2026-12-28T04:37+09:00"
   },
   {
    "id": "db6815f3cd",
@@ -2400,10 +855,10 @@
    "store": "yahoo",
    "name": "GIGABYTE｜ギガバイト GIGABYTE B850 AORUS ELITE-P ICE マザーボード 『神鷹凛モデル』 B850AORUSELITE-P-ICE 返品種別B",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4719331882488-44-72878.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4719331882488-44-72878_i_20261125105708",
+   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4719331882488-44-72878",
    "now": 40800,
    "points": 370,
-   "premium_points": 4821,
+   "premium_points": 370,
    "real": 40430,
    "pt_rate": 0.9,
    "end": null,
@@ -2416,10 +871,10 @@
    "page": "https://store.shopping.yahoo.co.jp/joshin/4719331882488-44-72878.html",
    "jan": "4719331882488",
    "rank": true,
-   "free_real": 37445,
+   "free_real": 39299,
    "other": 40800,
-   "save": 3355,
-   "save_pct": 8,
+   "save": 1501,
+   "save_pct": 4,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -2440,21 +895,15 @@
      "c": false
     },
     {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 1854,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 741,
      "c": true
     }
    ],
-   "pt_max": 4096,
-   "pt_max_rate": 11.0,
-   "max_real": 36704,
+   "pt_max": 2242,
+   "pt_max_rate": 6.0,
+   "max_real": 38558,
    "since": "2026-12-25T19:24+09:00"
   },
   {
@@ -2463,10 +912,10 @@
    "store": "yahoo",
    "name": "CORSAIR｜コルセア RM850e -2025- ATX 3.1準拠 PCIe 5.1対応 電源ユニット 850W (ブラック) CP-9020296-JP 返品種別B",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fjoshin%2F4537694358347-44-74741.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4537694358347-44-74741_i_20251216105322",
+   "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4537694358347-44-74741",
    "now": 15480,
    "points": 140,
-   "premium_points": 1829,
+   "premium_points": 140,
    "real": 15340,
    "pt_rate": 0.9,
    "end": null,
@@ -2479,10 +928,10 @@
    "page": "https://store.shopping.yahoo.co.jp/joshin/4537694358347-44-74741.html",
    "jan": "4537694358347",
    "rank": true,
-   "free_real": 14209,
+   "free_real": 14912,
    "other": 16500,
-   "save": 2291,
-   "save_pct": 14,
+   "save": 1588,
+   "save_pct": 10,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
@@ -2503,21 +952,15 @@
      "c": false
     },
     {
-     "t": "プレミアムな日曜日 ＋5％【対象ストア限定】",
-     "r": 5,
-     "p": 703,
-     "c": true
-    },
-    {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
      "p": 281,
      "c": true
     }
    ],
-   "pt_max": 1552,
-   "pt_max_rate": 11.0,
-   "max_real": 13928,
+   "pt_max": 849,
+   "pt_max_rate": 6.0,
+   "max_real": 14631,
    "since": "2026-12-25T11:35+09:00"
   }
  ]
