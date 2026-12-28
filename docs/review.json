@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28T00:12:55+09:00",
+  "checked": "2026-12-28T16:12:59+09:00",
   "items": [
     {
       "id": "ce89b1349c",
@@ -78,13 +78,13 @@
       "image": "https://item-shopping.c.yimg.jp/i/j/shizennoyakata_ca-mixnuts",
       "now": 3598,
       "target": 3700,
-      "coupon_yen": 1870,
+      "coupon_yen": 1799,
       "coupon_min": 0,
-      "coupon_end": "2026-12-28T10:00:00+09:00",
-      "coupon_text": "52%OFFクーポン（今日だけタイムセール・12/28 10:00まで）",
-      "total": 1595,
-      "save": 2105,
-      "checked": "2026-12-27"
+      "coupon_end": "2027-01-08T10:00:00+09:00",
+      "coupon_text": "50%OFFクーポン（1/8 10:00まで）",
+      "total": 1666,
+      "save": 2034,
+      "checked": "2026-12-28"
     }
   ]
 }
