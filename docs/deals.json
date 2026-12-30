@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:43+09:00",
+ "updated": "2026-12-31T05:20+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -444,25 +444,25 @@
    "since": "2026-12-28T11:13+09:00"
   },
   {
-   "id": "cb8ea35075",
+   "id": "f7d7c3c81c",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392770.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392770",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392770.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392770",
    "now": 4330,
    "points": 39,
    "premium_points": 39,
    "real": 4291,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "HJN ヤフー店",
+   "shop": "ECJOY!",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392770.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecj/21392770.html",
    "jan": "4550668292003",
    "pick": true,
    "postage": 539,
@@ -500,7 +500,64 @@
    "pt_max": 236,
    "pt_max_rate": 6.0,
    "max_real": 4094,
-   "since": "2026-12-30T19:43+09:00"
+   "since": "2026-12-31T05:20+09:00"
+  },
+  {
+   "id": "e71b63e65a",
+   "genre": "家電",
+   "store": "yahoo",
+   "name": "ゴリラのひとふき ドライヤー 大風量 速乾 爆風 軽量540g 時短 静音 マイナスイオン グレー GRD-2501 GY ドウシシャ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhoshitomori%2Fhoshimorif5e06351d8.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/hoshitomori_hoshimorif5e06351d8_i_20260619063310",
+   "now": 13606,
+   "points": 123,
+   "premium_points": 123,
+   "real": 13483,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "hoshi to mori shop",
+   "maker": "ドウシシャ",
+   "rating": 0,
+   "reviews": 0,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/hoshitomori/hoshimorif5e06351d8.html",
+   "jan": "4550668656416",
+   "pick": true,
+   "free_real": 13094,
+   "other": 13780,
+   "save": 686,
+   "save_pct": 5,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 69,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 126,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 317,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 253,
+     "c": true
+    }
+   ],
+   "pt_max": 765,
+   "pt_max_rate": 6.0,
+   "max_real": 12841,
+   "since": "2026-12-31T05:20+09:00"
   },
   {
    "id": "0dbde29abb",
