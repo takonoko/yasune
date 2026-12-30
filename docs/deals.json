@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:46+09:00",
+ "updated": "2026-12-30T19:43+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -72,7 +72,7 @@
    "shop": "LeTAO ルタオ Yahoo!ショッピング店",
    "maker": "ルタオ",
    "rating": 4.82,
-   "reviews": 4992,
+   "reviews": 4993,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/letao/f808.html",
@@ -236,8 +236,8 @@
    "end": 1799852340,
    "shop": "デロンギ公式Yahoo!ショッピング店",
    "maker": "デロンギ",
-   "rating": 4.53,
-   "reviews": 62,
+   "rating": 4.54,
+   "reviews": 63,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/delonghi/0108776315.html",
@@ -348,7 +348,7 @@
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
    "jan": "4946763051315",
-   "coupon": "50％OFFクーポン（1/8 10:00まで）",
+   "coupon": "50%OFFクーポン（1/8 10:00まで）",
    "coupon_url": null,
    "coupon_price": 1799,
    "free_real": 1733,
@@ -444,25 +444,25 @@
    "since": "2026-12-28T11:13+09:00"
   },
   {
-   "id": "f7d7c3c81c",
+   "id": "cb8ea35075",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392770.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392770",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392770.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392770",
    "now": 4330,
    "points": 39,
    "premium_points": 39,
    "real": 4291,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "ECJOY!",
+   "shop": "HJN ヤフー店",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecj/21392770.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392770.html",
    "jan": "4550668292003",
    "pick": true,
    "postage": 539,
@@ -500,7 +500,7 @@
    "pt_max": 236,
    "pt_max_rate": 6.0,
    "max_real": 4094,
-   "since": "2026-12-30T11:46+09:00"
+   "since": "2026-12-30T19:43+09:00"
   },
   {
    "id": "0dbde29abb",
@@ -623,10 +623,10 @@
    "name": "ダイニチ HD-RXT725T ショコラブラウン 加湿器 プレハブ洋室19畳/木造和室 12畳 加湿量 700mL/h",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Feccurrent%2F4951272036050.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/eccurrent_4951272036050_i_20251106035111",
-   "now": 22697,
+   "now": 22696,
    "points": 206,
    "premium_points": 206,
-   "real": 22491,
+   "real": 22490,
    "pt_rate": 0.9,
    "end": null,
    "shop": "ECカレント",
@@ -638,9 +638,9 @@
    "page": "https://store.shopping.yahoo.co.jp/eccurrent/4951272036050.html",
    "jan": "4951272036050",
    "rank": true,
-   "free_real": 21863,
+   "free_real": 21862,
    "other": 24799,
-   "save": 2936,
+   "save": 2937,
    "save_pct": 12,
    "pt_parts": [
     {
@@ -670,7 +670,7 @@
    ],
    "pt_max": 1246,
    "pt_max_rate": 6.0,
-   "max_real": 21451,
+   "max_real": 21450,
    "since": "2026-12-26T18:54+09:00"
   },
   {
@@ -851,10 +851,10 @@
    "name": "『新品外箱傷みあり』Apple(アップル) AirPods 5 MKFW4J/A ※1年保証開始済み商品",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnoahshoping%2F4549995725049-hosyou.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/noahshoping_4549995725049-hosyou_i_20261002114311",
-   "now": 20670,
-   "points": 187,
-   "premium_points": 187,
-   "real": 20483,
+   "now": 20420,
+   "points": 185,
+   "premium_points": 185,
+   "real": 20235,
    "pt_rate": 0.9,
    "end": null,
    "shop": "ノア商社Yahoo!店",
@@ -866,39 +866,39 @@
    "page": "https://store.shopping.yahoo.co.jp/noahshoping/4549995725049-hosyou.html",
    "jan": "4549995725049",
    "rank": true,
-   "free_real": 19911,
+   "free_real": 19669,
    "other": 20653,
-   "save": 742,
-   "save_pct": 4,
+   "save": 984,
+   "save_pct": 5,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 103,
+     "p": 102,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 187,
+     "p": 185,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 469,
+     "p": 464,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 375,
+     "p": 371,
      "c": true
     }
    ],
-   "pt_max": 1134,
+   "pt_max": 1122,
    "pt_max_rate": 6.0,
-   "max_real": 19536,
+   "max_real": 19298,
    "since": "2026-12-30T05:54+09:00"
   },
   {
