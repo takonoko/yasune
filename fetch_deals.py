@@ -834,16 +834,21 @@ def load_special(now_ts: int) -> list:
             rv = json.load(f).get("items", [])
     except Exception:
         rv = []
-    ok = []
+    ok, ok_plain = [], []
     for x in rv:
-        if x.get("id") in ALLOW and x.get("id") not in HIDE and x.get("coupon_yen") and x.get("page"):
+        if x.get("id") in ALLOW and x.get("id") not in HIDE and x.get("page") and (x.get("coupon_yen") or x.get("posted")):
             code = x["page"].split("store.shopping.yahoo.co.jp/", 1)[-1].removesuffix(".html")
-            ok.append({"code": code, "other": x.get("target"), "genre": x.get("genre"),
-                       "coupon": {"yen": x["coupon_yen"], "min": x.get("coupon_min", 0),
-                                  "end": x.get("coupon_end") or "2000-01-01T00:00:00+09:00",
-                                  "text": x.get("coupon_text") or "クーポン"}})
+            if x.get("coupon_yen"):
+                ok.append({"code": code, "other": x.get("target"), "genre": x.get("genre"),
+                           "coupon": {"yen": x["coupon_yen"], "min": x.get("coupon_min", 0),
+                                      "end": x.get("coupon_end") or "2000-01-01T00:00:00+09:00",
+                                      "text": x.get("coupon_text") or "クーポン"}})
+            else:   # スマホから投稿した物で、クーポン無しでも他店より安い物
+                ok_plain.append({"code": code, "other": x.get("target"), "genre": x.get("genre")})
     if ok:
         conf = {"groups": list(conf.get("groups", [])) + [{"label": "クーポンで安い", "genre": "", "items": ok}]}
+    if ok_plain:
+        conf = {"groups": list(conf.get("groups", [])) + [{"label": "他店より安い", "genre": "", "items": ok_plain}]}
     try:
         with open(FEAT_OK_PATH, encoding="utf-8") as f:
             feat_ok = json.load(f)
