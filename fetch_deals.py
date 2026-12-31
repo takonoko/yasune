@@ -376,14 +376,40 @@ def _rank_ok(d):
 
 
 def load_admin():
-    """管理シートを読む。同じ商品は最後に押したボタンが有効。"""
+    """管理シートを読む。同じ商品は最後に押したボタンが有効。
+    管理ページのボタン（1枚目のシート）に加えて、Googleフォームから送った「載せる」「隠す」
+    （スマホ投稿の確認などがフォームに記録する。「フォームの回答 1」シート）も読む。"""
     import csv, io
-    url = f"https://docs.google.com/spreadsheets/d/{ADMIN_SHEET}/gviz/tq?tqx=out:csv"
-    req = urllib.request.Request(url, headers={"User-Agent": "yasune-cho/1.0"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        rows = list(csv.reader(io.StringIO(r.read().decode("utf-8"))))
+    def rows_of(sheet=None):
+        url = f"https://docs.google.com/spreadsheets/d/{ADMIN_SHEET}/gviz/tq?tqx=out:csv"
+        if sheet:
+            url += "&sheet=" + urllib.parse.quote(sheet)
+        req = urllib.request.Request(url, headers={"User-Agent": "yasune-cho/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return list(csv.reader(io.StringIO(r.read().decode("utf-8"))))[1:]
+
+    def when(s):
+        s = s.strip()
+        for f in ("%Y/%m/%d %H:%M:%S", "%Y/%m/%d"):
+            try:
+                t = datetime.strptime(s, f)
+                return t.replace(hour=23, minute=59, second=59) if f == "%Y/%m/%d" else t
+            except ValueError:
+                pass
+        return datetime(2000, 1, 1)
+
+    ev = []
+    for n, row in enumerate(rows_of()):
+        ev.append((when(row[0]) if row else datetime(2000, 1, 1), 0, n, row))
+    try:
+        for n, row in enumerate(rows_of("フォームの回答 1")):
+            if len(row) > 1 and row[1].strip() in ("載せる", "隠す"):
+                ev.append((when(row[0]), 1, n, row))
+    except Exception as e:
+        print(f"[管理] フォームの回答を読めなかった: {e}", file=sys.stderr)
+    ev.sort(key=lambda x: (x[0], x[1], x[2]))
     last = {}
-    for row in rows[1:]:
+    for _, _, _, row in ev:
         if len(row) < 3 or not re.fullmatch(r"[0-9a-f]{10}", row[2].strip()):
             continue
         if row[1].strip().startswith("AI"):  # ローカルAIの下見（おすすめ・見送り）は人の操作ではないので使わない
