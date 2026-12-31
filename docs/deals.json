@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:20+09:00",
+ "updated": "2026-12-31T11:35+09:00",
  "deals": [
   {
    "id": "43b0a0c256",
@@ -278,6 +278,56 @@
    "since": "2026-12-28T11:13+09:00"
   },
   {
+   "genre": "食品",
+   "store": "yahoo",
+   "name": "米 10kg 令和8年産100％使用 白米 和の輝き ブレンド米 令和8年産 国産 5kg 2袋 10キロ 低温製法米 送料無料 アイリスオーヤマ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Firisplaza%2F1928032.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/irisplaza_1928032_i_20261226150101",
+   "now": 3980,
+   "points": 0,
+   "premium_points": 0,
+   "real": 3980,
+   "shop": "アイリスプラザ Yahoo!店",
+   "maker": "",
+   "page": "https://store.shopping.yahoo.co.jp/irisplaza/1928032.html",
+   "jan": "4967576174527",
+   "ship": 2,
+   "free_shipping": true,
+   "badge": "超目玉商品",
+   "id": "8b8729b8ef",
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 19,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 36,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 92,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 73,
+     "c": true
+    }
+   ],
+   "pt_max": 220,
+   "pt_max_rate": 6.0,
+   "max_real": 3760,
+   "free_real": 3833,
+   "since": "2026-12-31T11:35+09:00"
+  },
+  {
    "genre": "ガジェット",
    "store": "yahoo",
    "name": "アンカー ケーブル Anker PowerLine II 3-in-1 ケーブル ライトニング/USB-C/Micro USB端子対応ケーブル Apple MFi認証取得 iPhone XS/XS Max/XR 0.9m",
@@ -343,7 +393,7 @@
    "shop": "美味しさは元気の源 自然の館",
    "maker": "美味しさは元気の源 自然の館",
    "rating": 4.6,
-   "reviews": 1620,
+   "reviews": 1621,
    "free_shipping": true,
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/shizennoyakata/ca-mixnuts.html",
@@ -444,25 +494,25 @@
    "since": "2026-12-28T11:13+09:00"
   },
   {
-   "id": "f7d7c3c81c",
+   "id": "cb8ea35075",
    "genre": "家電",
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392770.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392770",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecjoyecj25%2F21392770.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecjoyecj25_21392770",
    "now": 4330,
    "points": 39,
    "premium_points": 39,
    "real": 4291,
    "pt_rate": 0.9,
    "end": null,
-   "shop": "ECJOY!",
+   "shop": "HJN ヤフー店",
    "maker": "ドウシシャ",
    "rating": 0,
    "reviews": 0,
    "free_shipping": false,
    "ship": 1,
-   "page": "https://store.shopping.yahoo.co.jp/ecj/21392770.html",
+   "page": "https://store.shopping.yahoo.co.jp/ecjoyecj25/21392770.html",
    "jan": "4550668292003",
    "pick": true,
    "postage": 539,
@@ -500,7 +550,7 @@
    "pt_max": 236,
    "pt_max_rate": 6.0,
    "max_real": 4094,
-   "since": "2026-12-31T05:20+09:00"
+   "since": "2026-12-31T11:35+09:00"
   },
   {
    "id": "e71b63e65a",
@@ -524,39 +574,39 @@
    "page": "https://store.shopping.yahoo.co.jp/hoshitomori/hoshimorif5e06351d8.html",
    "jan": "4550668656416",
    "pick": true,
-   "free_real": 13094,
+   "free_real": 13106,
    "other": 13780,
-   "save": 686,
+   "save": 674,
    "save_pct": 5,
    "pt_parts": [
     {
      "t": "＜税込決済額対象＞PayPay残高",
      "r": 0.5,
-     "p": 69,
+     "p": 68,
      "c": false
     },
     {
      "t": "ストアポイント",
      "r": 1,
-     "p": 126,
+     "p": 123,
      "c": false
     },
     {
      "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
      "r": 2.5,
-     "p": 317,
+     "p": 309,
      "c": false
     },
     {
      "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
      "r": 2,
-     "p": 253,
+     "p": 247,
      "c": true
     }
    ],
-   "pt_max": 765,
+   "pt_max": 747,
    "pt_max_rate": 6.0,
-   "max_real": 12841,
+   "max_real": 12859,
    "since": "2026-12-31T05:20+09:00"
   },
   {
