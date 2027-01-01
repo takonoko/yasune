@@ -2,6 +2,15 @@
  "note": "Amazonの商品は値段を載せない（Amazonの規約）。endを過ぎると自動で消える",
  "items": [
   {
+   "name": "サントリー クラフトボス ミルクラテ 500ml×24本",
+   "genre": "飲み物",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892760444&vc_url=https%3A%2F%2Fwww.amazon.co.jp%2Fdp%2FB0DTHCRYT8",
+   "comment": "【爆買いタコの一押し】定期おトク便でYahoo!の最安より約1,480円（4割以上）安い。定期おトク便は注文後いつでもスキップ・キャンセルできるので、1回だけ買うこともできます。",
+   "end": 1799430949,
+   "badge": "爆買いタコおすすめ",
+   "since": "2027-01-02T02:55:49+09:00"
+  },
+  {
    "name": "アサヒ飲料 ドデカミン 500ml×24本",
    "genre": "飲み物",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892760444&vc_url=https%3A%2F%2Fwww.amazon.co.jp%2Fdp%2FB0GNRJMSZ9",
@@ -139,6 +148,24 @@
    "end": 1798830300,
    "badge": "爆買いタコおすすめ",
    "since": "2027-01-02T02:43:24+09:00"
+  },
+  {
+   "name": "日清麺職人 柚子しお 76g×12個",
+   "genre": "食品",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892760444&vc_url=https%3A%2F%2Fwww.amazon.co.jp%2Fdp%2FB0D95R9FZM",
+   "comment": "プライム会員限定セールで他店より約700円安い。",
+   "end": 1799430949,
+   "badge": "爆買いタコおすすめ",
+   "since": "2027-01-02T02:55:49+09:00"
+  },
+  {
+   "name": "サントリー 伊右衛門 濃い味 600ml×24本",
+   "genre": "飲み物",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892760444&vc_url=https%3A%2F%2Fwww.amazon.co.jp%2Fdp%2FB09Q8RK75B",
+   "comment": "定期おトク便で他店より約200円安い。定期おトク便は注文後いつでもスキップ・キャンセルできるので、1回だけ買うこともできます。",
+   "end": 1799430949,
+   "badge": "爆買いタコおすすめ",
+   "since": "2027-01-02T02:55:49+09:00"
   }
  ]
 }
