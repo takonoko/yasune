@@ -90,7 +90,8 @@ li{margin:3px 0}
   <main id="main"><p class="empty">「OXICLEAN オキシクリーン 5.26kg 粉末 マルチパーパスクリーナー 除菌 酸素の力 」の掲載は終わりました（最後に確認：2026-12-27）。<br><a href="./">いま安い商品の一覧へ</a></p></main>
   <div class="foot">
     <span>価格・在庫・ポイント・送料は更新時点のものです。購入前に販売ページで必ずご確認ください。</span>
-    <span>当サイトはアフィリエイト広告を利用しています。</span>
+    <span>当サイトはアフィリエイト広告を利用しています。Amazonのアソシエイトとして、ヤスネ帳は適格販売により収入を得ています。</span>
+    <span><a href="https://x.com/yasunecho" target="_blank" rel="noopener">X</a> ・ <a href="https://www.threads.com/@yasunecho" target="_blank" rel="noopener">Threads</a>（@yasunecho）でも紹介中</span>
     <span><a href="about.html">ヤスネ帳について・運営者情報</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="about.html#operator">お問い合わせ</a></span>
     <span><a href="https://developer.yahoo.co.jp/sitemap/" target="_blank" rel="noopener">Web Services by Yahoo! JAPAN</a></span>
   </div>
@@ -102,8 +103,8 @@ const prem=d=>Math.floor((d.now||0)/1.1*0.02);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const STORE={yahoo:"Yahoo!ショッピング",rakuten:"楽天市場",amazon:"Amazon"};
 const about=x=>{if(x<100)return x;const p=10**(String(Math.floor(x)).length-2);return Math.floor(x/p)*p;};
-const AMZ="https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892760444&vc_url=";
-const amz=d=>AMZ+encodeURIComponent("https://www.amazon.co.jp/s?k="+encodeURIComponent(d.jan||((d.maker||"")+" "+d.name).replace(/【[^】]*】|［[^］]*］|\[[^\]]*\]|＼[^／]*／/g," ").split(/\s+/).filter(w=>w&&!/^[|｜/／・]$/.test(w)).slice(0,6).join(" ")));
+const AMZ_TAG="yasune0d-22"; // Amazonアソシエイト（直リンク）
+const amz=d=>"https://www.amazon.co.jp/s?k="+encodeURIComponent(d.jan||((d.maker||"")+" "+d.name).replace(/【[^】]*】|［[^］]*］|\[[^\]]*\]|＼[^／]*／/g," ").split(/\s+/).filter(w=>w&&!/^[|｜/／・]$/.test(w)).slice(0,6).join(" "))+"&tag="+AMZ_TAG;
 const id="c761ac48c3";
 const today=Number(new Intl.DateTimeFormat("ja-JP",{timeZone:"Asia/Tokyo",day:"numeric"}).format(new Date()).replace(/\D/g,""));
 const isFive=[5,15,25].includes(today);

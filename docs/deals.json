@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:04+09:00",
+ "updated": "2027-01-02T05:57+09:00",
  "deals": [
   {
    "genre": "食品",
@@ -84,7 +84,7 @@
    "ship": 2,
    "page": "https://store.shopping.yahoo.co.jp/gintoshop/air3deluxehs.html",
    "jan": "4582660316203",
-   "coupon": "15%OFFクーポン（1,000円以上・1/4 0:00まで）",
+   "coupon": "15%OFFクーポン（1/4 0:00まで・対象商品1,000円以上）",
    "coupon_url": null,
    "coupon_price": 5593,
    "free_real": 5034,
@@ -344,7 +344,7 @@
    "store": "yahoo",
    "name": "DOSHISHA ドウシシャ GRT2501 ゴリラの握手",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fecj%2F21392770.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392770",
+   "image": "https://item-shopping.c.yimg.jp/i/j/ecj_21392770_i_20251127154936",
    "now": 4330,
    "points": 39,
    "premium_points": 39,
@@ -782,6 +782,63 @@
    "since": "2026-12-19T03:15+09:00"
   },
   {
+   "id": "c7b247481a",
+   "genre": "ガジェット",
+   "store": "yahoo",
+   "name": "【新品】SONY ソニー ワイヤレスイヤホン WF-1000XM5S プラチナシルバー",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788353&pid=892749717&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdensidonya%2F4548736143531.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/densidonya_4548736143531",
+   "now": 22800,
+   "points": 207,
+   "premium_points": 207,
+   "real": 22593,
+   "pt_rate": 0.9,
+   "end": null,
+   "shop": "電子問屋",
+   "maker": "ソニー",
+   "rating": 4.92,
+   "reviews": 13,
+   "free_shipping": true,
+   "ship": 2,
+   "page": "https://store.shopping.yahoo.co.jp/densidonya/4548736143531.html",
+   "jan": "4548736143531",
+   "rank": true,
+   "free_real": 21961,
+   "other": 24178,
+   "save": 2217,
+   "save_pct": 9,
+   "pt_parts": [
+    {
+     "t": "＜税込決済額対象＞PayPay残高",
+     "r": 0.5,
+     "p": 114,
+     "c": false
+    },
+    {
+     "t": "ストアポイント",
+     "r": 1,
+     "p": 207,
+     "c": false
+    },
+    {
+     "t": "LINEと連携で毎日もらえる【支払方法指定あり】",
+     "r": 2.5,
+     "p": 518,
+     "c": false
+    },
+    {
+     "t": "LYPプレミアム会員 ＋2%【支払方法指定あり】",
+     "r": 2,
+     "p": 414,
+     "c": true
+    }
+   ],
+   "pt_max": 1253,
+   "pt_max_rate": 6.0,
+   "max_real": 21547,
+   "since": "2027-01-02T05:57+09:00"
+  },
+  {
    "id": "a8aabc7a52",
    "genre": "ガジェット",
    "store": "yahoo",
@@ -853,7 +910,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4719331882488-44-72878_i_20261227120815",
    "now": 40800,
    "points": 370,
-   "premium_points": 3709,
+   "premium_points": 370,
    "real": 40430,
    "pt_rate": 0.9,
    "end": null,
@@ -916,7 +973,7 @@
    "image": "https://item-shopping.c.yimg.jp/i/j/joshin_4537694358347-44-74741_i_20251216105322",
    "now": 15480,
    "points": 140,
-   "premium_points": 1407,
+   "premium_points": 140,
    "real": 15340,
    "pt_rate": 0.9,
    "end": null,
