@@ -1,24 +1,43 @@
-"""商品リンクにバリューコマースの番号が付いているか確かめ、外れていたら付け直す。
+"""商品リンクにアフィリエイトの番号が付いているか確かめ、外れていたら付け直す。
 2026/11/28に、手の書き換えでAmazonのリンクから番号が外れ、成果が付かなくなったための対策。
+2027/01/02から、AmazonはAmazonアソシエイト（直接）のタグ、Yahoo!はバリューコマースの番号を付ける。
 GitHub Actions で、自動更新のときと、データを書き換えた直後に動く。
 """
 import json
 import os
 import re
 import sys
-from urllib.parse import parse_qs, quote, urlsplit
+from urllib.parse import parse_qs, parse_qsl, quote, urlencode, urlsplit, urlunsplit
 
 DOCS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
 FILES = ["amazon.json", "deals.json", "check.json", "review.json", "watch.json"]
 KEYS = ("url", "alt_url", "coupon_url")   # お客さんが押すリンク（page は管理用なので触らない）
 SID = "3788353"
-PIDS = {"www.amazon.co.jp": "892760444", "amazon.co.jp": "892760444",
-        "store.shopping.yahoo.co.jp": "892749717"}
+PIDS = {"store.shopping.yahoo.co.jp": "892749717"}
 VC = "ck.jp.ap.valuecommerce.com"
+AMAZON_HOSTS = {"www.amazon.co.jp", "amazon.co.jp"}
+AMAZON_TAG = "yasune0d-22"   # Amazonアソシエイト（2027/01/02登録）
+
+
+def amazon(url):
+    """AmazonのURLなら、アソシエイトのタグを付けた直リンクを返す。Amazonでなければ None。"""
+    u = urlsplit(url)
+    target = url
+    if u.hostname == VC:
+        target = (parse_qs(u.query).get("vc_url") or [""])[0]
+    t = urlsplit(target)
+    if (t.hostname or "") not in AMAZON_HOSTS:
+        return None
+    qs = [(k, v) for k, v in parse_qsl(t.query, keep_blank_values=True) if k != "tag"]
+    qs.append(("tag", AMAZON_TAG))
+    return urlunsplit(("https", "www.amazon.co.jp", t.path, urlencode(qs), ""))
 
 
 def fix(url):
     """直したURLを返す。問題なければそのまま返す。"""
+    a = amazon(url)
+    if a is not None:
+        return a
     u = urlsplit(url)
     q = parse_qs(u.query)
     target = url
